@@ -52750,6 +52750,34 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
          <unit>KS</unit>
       </product>
       <product>
+         <code>0317000799999</code>
+         <title>OSORNO zváračský rukáv pravý</title>
+         <description>• zváračský rukávnik pravý</description>
+         <categoryPath>Produkty/Odevy</categoryPath>
+         <packaging></packaging>
+         <sizes>
+         </sizes>
+         <colors>
+         </colors>
+         <standards>
+            <standard code="EN ISO 13688" title="EN ISO 13688"/>
+            <standard code="EN ISO 11611" title="EN ISO 11611 | Class2A1+A2"/>
+         </standards>
+         <brand>CERV</brand>
+         <images>
+            <image>
+               <path>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w4NDg4fGltYWdlL3dlYnB8OTI0OTgxMjA1NDA0Ni8wMzE3MDAwN19PU09STk9fcmlnaHRfd2VsZGluZ19tdWZmX0RTQ180MzQ1LnRpZi5wbmd8NzA1ZDU4YzI2OTY3N2Q1NjVlN2Y2NjIwZTRmMDQ0NGU2MmUzMzI3YTQ2ODRhYWZkYzE4YjFhZDU2NTAyYjFiMw</path>
+            </image>
+            <image>
+               <path>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTY5NnxpbWFnZS93ZWJwfDkyNTA3MTE2MzM5NTAvMDMxMzAwMTdfTEFTQ0FSXzAzMTcwMDA3X09TT1JOT18wMzE3MDAwOF9SRUNMVVNfMDMxOTAwMDJfVEFDT1JBX1dFTERJTkdfTEVBVEhFUl9TRVRfYmFja19tb2RlbC50aWYucG5nfDVkMWI1MTEwNzYwNDk4Yjk5NDdjZDhhZDk3ZjRmNGU1OTY1ZDc3ZjgyNTA3MjRlOTU4OWFkMjZkMDUyYjljY2E</path>
+            </image>
+            <image>
+               <path>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w4NDI4fGltYWdlL3dlYnB8OTI0NjIwNjE5Nzc5MC8wMzEzMDAxN19MQVNDQVJfMDMxNzAwMDdfT1NPUk5PXzAzMTcwMDA4X1JFQ0xVU18wMzE5MDAwMl9UQUNPUkFfV0VMRElOR19MRUFUSEVSX1NFVF9mcm9udC50aWYucG5nfGIxYTI0YjcwYWQxMjIzOWI0ZGUyMjI1MTdlZTNlMGYxMDU0ZDY4NWVkMDNhYjMwMmMxOGVkMmRmM2RmMjFkZDY</path>
+            </image>
+         </images>
+         <unit>KS</unit>
+      </product>
+      <product>
          <code>0317001099999</code>
          <title>Tychem 6000 F návlek na pažu sivý</title>
          <description/>

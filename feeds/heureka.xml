@@ -1541034,6 +1541034,98 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03170002</ITEMGROUP_ID>
    </SHOPITEM>
    <SHOPITEM>
+      <ITEM_ID>0317000799999</ITEM_ID>
+      <PRODUCTNAME>OSORNO zváračský rukáv pravý</PRODUCTNAME>
+      <PRODUCT>OSORNO zváračský rukáv pravý</PRODUCT>
+      <DESCRIPTION>• zváračský rukávnik pravý</DESCRIPTION>
+      <URL>/sk/sk/osorno-zvaracsky-rukav-pravy/p/0317000799999</URL>
+      <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w3ODcyNzZ8aW1hZ2UvcG5nfDkwMjAxNjMwOTY2MDYvMDMxNzAwMDdfT1NPUk5PX3JpZ2h0X3dlbGRpbmdfbXVmZl9EU0NfNDM0NS50aWYucG5nfDBjM2IwMzRlNGI5NmEwMTRiNGE1YTk0ODM1NjExZDQwODE5MmVkNmJiZDBlMDAxMGFmMmM4NDk2NTAwMGY1MzA</IMGURL>
+      <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
+      <PARAM>
+         <PARAM_NAME>Normy</PARAM_NAME>
+         <VAL>EN ISO 13688:2013+A1:2021</VAL>
+      </PARAM>
+      <PARAM>
+         <PARAM_NAME>Normy</PARAM_NAME>
+         <VAL>EN ISO 11611:2015 | Class2A1+A2</VAL>
+      </PARAM>
+      <PARAM>
+         <PARAM_NAME>Vrchná časť oblečenia</PARAM_NAME>
+         <VAL>100% hovädzia štiepaná koža</VAL>
+      </PARAM>
+      <PARAM>
+         <PARAM_NAME>Priemysel</PARAM_NAME>
+         <VAL>Ťažký priemysel</VAL>
+      </PARAM>
+      <PARAM>
+         <PARAM_NAME>Priemysel</PARAM_NAME>
+         <VAL>Automobilový priemysel</VAL>
+      </PARAM>
+      <PARAM>
+         <PARAM_NAME>Priemysel</PARAM_NAME>
+         <VAL>Strojárstvo</VAL>
+      </PARAM>
+      <PARAM>
+         <PARAM_NAME>Údržba</PARAM_NAME>
+         <VAL>Neprať</VAL>
+      </PARAM>
+      <PARAM>
+         <PARAM_NAME>Údržba</PARAM_NAME>
+         <VAL>Nebieliť</VAL>
+      </PARAM>
+      <PARAM>
+         <PARAM_NAME>Údržba</PARAM_NAME>
+         <VAL>Nesušiť v bubnovej sušičke</VAL>
+      </PARAM>
+      <PARAM>
+         <PARAM_NAME>Údržba</PARAM_NAME>
+         <VAL>Nežehliť</VAL>
+      </PARAM>
+      <PARAM>
+         <PARAM_NAME>Údržba</PARAM_NAME>
+         <VAL>Chemické čistenie zakázané</VAL>
+      </PARAM>
+      <PARAM>
+         <PARAM_NAME>MOQ</PARAM_NAME>
+         <VAL>1 KS</VAL>
+      </PARAM>
+      <PARAM>
+         <PARAM_NAME>Kategórie</PARAM_NAME>
+         <VAL>EN 20471</VAL>
+      </PARAM>
+      <PARAM>
+         <PARAM_NAME>Kategórie</PARAM_NAME>
+         <VAL>Cutting</VAL>
+      </PARAM>
+      <PARAM>
+         <PARAM_NAME>Kategórie</PARAM_NAME>
+         <VAL>Špeciálne odevy</VAL>
+      </PARAM>
+      <PARAM>
+         <PARAM_NAME>Kategórie</PARAM_NAME>
+         <VAL>Nepříznivé počasí</VAL>
+      </PARAM>
+      <PARAM>
+         <PARAM_NAME>Kategórie</PARAM_NAME>
+         <VAL>Zváranie</VAL>
+      </PARAM>
+      <PARAM>
+         <PARAM_NAME>Kategórie</PARAM_NAME>
+         <VAL>Odevy</VAL>
+      </PARAM>
+      <MANUFACTURER>KZLM-TILIA</MANUFACTURER>
+      <MANUFACTURER_POSTAL_ADDRESS/>
+      <MANUFACTURER_ELECTRONIC_ADDRESS/>
+      <CATEGORYTEXT>Produkty | Odevy</CATEGORYTEXT>
+      <EAN>8591806138308</EAN>
+      <ITEMGROUP_ID>0317000799999</ITEMGROUP_ID>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MjYxOTZ8aW1hZ2UvcG5nfDg5NjM4MzM5NTQzMzQvMDMxMzAwMTdfTEFTQ0FSXzAzMTcwMDA3X09TT1JOT18wMzE3MDAwOF9SRUNMVVNfMDMxOTAwMDJfVEFDT1JBX1dFTERJTkdfTEVBVEhFUl9TRVRfYmFja19tb2RlbC50aWYucG5nfDlhZDIzNjI1OGViZjMwYTc3YmQzZDg3MjBlZGJmZTczMzhlYjY5NzhjYTBlZWJiZmEyZDRjMzM0YzI0MGZiYjk</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w0NzcwNjV8aW1hZ2UvcG5nfDg5NjM4MzQyMTY0NzgvMDMxMzAwMTdfTEFTQ0FSXzAzMTcwMDA3X09TT1JOT18wMzE3MDAwOF9SRUNMVVNfMDMxOTAwMDJfVEFDT1JBX1dFTERJTkdfTEVBVEhFUl9TRVRfZnJvbnQudGlmLnBuZ3wzY2I2ZjNlNzIwNGJhNzg3MzI5ZmY2YTFlZDIyMjM3N2JlMTU2YjVkZTc1NWQxOTU4OTVjYTFjYTRiZTQ2MzFj</IMGURL_ALTERNATIVE>
+   </SHOPITEM>
+   <SHOPITEM>
       <ITEM_ID>0317001099999</ITEM_ID>
       <PRODUCTNAME>Tychem 6000 F návlek na pažu sivý</PRODUCTNAME>
       <PRODUCT>Tychem 6000 F návlek na pažu sivý</PRODUCT>

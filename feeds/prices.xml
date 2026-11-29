@@ -17108,6 +17108,9 @@
    <product code="03170002" title="Tyvek 500 návlek na pažu dl.50cm">
       <variant code="0317000200850" title="Tyvek 500 návlek na pažu dl.50cm" price="0.935" currency="EUR" unit="KS"/>
    </product>
+   <product code="0317000799999" title="OSORNO zváračský rukáv pravý">
+      <variant code="0317000799999" title="OSORNO zváračský rukáv pravý" price="21.978" currency="EUR" unit="KS"/>
+   </product>
    <product code="0317001099999" title="Tychem 6000 F návlek na pažu sivý">
       <variant code="0317001099999" title="Tychem 6000 F návlek na pažu sivý" price="3.722" currency="EUR" unit="KS"/>
    </product>
