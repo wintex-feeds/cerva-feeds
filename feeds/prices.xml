@@ -6096,12 +6096,10 @@
       <variant code="0202072182038" title="BK FARMER O2 CI SRC členok 38 bežová" price="68.612" currency="EUR" unit="PÁR"/>
       <variant code="0202072182037" title="BK FARMER O2 CI SRC členok 37 bežová" price="68.612" currency="EUR" unit="PÁR"/>
       <variant code="0202072182036" title="BK FARMER O2 CI SRC členok 36 bežová" price="68.612" currency="EUR" unit="PÁR"/>
-      <variant code="0202072175046" title="BK FARMER O2 CI SRC členok 46 hnedá" price="68.612" currency="EUR" unit="PÁR"/>
       <variant code="0202072175041" title="BK FARMER O2 CI SRC členok 41 hnedá" price="68.612" currency="EUR" unit="PÁR"/>
       <variant code="0202072175039" title="BK FARMER O2 CI SRC členok 39 hnedá" price="68.612" currency="EUR" unit="PÁR"/>
       <variant code="0202072175037" title="BK FARMER O2 CI SRC členok 37 hnedá" price="68.612" currency="EUR" unit="PÁR"/>
       <variant code="0202072160047" title="BK FARMER O2 CI SRC členok 47 čierna" price="68.612" currency="EUR" unit="PÁR"/>
-      <variant code="0202072160046" title="BK FARMER O2 CI SRC členok 46 čierna" price="68.612" currency="EUR" unit="PÁR"/>
       <variant code="0202072160042" title="BK FARMER O2 CI SRC členok 42 čierna" price="68.612" currency="EUR" unit="PÁR"/>
       <variant code="0202072160041" title="BK FARMER O2 CI SRC členok 41 čierna" price="68.612" currency="EUR" unit="PÁR"/>
       <variant code="0202072160040" title="BK FARMER O2 CI SRC členok 40 čierna" price="68.612" currency="EUR" unit="PÁR"/>
@@ -7468,6 +7466,16 @@
       <variant code="0204010314041" title="GLENROE 700A prsačky 41 olivová" price="111.18" currency="EUR" unit="PÁR"/>
       <variant code="0204010314040" title="GLENROE 700A prsačky 40 olivová" price="111.18" currency="EUR" unit="PÁR"/>
       <variant code="0204010314039" title="GLENROE 700A prsačky 39 olivová" price="111.18" currency="EUR" unit="PÁR"/>
+   </product>
+   <product code="02040105" title="COLDMAX zateplené čižmy">
+      <variant code="0204010560046" title="COLDMAX zateplené čižmy 46 čierna" price="23.52" currency="EUR" unit="PÁR"/>
+      <variant code="0204010560045" title="COLDMAX zateplené čižmy 45 čierna" price="23.52" currency="EUR" unit="PÁR"/>
+      <variant code="0204010560044" title="COLDMAX zateplené čižmy 44 čierna" price="23.52" currency="EUR" unit="PÁR"/>
+      <variant code="0204010560042" title="COLDMAX zateplené čižmy 42 čierna" price="23.52" currency="EUR" unit="PÁR"/>
+      <variant code="0204010560041" title="COLDMAX zateplené čižmy 41 čierna" price="23.52" currency="EUR" unit="PÁR"/>
+      <variant code="0204010560040" title="COLDMAX zateplené čižmy 40 čierna" price="23.52" currency="EUR" unit="PÁR"/>
+      <variant code="0204010560038" title="COLDMAX zateplené čižmy 38 čierna" price="23.52" currency="EUR" unit="PÁR"/>
+      <variant code="0204010560036" title="COLDMAX zateplené čižmy 36 čierna" price="23.52" currency="EUR" unit="PÁR"/>
    </product>
    <product code="02040106" title="BC SAFETY S5 SRA čižmy">
       <variant code="0204010670048" title="BC SAFETY S5 SRA čižmy 48 žltá" price="19.845" currency="EUR" unit="PÁR"/>
