@@ -6100,7 +6100,6 @@
       <variant code="0202072175039" title="BK FARMER O2 CI SRC členok 39 hnedá" price="68.612" currency="EUR" unit="PÁR"/>
       <variant code="0202072175037" title="BK FARMER O2 CI SRC členok 37 hnedá" price="68.612" currency="EUR" unit="PÁR"/>
       <variant code="0202072160047" title="BK FARMER O2 CI SRC členok 47 čierna" price="68.612" currency="EUR" unit="PÁR"/>
-      <variant code="0202072160042" title="BK FARMER O2 CI SRC členok 42 čierna" price="68.612" currency="EUR" unit="PÁR"/>
       <variant code="0202072160041" title="BK FARMER O2 CI SRC členok 41 čierna" price="68.612" currency="EUR" unit="PÁR"/>
       <variant code="0202072160040" title="BK FARMER O2 CI SRC členok 40 čierna" price="68.612" currency="EUR" unit="PÁR"/>
       <variant code="0202072160039" title="BK FARMER O2 CI SRC členok 39 čierna" price="68.612" currency="EUR" unit="PÁR"/>
@@ -17147,7 +17146,6 @@
       <variant code="0318000799005" title="Tychem 6000 F návlek na obuv vysoký" price="6.606" currency="EUR" unit="KS"/>
    </product>
    <product code="03180009" title="ANSELL  64-569(SC-36BCPE)návlek obuv">
-      <variant code="0318000940841" title="Ansell 64-569(100ks)návl.obuv PE mod41cm" price="6.68" currency="EUR" unit="BAL"/>
       <variant code="0318000940836" title="Ansell 64-569(100ks)návl.obuv PE mod36cm" price="6.68" currency="EUR" unit="BAL"/>
    </product>
    <product code="0318001399999" title="Tyvek 500 níz.náv.obuv antisl.POSA 36-42">
@@ -18724,7 +18722,6 @@
       <variant code="0351003964068" title="MAX VIVO RFLX bunda černá/žltá 68" price="44.67" currency="EUR" unit="KS"/>
       <variant code="0351003964066" title="MAX VIVO RFLX bunda černá/žltá 66" price="44.67" currency="EUR" unit="KS"/>
       <variant code="0351003964062" title="MAX VIVO RFLX bunda černá/žltá 62" price="44.67" currency="EUR" unit="KS"/>
-      <variant code="0351003964060" title="MAX VIVO RFLX bunda černá/žltá 60" price="44.67" currency="EUR" unit="KS"/>
       <variant code="0351003964056" title="MAX VIVO RFLX bunda černá/žltá 56" price="44.67" currency="EUR" unit="KS"/>
       <variant code="0351003964054" title="MAX VIVO RFLX bunda černá/žltá 54" price="44.67" currency="EUR" unit="KS"/>
       <variant code="0351003964052" title="MAX VIVO RFLX bunda černá/žltá 52" price="44.67" currency="EUR" unit="KS"/>
