@@ -1738,13 +1738,6 @@
       <variant code="0108019499070" title="Ansell 11-816 HyFlex rukavice - 7" price="4.87" currency="EUR" unit="PÁR"/>
       <variant code="0108019499060" title="Ansell 11-816 HyFlex rukavice - 6" price="4.87" currency="EUR" unit="PÁR"/>
    </product>
-   <product code="01080203" title="HANDS-ON bavlna/latex rukavice">
-      <variant code="0108020399110" title="HANDS-ON bavlna/latex rukavice - 11" price="2.809" currency="EUR" unit="PÁR"/>
-      <variant code="0108020399100" title="HANDS-ON bavlna/latex rukavice - 10" price="2.809" currency="EUR" unit="PÁR"/>
-      <variant code="0108020399090" title="HANDS-ON bavlna/latex rukavice - 9" price="2.809" currency="EUR" unit="PÁR"/>
-      <variant code="0108020399080" title="HANDS-ON bavlna/latex rukavice - 8" price="2.809" currency="EUR" unit="PÁR"/>
-      <variant code="0108020399070" title="HANDS-ON bavlna/latex rukavice - 7" price="2.809" currency="EUR" unit="PÁR"/>
-   </product>
    <product code="01080204" title="TB 700COOL nitrilové rukavice">
       <variant code="0108020499100" title="TB 700COOL nitrilové rukavice - 10" price="4.297" currency="EUR" unit="PÁR"/>
       <variant code="0108020499090" title="TB 700COOL nitrilové rukavice - 9" price="4.297" currency="EUR" unit="PÁR"/>
@@ -2539,15 +2532,6 @@
       <variant code="0110006799090" title="Alphatec 87-900(Bi-Colour) rukavice - 9" price="3.015" currency="EUR" unit="PÁR"/>
       <variant code="0110006799080" title="Alphatec 87-900(Bi-Colour) rukavice - 8" price="3.015" currency="EUR" unit="PÁR"/>
       <variant code="0110006799070" title="Alphatec 87-900(Bi-Colour) rukavice 7.5" price="3.015" currency="EUR" unit="PÁR"/>
-   </product>
-   <product code="01100083" title="UNIVERSAL AS rukavice 32 cm">
-      <variant code="0110008340105" title="UNIVERSAL AS rukavice 32 cm modrá 10" price="7.8" currency="EUR" unit="PÁR"/>
-      <variant code="0110008310105" title="UNIVERSAL AS rukavice 32 cm zelená 10" price="9.096" currency="EUR" unit="PÁR"/>
-   </product>
-   <product code="01100085" title="UNIVERSAL AS rukavice 40 cm">
-      <variant code="0110008510090" title="UNIVERSAL AS rukavice 40 cm zelená 9" price="9.589" currency="EUR" unit="PÁR"/>
-      <variant code="0110008510080" title="UNIVERSAL AS rukavice 40 cm zelená 8" price="9.589" currency="EUR" unit="PÁR"/>
-      <variant code="0110008510070" title="UNIVERSAL AS rukavice 40 cm zelená 7" price="9.589" currency="EUR" unit="PÁR"/>
    </product>
    <product code="01100093" title="Ansell AlphaTec 38520 rukavice">
       <variant code="0110009399100" title="Ansell AlphaTec 38520 rukavice - 10" price="75.223" currency="EUR" unit="PÁR"/>
@@ -4927,7 +4911,6 @@
    </product>
    <product code="02010628" title="ENERGY S1PL FO SR poltop.">
       <variant code="0201062840050" title="ENERGY S1PL FO SR poltop. modrá 50" price="69.634" currency="EUR" unit="PÁR"/>
-      <variant code="0201062840049" title="ENERGY S1PL FO SR poltop. modrá 49" price="69.634" currency="EUR" unit="PÁR"/>
       <variant code="0201062840048" title="ENERGY S1PL FO SR poltop. modrá 48" price="69.634" currency="EUR" unit="PÁR"/>
       <variant code="0201062840047" title="ENERGY S1PL FO SR poltop. modrá 47" price="69.634" currency="EUR" unit="PÁR"/>
       <variant code="0201062840044" title="ENERGY S1PL FO SR poltop. modrá 44" price="69.634" currency="EUR" unit="PÁR"/>
@@ -16246,12 +16229,6 @@
       <variant code="0313004080999" title="NANTOU zástera biela -" price="59.194" currency="EUR" unit="KS"/>
       <variant code="0313004050999" title="NANTOU zástera royal modrá -" price="59.194" currency="EUR" unit="KS"/>
    </product>
-   <product code="03130041" title="SK Zástera krátka s vreckom">
-      <variant code="0313004160999" title="SK Zástera krátka s vreckom čierna -" price="10.533" currency="EUR" unit="KS"/>
-   </product>
-   <product code="03130042" title="SK Zástera na krk s bielymi pásmi">
-      <variant code="0313004260999" title="SK Zástera na krk s bielymi pás čierna -" price="11.72" currency="EUR" unit="KS"/>
-   </product>
    <product code="03130043" title="BOULOGNE zástera">
       <variant code="0313004380005" title="BOULOGNE zástera biela XXL" price="96.71" currency="EUR" unit="KS"/>
       <variant code="0313004380004" title="BOULOGNE zástera biela XL" price="96.71" currency="EUR" unit="KS"/>
@@ -23478,9 +23455,6 @@
    <product code="0501041899999" title="Okuliare BV 24 ZVAR 6">
       <variant code="0501041899999" title="Okuliare BV 24 ZVAR 6" price="23.515" currency="EUR" unit="KS"/>
    </product>
-   <product code="0501042099999" title="Okuliare BV 38 číre">
-      <variant code="0501042099999" title="Okuliare BV 38 číre" price="11.51" currency="EUR" unit="KS"/>
-   </product>
    <product code="05010422" title="Okuliare IS FINNEY AF, AS">
       <variant code="0501042281999" title="Okuliare IS FINNEY AF, AS číre" price="7.56" currency="EUR" unit="KS"/>
       <variant code="0501042206999" title="Okuliare IS FINNEY AF, AS dymové" price="7.386" currency="EUR" unit="KS"/>
@@ -26199,9 +26173,6 @@
    <product code="0707001799999" title="3M Fit Test Kit horký FT-30">
       <variant code="0707001799999" title="3M Fit Test Kit horký FT-30" price="Bude upresnené" currency="" unit="SET"/>
    </product>
-   <product code="07080009" title="NEURUM CAMOU rúško">
-      <variant code="0708000955999" title="NEURUM CAMOU rúško petrolejová -" price="1.052" currency="EUR" unit="KS"/>
-   </product>
    <product code="07080014" title="HYGOTRENDY VIRAZON 50ks rúška 3vrstvá">
       <variant code="0708001460999" title="HYGOTRENDY VIRAZON 50ks rúška 3vr čierna" price="1.558" currency="EUR" unit="BOX"/>
       <variant code="0708001440999" title="HYGOTRENDY VIRAZON 50ks rúška 3vrs modrá" price="2.049" currency="EUR" unit="BOX"/>
@@ -27145,9 +27116,6 @@
    <product code="9911012999999" title="PLUM Wound&amp;Eyewash Plan">
       <variant code="9911012999999" title="PLUM Wound&amp;Eyewash Plan" price="Bude upresnené" currency="" unit="KS"/>
    </product>
-   <product code="9912004399999" title="TILIA krém nechtík 100ml/12 ks">
-      <variant code="9912004399999" title="TILIA krém nechtík 100ml/12 ks" price="Bude upresnené" currency="" unit="KA1"/>
-   </product>
    <product code="9912004499999" title="TILIA krém Silver 100ml/12 ks">
       <variant code="9912004499999" title="TILIA krém Silver 100ml/12 ks" price="Bude upresnené" currency="" unit="KA1"/>
    </product>
@@ -27174,15 +27142,6 @@
    </product>
    <product code="9913000499999" title="HYGOTRENDY tekuté mýdlo 5L modré">
       <variant code="9913000499999" title="HYGOTRENDY tekuté mýdlo 5L modré" price="6.64" currency="EUR" unit="KS"/>
-   </product>
-   <product code="9915000899999" title="ISOLDA krém na ruky aloe vera panth100ml">
-      <variant code="9915000899999" title="ISOLDA krém na ruky aloe vera panth100ml" price="1.2" currency="EUR" unit="KS"/>
-   </product>
-   <product code="9915002299999" title="ISOLDA krém na ruky,lanolin,rakyt. 100ml">
-      <variant code="9915002299999" title="ISOLDA krém na ruky,lanolin,rakyt. 100ml" price="1.5" currency="EUR" unit="KS"/>
-   </product>
-   <product code="9915002399999" title="ISOLDA krém na ruky šalvia,biotín, 100ml">
-      <variant code="9915002399999" title="ISOLDA krém na ruky šalvia,biotín, 100ml" price="1.6" currency="EUR" unit="KS"/>
    </product>
    <product code="99200001" title="Uterák 50x100 cm">
       <variant code="9920000152999" title="Uterák 50x100 cm sv. modrá" price="7.142" currency="EUR" unit="KS"/>
@@ -27478,20 +27437,8 @@
    <product code="9999001099999" title="Figurína pánská - MPR-71">
       <variant code="9999001099999" title="Figurína pánská - MPR-71" price="Bude upresnené" currency="" unit="KS"/>
    </product>
-   <product code="9999011499999" title="Zmeták Eko s tyčou Klasic">
-      <variant code="9999011499999" title="Zmeták Eko s tyčou Klasic" price="Bude upresnené" currency="" unit="KS"/>
-   </product>
-   <product code="9999011599999" title="Lopatka s metličkou">
-      <variant code="9999011599999" title="Lopatka s metličkou" price="Bude upresnené" currency="" unit="SET"/>
-   </product>
-   <product code="9999011699999" title="Metla ciroková">
-      <variant code="9999011699999" title="Metla ciroková" price="Bude upresnené" currency="" unit="KS"/>
-   </product>
-   <product code="9999011799999" title="Metla priemyselná drev. 25 cm s  násadou">
-      <variant code="9999011799999" title="Metla priemyselná drev. 25 cm s  násadou" price="Bude upresnené" currency="" unit="KS"/>
-   </product>
-   <product code="9999011899999" title="Zmeták drevený ručný">
-      <variant code="9999011899999" title="Zmeták drevený ručný" price="Bude upresnené" currency="" unit="KS"/>
+   <product code="9999006399999" title="FREE HAND taška">
+      <variant code="9999006399999" title="FREE HAND taška" price="Bude upresnené" currency="" unit="KS"/>
    </product>
    <product code="9999012099999" title="Figurína detská10 let MFC-1018">
       <variant code="9999012099999" title="Figurína detská10 let MFC-1018" price="Bude upresnené" currency="" unit="KS"/>

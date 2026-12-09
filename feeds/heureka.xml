@@ -107820,316 +107820,6 @@
       <ITEMGROUP_ID>01080194</ITEMGROUP_ID>
    </SHOPITEM>
    <SHOPITEM>
-      <ITEM_ID>0108020399110</ITEM_ID>
-      <PRODUCTNAME>HANDS-ON bavlna/latex rukavice</PRODUCTNAME>
-      <PRODUCT>HANDS-ON bavlna/latex rukavice - 11</PRODUCT>
-      <DESCRIPTION/>
-      <URL>/sk/sk/hands-on-bavlna-latex-rukavice-11/p/01080203?cl=99&amp;s=01-110</URL>
-      <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w0MDMwMDl8aW1hZ2UvcG5nfDkwMDYzODk2NTc2MzAvMDEwODAyMDNfSEFORFNfT05fY290dG9uX2xhdGV4XzU1MHg0MzMudGlmLnBuZ3xiNWE2ZjAwNDJmNDIzOGM2ZTE0ZjdiNzYxNTBkMWNkY2JlOWY0ZmQ5ZTUwZmNjMjY4OWU2MTg3Yzc4ZWY5OWZl</IMGURL>
-      <PARAM>
-         <PARAM_NAME>Status</PARAM_NAME>
-         <VAL>Na objednávku</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Veľkosť</PARAM_NAME>
-         <VAL>11</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba</PARAM_NAME>
-         <VAL>-</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN 420:2003+A1:2009</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN 388:2016 | 2143</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>120 PÁR</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Rukavice</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Bezšvové rukavice</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Máčané a povrstvené</VAL>
-      </PARAM>
-      <MANUFACTURER>CERVA Benelux B.V.</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS>Ambachtstraat 10, 2861 EX Bergambacht, Netherlands</MANUFACTURER_POSTAL_ADDRESS>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Rukavice | Máčané a povrstvené | Bezšvové rukavice</CATEGORYTEXT>
-      <EAN>8717869003357</EAN>
-      <ITEMGROUP_ID>01080203</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
-      <ITEM_ID>0108020399100</ITEM_ID>
-      <PRODUCTNAME>HANDS-ON bavlna/latex rukavice</PRODUCTNAME>
-      <PRODUCT>HANDS-ON bavlna/latex rukavice - 10</PRODUCT>
-      <DESCRIPTION/>
-      <URL>/sk/sk/hands-on-bavlna-latex-rukavice-10/p/01080203?cl=99&amp;s=01-100</URL>
-      <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w0MDMwMDl8aW1hZ2UvcG5nfDkwMDYzODk2NTc2MzAvMDEwODAyMDNfSEFORFNfT05fY290dG9uX2xhdGV4XzU1MHg0MzMudGlmLnBuZ3xiNWE2ZjAwNDJmNDIzOGM2ZTE0ZjdiNzYxNTBkMWNkY2JlOWY0ZmQ5ZTUwZmNjMjY4OWU2MTg3Yzc4ZWY5OWZl</IMGURL>
-      <PARAM>
-         <PARAM_NAME>Status</PARAM_NAME>
-         <VAL>Na objednávku</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Veľkosť</PARAM_NAME>
-         <VAL>10</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba</PARAM_NAME>
-         <VAL>-</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN 420:2003+A1:2009</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN 388:2016 | 2143</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>120 PÁR</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Rukavice</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Bezšvové rukavice</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Máčané a povrstvené</VAL>
-      </PARAM>
-      <MANUFACTURER>CERVA Benelux B.V.</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS>Ambachtstraat 10, 2861 EX Bergambacht, Netherlands</MANUFACTURER_POSTAL_ADDRESS>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Rukavice | Máčané a povrstvené | Bezšvové rukavice</CATEGORYTEXT>
-      <EAN>8717869003340</EAN>
-      <ITEMGROUP_ID>01080203</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
-      <ITEM_ID>0108020399090</ITEM_ID>
-      <PRODUCTNAME>HANDS-ON bavlna/latex rukavice</PRODUCTNAME>
-      <PRODUCT>HANDS-ON bavlna/latex rukavice - 9</PRODUCT>
-      <DESCRIPTION/>
-      <URL>/sk/sk/hands-on-bavlna-latex-rukavice-9/p/01080203?cl=99&amp;s=01-090</URL>
-      <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w0MDMwMDl8aW1hZ2UvcG5nfDkwMDYzODk2NTc2MzAvMDEwODAyMDNfSEFORFNfT05fY290dG9uX2xhdGV4XzU1MHg0MzMudGlmLnBuZ3xiNWE2ZjAwNDJmNDIzOGM2ZTE0ZjdiNzYxNTBkMWNkY2JlOWY0ZmQ5ZTUwZmNjMjY4OWU2MTg3Yzc4ZWY5OWZl</IMGURL>
-      <PARAM>
-         <PARAM_NAME>Status</PARAM_NAME>
-         <VAL>Na objednávku</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Veľkosť</PARAM_NAME>
-         <VAL>9</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba</PARAM_NAME>
-         <VAL>-</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN 420:2003+A1:2009</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN 388:2016 | 2143</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>120 PÁR</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Rukavice</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Bezšvové rukavice</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Máčané a povrstvené</VAL>
-      </PARAM>
-      <MANUFACTURER>CERVA Benelux B.V.</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS>Ambachtstraat 10, 2861 EX Bergambacht, Netherlands</MANUFACTURER_POSTAL_ADDRESS>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Rukavice | Máčané a povrstvené | Bezšvové rukavice</CATEGORYTEXT>
-      <EAN>8717869003333</EAN>
-      <ITEMGROUP_ID>01080203</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
-      <ITEM_ID>0108020399080</ITEM_ID>
-      <PRODUCTNAME>HANDS-ON bavlna/latex rukavice</PRODUCTNAME>
-      <PRODUCT>HANDS-ON bavlna/latex rukavice - 8</PRODUCT>
-      <DESCRIPTION/>
-      <URL>/sk/sk/hands-on-bavlna-latex-rukavice-8/p/01080203?cl=99&amp;s=01-080</URL>
-      <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w0MDMwMDl8aW1hZ2UvcG5nfDkwMDYzODk2NTc2MzAvMDEwODAyMDNfSEFORFNfT05fY290dG9uX2xhdGV4XzU1MHg0MzMudGlmLnBuZ3xiNWE2ZjAwNDJmNDIzOGM2ZTE0ZjdiNzYxNTBkMWNkY2JlOWY0ZmQ5ZTUwZmNjMjY4OWU2MTg3Yzc4ZWY5OWZl</IMGURL>
-      <PARAM>
-         <PARAM_NAME>Status</PARAM_NAME>
-         <VAL>Na objednávku</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Veľkosť</PARAM_NAME>
-         <VAL>8</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba</PARAM_NAME>
-         <VAL>-</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN 420:2003+A1:2009</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN 388:2016 | 2143</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>120 PÁR</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Rukavice</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Bezšvové rukavice</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Máčané a povrstvené</VAL>
-      </PARAM>
-      <MANUFACTURER>CERVA Benelux B.V.</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS>Ambachtstraat 10, 2861 EX Bergambacht, Netherlands</MANUFACTURER_POSTAL_ADDRESS>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Rukavice | Máčané a povrstvené | Bezšvové rukavice</CATEGORYTEXT>
-      <EAN>8717869003326</EAN>
-      <ITEMGROUP_ID>01080203</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
-      <ITEM_ID>0108020399070</ITEM_ID>
-      <PRODUCTNAME>HANDS-ON bavlna/latex rukavice</PRODUCTNAME>
-      <PRODUCT>HANDS-ON bavlna/latex rukavice - 7</PRODUCT>
-      <DESCRIPTION/>
-      <URL>/sk/sk/hands-on-bavlna-latex-rukavice-7/p/01080203?cl=99&amp;s=01-070</URL>
-      <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w0MDMwMDl8aW1hZ2UvcG5nfDkwMDYzODk2NTc2MzAvMDEwODAyMDNfSEFORFNfT05fY290dG9uX2xhdGV4XzU1MHg0MzMudGlmLnBuZ3xiNWE2ZjAwNDJmNDIzOGM2ZTE0ZjdiNzYxNTBkMWNkY2JlOWY0ZmQ5ZTUwZmNjMjY4OWU2MTg3Yzc4ZWY5OWZl</IMGURL>
-      <PARAM>
-         <PARAM_NAME>Status</PARAM_NAME>
-         <VAL>Na objednávku</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Veľkosť</PARAM_NAME>
-         <VAL>7</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba</PARAM_NAME>
-         <VAL>-</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN 420:2003+A1:2009</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN 388:2016 | 2143</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>120 PÁR</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Rukavice</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Bezšvové rukavice</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Máčané a povrstvené</VAL>
-      </PARAM>
-      <MANUFACTURER>CERVA Benelux B.V.</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS>Ambachtstraat 10, 2861 EX Bergambacht, Netherlands</MANUFACTURER_POSTAL_ADDRESS>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Rukavice | Máčané a povrstvené | Bezšvové rukavice</CATEGORYTEXT>
-      <EAN>8717869003319</EAN>
-      <ITEMGROUP_ID>01080203</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
       <ITEM_ID>0108020499100</ITEM_ID>
       <PRODUCTNAME>TB 700COOL nitrilové rukavice</PRODUCTNAME>
       <PRODUCT>TB 700COOL nitrilové rukavice - 10</PRODUCT>
@@ -155303,6 +154993,10 @@ Tieto 5-prstové bezšvové rukavice sú vyrobené z bielej recyklovanej polyest
       <URL>/sk/sk/universal-as-153811-10-35-cm-zelena-10/p/01100025?cl=99&amp;s=01-105</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMzQ4MTA5fGltYWdlL3BuZ3w4OTUwMjExNDc3NTM0LzAxMTAwMDI1X1VOSVZFUlNBTF9hbnRpX3NsaXBfMzVjbV9ncmVlbi50aWYucG5nfDFkNWYwYzdlYWJiMTMwZDU2NjZlMjA0MmYxZDZiNDlhMjRkY2RmMGIzZWUzOTdhN2FjMjRjOWFmMDAxOTQ5OGU</IMGURL>
       <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
+      <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>10</VAL>
       </PARAM>
@@ -161594,480 +161288,6 @@ Tieto 5-prstové bezšvové rukavice sú vyrobené z bielej recyklovanej polyest
       <ITEMGROUP_ID>01100067</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxNjAxOTV8aW1hZ2UvcG5nfDkyNDk3ODM2NDQxOTAvMDExMDAwNjc5OV9BTFBIQVRFQ19CSV9DT0xPVVJfZ2xvdmVzLTAxLmpwZ3wxNGMxOTQ2ZjUyN2UyYmNkZGM5MjhhZWEzYjZjZjFlODliM2QyZWJlNWJlN2NjMjA0NzQ5YTY2NzRiNDNlNGQ2</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1OTk0MDR8aW1hZ2UvcG5nfDg5ODE1Nzc3MjgwMzAvMDExMDAwNjdfQWxwaGFUZWNfODctOTAwX2FwcGxpY2F0aW9uLnRpZi5wbmd8MDgwMWJiZmVjN2Q4MTNiMWE4YmVhYzYxYTc5MTFiNWM5NzQ1N2U0N2Y0YmZhYzJiNjI0YzJhZjM2Nzk5YmYxNA</IMGURL_ALTERNATIVE>
-   </SHOPITEM>
-   <SHOPITEM>
-      <ITEM_ID>0110008340105</ITEM_ID>
-      <PRODUCTNAME>UNIVERSAL AS rukavice 32 cm</PRODUCTNAME>
-      <PRODUCT>UNIVERSAL AS rukavice 32 cm modrá 10</PRODUCT>
-      <DESCRIPTION>• rukavice šité z bavlneného úpletu • máčané v PVC s obsahom nitrilu • s posypom granulovaného PVC v dlani • odolné mechanickým a chemickým rizikám • v celkovej dĺžke 32 cm • výrobca DG Tachov</DESCRIPTION>
-      <URL>/sk/sk/universal-as-rukavice-32-cm-modra-10/p/01100083?cl=40&amp;s=01-105</URL>
-      <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMzg2Mzk0fGltYWdlL3BuZ3w4OTUwMjE4NDg5ODg2LzAxMTAwMDgzX1VOSVZFUlNBTF9hbnRpX3NsaXBfMzJjbV9ibHVlLnRpZi5wbmd8NmJkNGU1MWExY2U4M2Q3N2I4M2RlYTEwYzJkMjkxYTg5NmZkZjhjMjg0Y2ZiNzIyZmZiNjI0ZDYxNDA3Y2IyMw</IMGURL>
-      <PARAM>
-         <PARAM_NAME>Veľkosť</PARAM_NAME>
-         <VAL>10</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba</PARAM_NAME>
-         <VAL>modrá</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba2</PARAM_NAME>
-         <VAL>modrá</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN ISO 21420:2020</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN 388:2016+A1:2018 | 3121X</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN ISO 374-1:2016+A1:2018 | typeA A2 J2 K6 L6 M4 N3 O2 P6 S6 T6</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Materiál máčania</PARAM_NAME>
-         <VAL>PVC</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Materiál podšívky rukavíc</PARAM_NAME>
-         <VAL>bavlna, Pletený</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Typ manžety</PARAM_NAME>
-         <VAL>slip-on</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Dĺžka</PARAM_NAME>
-         <VAL>32 cm</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vyrobené v EÚ</PARAM_NAME>
-         <VAL>Áno</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Oblasť máčania</PARAM_NAME>
-         <VAL>Úplny</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>1 PÁR</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Rukavice</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Chemické</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Chemicky odolné</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Mechanické</VAL>
-      </PARAM>
-      <MANUFACTURER>DG TACHOV s.r.o.</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS>Školní 2084, 347 01 Tachov, Česká republika</MANUFACTURER_POSTAL_ADDRESS>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Rukavice</CATEGORYTEXT>
-      <EAN>8591806092365</EAN>
-      <ITEMGROUP_ID>01100083</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
-      <ITEM_ID>0110008310105</ITEM_ID>
-      <PRODUCTNAME>UNIVERSAL AS rukavice 32 cm</PRODUCTNAME>
-      <PRODUCT>UNIVERSAL AS rukavice 32 cm zelená 10</PRODUCT>
-      <DESCRIPTION>• rukavice šité z bavlneného úpletu • máčané v PVC s obsahom nitrilu • s posypom granulovaného PVC v dlani • odolné mechanickým a chemickým rizikám • v celkovej dĺžke 32 cm • výrobca DG Tachov</DESCRIPTION>
-      <URL>/sk/sk/universal-as-rukavice-32-cm-zelena-10/p/01100083?cl=10&amp;s=01-105</URL>
-      <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMzA3NDg2fGltYWdlL3BuZ3w4OTUwMjE4Njg2NDk0LzAxMTAwMDgzX1VOSVZFUlNBTF9hbnRpX3NsaXBfMzJjbV9ncmVlbi50aWYucG5nfGJlODk1ZWQ2YWJhOTE3YzBhMjlkY2U0MTIyZTZjNWZhMDBkNGZmYzcxYzIxYjI1YTVkMzIwYWUxOTRlZWJlMTc</IMGURL>
-      <PARAM>
-         <PARAM_NAME>Status</PARAM_NAME>
-         <VAL>Výbeh s náhradou</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Veľkosť</PARAM_NAME>
-         <VAL>10</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba</PARAM_NAME>
-         <VAL>zelená</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba2</PARAM_NAME>
-         <VAL>zelená</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN ISO 21420:2020</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN 388:2016+A1:2018 | 3121X</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN ISO 374-1:2016+A1:2018 | typeA A2 J2 K6 L6 M4 N3 O2 P6 S6 T6</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Materiál máčania</PARAM_NAME>
-         <VAL>PVC</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Materiál podšívky rukavíc</PARAM_NAME>
-         <VAL>bavlna, Pletený</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Typ manžety</PARAM_NAME>
-         <VAL>slip-on</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Dĺžka</PARAM_NAME>
-         <VAL>32 cm</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vyrobené v EÚ</PARAM_NAME>
-         <VAL>Áno</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Oblasť máčania</PARAM_NAME>
-         <VAL>Úplny</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>1 PÁR</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Rukavice</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Chemické</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Chemicky odolné</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Mechanické</VAL>
-      </PARAM>
-      <MANUFACTURER>DG TACHOV s.r.o.</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS>Školní 2084, 347 01 Tachov, Česká republika</MANUFACTURER_POSTAL_ADDRESS>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Rukavice</CATEGORYTEXT>
-      <EAN>8591806092334</EAN>
-      <ITEMGROUP_ID>01100083</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
-      <ITEM_ID>0110008510090</ITEM_ID>
-      <PRODUCTNAME>UNIVERSAL AS rukavice 40 cm</PRODUCTNAME>
-      <PRODUCT>UNIVERSAL AS rukavice 40 cm zelená 9</PRODUCT>
-      <DESCRIPTION>• rukavice šité z bavlneného úpletu • máčané v PVC s obsahom nitrilu • s posypom granulovaného PVC v dlani • odolné mechanickým a chemickým rizikám • v celkovej dĺžke 45 cm • výrobca DG Tachov</DESCRIPTION>
-      <URL>/sk/sk/universal-as-rukavice-40-cm-zelena-9/p/01100085?cl=10&amp;s=01-090</URL>
-      <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMjcwNzUzfGltYWdlL3BuZ3w4OTUwMjE5MDc5NzEwLzAxMTAwMDg1X1VOSVZFUlNBTF9hbnRpX3NsaXBfNDBjbV9ncmVlbi50aWYucG5nfDlhYWQ4NmI0OTkzNTc1MTFkNzYyOTljZjM4YjA3MjY1ZTY5NDViODMxZTcxODQwNDI3ZDc3NWU4YmFhMGM3Y2Y</IMGURL>
-      <PARAM>
-         <PARAM_NAME>Veľkosť</PARAM_NAME>
-         <VAL>9</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba</PARAM_NAME>
-         <VAL>zelená</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba2</PARAM_NAME>
-         <VAL>zelená</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN ISO 21420:2020</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN 388:2016+A1:2018 | 3121X</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN ISO 374-1:2016+A1:2018 | typeA A2 J2 K6 L6 M4 N3 O2 P6 S6 T6</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Materiál máčania</PARAM_NAME>
-         <VAL>PVC</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Materiál podšívky rukavíc</PARAM_NAME>
-         <VAL>bavlna, Pletený</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Typ manžety</PARAM_NAME>
-         <VAL>slip-on</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Dĺžka</PARAM_NAME>
-         <VAL>40 cm</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vyrobené v EÚ</PARAM_NAME>
-         <VAL>Áno</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Oblasť máčania</PARAM_NAME>
-         <VAL>Úplny</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>1 PÁR</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Rukavice</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Chemické</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Chemicky odolné</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Mechanické</VAL>
-      </PARAM>
-      <MANUFACTURER>DG TACHOV s.r.o.</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS>Školní 2084, 347 01 Tachov, Česká republika</MANUFACTURER_POSTAL_ADDRESS>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Rukavice</CATEGORYTEXT>
-      <EAN>8591806092402</EAN>
-      <ITEMGROUP_ID>01100085</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
-      <ITEM_ID>0110008510080</ITEM_ID>
-      <PRODUCTNAME>UNIVERSAL AS rukavice 40 cm</PRODUCTNAME>
-      <PRODUCT>UNIVERSAL AS rukavice 40 cm zelená 8</PRODUCT>
-      <DESCRIPTION>• rukavice šité z bavlneného úpletu • máčané v PVC s obsahom nitrilu • s posypom granulovaného PVC v dlani • odolné mechanickým a chemickým rizikám • v celkovej dĺžke 45 cm • výrobca DG Tachov</DESCRIPTION>
-      <URL>/sk/sk/universal-as-rukavice-40-cm-zelena-8/p/01100085?cl=10&amp;s=01-080</URL>
-      <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMjcwNzUzfGltYWdlL3BuZ3w4OTUwMjE5MDc5NzEwLzAxMTAwMDg1X1VOSVZFUlNBTF9hbnRpX3NsaXBfNDBjbV9ncmVlbi50aWYucG5nfDlhYWQ4NmI0OTkzNTc1MTFkNzYyOTljZjM4YjA3MjY1ZTY5NDViODMxZTcxODQwNDI3ZDc3NWU4YmFhMGM3Y2Y</IMGURL>
-      <PARAM>
-         <PARAM_NAME>Veľkosť</PARAM_NAME>
-         <VAL>8</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba</PARAM_NAME>
-         <VAL>zelená</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba2</PARAM_NAME>
-         <VAL>zelená</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN ISO 21420:2020</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN 388:2016+A1:2018 | 3121X</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN ISO 374-1:2016+A1:2018 | typeA A2 J2 K6 L6 M4 N3 O2 P6 S6 T6</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Materiál máčania</PARAM_NAME>
-         <VAL>PVC</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Materiál podšívky rukavíc</PARAM_NAME>
-         <VAL>bavlna, Pletený</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Typ manžety</PARAM_NAME>
-         <VAL>slip-on</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Dĺžka</PARAM_NAME>
-         <VAL>40 cm</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vyrobené v EÚ</PARAM_NAME>
-         <VAL>Áno</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Oblasť máčania</PARAM_NAME>
-         <VAL>Úplny</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>1 PÁR</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Rukavice</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Chemické</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Chemicky odolné</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Mechanické</VAL>
-      </PARAM>
-      <MANUFACTURER>DG TACHOV s.r.o.</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS>Školní 2084, 347 01 Tachov, Česká republika</MANUFACTURER_POSTAL_ADDRESS>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Rukavice</CATEGORYTEXT>
-      <EAN>8591806092396</EAN>
-      <ITEMGROUP_ID>01100085</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
-      <ITEM_ID>0110008510070</ITEM_ID>
-      <PRODUCTNAME>UNIVERSAL AS rukavice 40 cm</PRODUCTNAME>
-      <PRODUCT>UNIVERSAL AS rukavice 40 cm zelená 7</PRODUCT>
-      <DESCRIPTION>• rukavice šité z bavlneného úpletu • máčané v PVC s obsahom nitrilu • s posypom granulovaného PVC v dlani • odolné mechanickým a chemickým rizikám • v celkovej dĺžke 45 cm • výrobca DG Tachov</DESCRIPTION>
-      <URL>/sk/sk/universal-as-rukavice-40-cm-zelena-7/p/01100085?cl=10&amp;s=01-070</URL>
-      <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMjcwNzUzfGltYWdlL3BuZ3w4OTUwMjE5MDc5NzEwLzAxMTAwMDg1X1VOSVZFUlNBTF9hbnRpX3NsaXBfNDBjbV9ncmVlbi50aWYucG5nfDlhYWQ4NmI0OTkzNTc1MTFkNzYyOTljZjM4YjA3MjY1ZTY5NDViODMxZTcxODQwNDI3ZDc3NWU4YmFhMGM3Y2Y</IMGURL>
-      <PARAM>
-         <PARAM_NAME>Veľkosť</PARAM_NAME>
-         <VAL>7</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba</PARAM_NAME>
-         <VAL>zelená</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba2</PARAM_NAME>
-         <VAL>zelená</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN ISO 21420:2020</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN 388:2016+A1:2018 | 3121X</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN ISO 374-1:2016+A1:2018 | typeA A2 J2 K6 L6 M4 N3 O2 P6 S6 T6</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Materiál máčania</PARAM_NAME>
-         <VAL>PVC</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Materiál podšívky rukavíc</PARAM_NAME>
-         <VAL>bavlna, Pletený</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Typ manžety</PARAM_NAME>
-         <VAL>slip-on</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Dĺžka</PARAM_NAME>
-         <VAL>40 cm</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vyrobené v EÚ</PARAM_NAME>
-         <VAL>Áno</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Oblasť máčania</PARAM_NAME>
-         <VAL>Úplny</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>1 PÁR</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Rukavice</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Chemické</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Chemicky odolné</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Mechanické</VAL>
-      </PARAM>
-      <MANUFACTURER>DG TACHOV s.r.o.</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS>Školní 2084, 347 01 Tachov, Česká republika</MANUFACTURER_POSTAL_ADDRESS>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Rukavice</CATEGORYTEXT>
-      <EAN>8591806092389</EAN>
-      <ITEMGROUP_ID>01100085</ITEMGROUP_ID>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0110009399100</ITEM_ID>
@@ -379082,151 +378302,6 @@ Obuv neobsahuje kovové súčasti a je vybavená funkciou ESD. Preto je to ideá
       <MANUFACTURER_ELECTRONIC_ADDRESS>https://www.pandasafety.com/</MANUFACTURER_ELECTRONIC_ADDRESS>
       <CATEGORYTEXT>Produkty | Obuv | Poltopánky</CATEGORYTEXT>
       <EAN>8028027729508</EAN>
-      <ITEMGROUP_ID>02010628</ITEMGROUP_ID>
-      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5MTEwMTl8aW1hZ2UvcG5nfDkyOTQyNDAzODMwMDYvMDIwMTA2MjhfRU5FUkdZX1MxUFNfTUZfTEdfU1JfbG93X2JsdWVfQVNNX0RTQ18xNzg5LnBuZ3xhNTY3NDRmYmY3NTBiZTM5YWM2ZTdjMmRkOWI0NWY2YTg5ZGEzYzFjMzViMGM4ZmQ2Yjk2NzdkZDgwZmQ2MTll</IMGURL_ALTERNATIVE>
-      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w3MjMwMDF8aW1hZ2UvcG5nfDkyOTQyMzg2MTM1MzQvMDIwMTA2MjhfRU5FUkdZX1MxUFNfTUZfTEdfU1JfbG93X2JsdWVfc29sZV9EU0NfMTgxNy5wbmd8NzdiOTFiNjU5MGZiMWJmZmE1OTJjY2QxNjg5YWI5NjJlMDI4ZDQ5ZjFlZmE5NDk0ZTIxOTM1YjM2NDc4ODc1NQ</IMGURL_ALTERNATIVE>
-      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w3Nzc3MDZ8aW1hZ2UvcG5nfDkyNjgxODM3OTM2OTQvMDIwMTA2MjhfRU5FUkdZX1MxUFNfTEdfU1JfbG93X0RTQ181MDc3LmpwZ3wxNjYzOGU3YzYwOWUwMjMzMTAxNDJmMmNkZmViYzRjYjQ5YzA4OTkyN2ZmNzVhNWMyOWFiM2I4MDQ2MDAzODA1</IMGURL_ALTERNATIVE>
-   </SHOPITEM>
-   <SHOPITEM>
-      <ITEM_ID>0201062840049</ITEM_ID>
-      <PRODUCTNAME>ENERGY S1PL FO SR poltop.</PRODUCTNAME>
-      <PRODUCT>ENERGY S1PL FO SR poltop. modrá 49</PRODUCT>
-      <DESCRIPTION>Bezpečnostná poltopánka ENERGY certifikovaná v bezpečnostnej triede S1PL podľa normy EN ISO 20345:2022. Pohodlná a kvalitná bezpečnostná obuv vyrobená v Taliansku značkou Panda Safety je ideálnou voľbou pre suché prostredie, najmä vnútorné priestory, ako sú logistické centrá alebo výrobné haly (montáž a pod.). Podošva  TriDuraFlex z dvojzložkového PU obohatená o TPU výstuž päty poskytuje jedinečný komfort pri nosení aj vyzúvaní. Zaručuje tiež vyššiu odolnosť a absorpciu energie v oblasti päty. Kompozitná stielka proti prepichnutiu typu S, hliníková bezpečnostná tužinka. „Ladder grip“ v klenbe pre lepšiu priľnavosť pri pohybe po rebríkoch. Ľahký a priedušný textilný zvršok zosilnený vrstvou TPU v oblasti špičky pre zvýšenie odolnosti voči oderu a opotrebeniu.</DESCRIPTION>
-      <URL>/sk/sk/energy-s1pl-fo-sr-poltop.-modra-49/p/02010628?cl=40&amp;s=02-049</URL>
-      <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTY2MDExfGltYWdlL3BuZ3w5Mjk0MjM5NTMxMDM4LzAyMDEwNjI4X0VORVJHWV9TMVBTX01GX0xHX1NSX2xvd19ibHVlX0RTQ18xNzg5LnBuZ3xkMWEyZTJhMDhmOWU2ZWFhYzljZWM1NTI0OGE2MTVmZGNlNmFjMmVhYjI5NDlkMzk4YWViNTkyOTE5NWU5MmRl</IMGURL>
-      <PARAM>
-         <PARAM_NAME>Status</PARAM_NAME>
-         <VAL>Dopredaj</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Veľkosť</PARAM_NAME>
-         <VAL>49</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba</PARAM_NAME>
-         <VAL>modrá</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba2</PARAM_NAME>
-         <VAL>modrá</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Normy</PARAM_NAME>
-         <VAL>EN ISO 20345:2022 | S1 PS FO SR</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Materiál špičky</PARAM_NAME>
-         <VAL>hliník</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Materiál bezpečnostnej špice</PARAM_NAME>
-         <VAL>kompozit</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vrchný materiál</PARAM_NAME>
-         <VAL>textil</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Materiál podošvy</PARAM_NAME>
-         <VAL>dvojhustotný polyuretan</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Materiál podšívky obuvi</PARAM_NAME>
-         <VAL>Absorber</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vyrobené v EÚ</PARAM_NAME>
-         <VAL>Áno</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Priemysel</PARAM_NAME>
-         <VAL>Automobilový priemysel</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Priemysel</PARAM_NAME>
-         <VAL>Preprava a skladovanie</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Hmotnosť polpáru</PARAM_NAME>
-         <VAL>500 g</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vlastnosti</PARAM_NAME>
-         <VAL>Antistatická obuv - A</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vlastnosti</PARAM_NAME>
-         <VAL>Podošva odolná voči olejom - FO</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vlastnosti</PARAM_NAME>
-         <VAL>Protišmyková podošva - SR</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vlastnosti</PARAM_NAME>
-         <VAL>Priedušný zvršok</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vlastnosti</PARAM_NAME>
-         <VAL>Nekovová stielka proti prepichnutiu - PL, PS</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vlastnosti</PARAM_NAME>
-         <VAL>Absorpcia energie v päte - E</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vlastnosti</PARAM_NAME>
-         <VAL>Kovová tužinka v špičke - S</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vlastnosti</PARAM_NAME>
-         <VAL>Obuv vo veľkostiach do 50</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vlastnosti</PARAM_NAME>
-         <VAL>Podrážka s profilom na rebrík - LG</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vlastnosti</PARAM_NAME>
-         <VAL>Obuv vo veľkostiach od 35</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>1 PÁR</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Obuv</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Bezpečnostná obuv EN ISO 20345:2011</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Bezpečnostná obuv S1P / PL / PS</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Poltopánky</VAL>
-      </PARAM>
-      <MANUFACTURER>Panda Safety</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS>PANDA SAFETY — Calzaturificio Panda Sport S.r.l., Contrada Colucci 154, 72014 Cisternino (BR), Italy.</MANUFACTURER_POSTAL_ADDRESS>
-      <MANUFACTURER_ELECTRONIC_ADDRESS>https://www.pandasafety.com/</MANUFACTURER_ELECTRONIC_ADDRESS>
-      <CATEGORYTEXT>Produkty | Obuv | Poltopánky</CATEGORYTEXT>
-      <EAN>8028027729492</EAN>
       <ITEMGROUP_ID>02010628</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5MTEwMTl8aW1hZ2UvcG5nfDkyOTQyNDAzODMwMDYvMDIwMTA2MjhfRU5FUkdZX1MxUFNfTUZfTEdfU1JfbG93X2JsdWVfQVNNX0RTQ18xNzg5LnBuZ3xhNTY3NDRmYmY3NTBiZTM5YWM2ZTdjMmRkOWI0NWY2YTg5ZGEzYzFjMzViMGM4ZmQ2Yjk2NzdkZDgwZmQ2MTll</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w3MjMwMDF8aW1hZ2UvcG5nfDkyOTQyMzg2MTM1MzQvMDIwMTA2MjhfRU5FUkdZX1MxUFNfTUZfTEdfU1JfbG93X2JsdWVfc29sZV9EU0NfMTgxNy5wbmd8NzdiOTFiNjU5MGZiMWJmZmE1OTJjY2QxNjg5YWI5NjJlMDI4ZDQ5ZjFlZmE5NDk0ZTIxOTM1YjM2NDc4ODc1NQ</IMGURL_ALTERNATIVE>
@@ -814524,6 +813599,10 @@ Jedinečná kombinácia hydrofóbneho mikrovlákna a neoprénu vytvára odolný,
       <URL>/sk/sk/sioen-tornhill-bunda-cervena-l/p/03010301?cl=20&amp;s=03-003</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDQ4NDAyfGltYWdlL3BuZ3w4OTYwMDQ3Nzc1Nzc0LzAzMDEwMzAxX1RPUk5ISUxMXzYwOFpfUmVCa19TaUwudGlmLnBuZ3xkNjNiOWFmYjVjZWU4ZjVjZTk3MjE0OWZjZjU4M2EyMmI4ZjI5MzZjYWRlMjZmNmRhZTM0YWIwZGVjOGRiMTE4</IMGURL>
       <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Na objednávku</VAL>
+      </PARAM>
+      <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>L</VAL>
       </PARAM>
@@ -867202,6 +866281,10 @@ Jedinečná kombinácia hydrofóbneho mikrovlákna a neoprénu vytvára odolný,
       <DESCRIPTION>• vysoko viditeľné farby, ľahko rozpoznateľné v lese • zapínanie na zips na ľavej strane • vrecko s príklopkou • zapínanie rukávov na cvoky • odvetrávanie na chrbte • predĺžená zadná časť • UV ochrana UPF50+</DESCRIPTION>
       <URL>/sk/sk/sip-1xsk-bunda-cervena-zlta-xl/p/03010483?cl=33&amp;s=03-004</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDIzNzQyfGltYWdlL3BuZ3w4OTIyMDQ3Nzc0NzUwfDBiZjVjMDM1Y2ZjOGJjZDgzNmE4ZDJhZjdiZTMxOTE5YTQ3YjE1MDYwMDE2YTQyNzg1NWU4Y2VmZGRjNGMxYjE</IMGURL>
+      <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Na objednávku</VAL>
+      </PARAM>
       <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>XL</VAL>
@@ -1247697,6 +1246780,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03030181</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5MzE1MjR8aW1hZ2UvcG5nfDkzODI3Mzk3Mzg2NTQvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX0RTQ18yMzY1LnBuZ3w5MmIxZmMxYzI4ODEwNTMwODI5MThlODBjMWUwMmM3OTlmM2Y3NDA4NTU5NGFjNWZhNWVlYmUyYWI5NzQ1YzEz</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w3OTU5ODZ8aW1hZ2UvcG5nfDkzODI3NDU1Mzg1OTAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX0RTQ18yMzY2LnBuZ3wxZjdiYjY2OWI0ZGE0YmJhODUyMTg1NzA3OWZlYWUyMzY0MDdlYjA4ZDU3MjgxYThjZjRmYzRiYzM0YzRkZjkw</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MzA2NjZ8aW1hZ2UvcG5nfDkzOTU3MTUwODAyMjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUwNS5wbmd8ZmIzODIxMzZlNTdjMTExNzViYTZiZGFhNDBkZDY1NWU4NWJkNWYyZWY3NmMyMGFiMDRlY2U1Y2UyNWM4YzI3Zg</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w0ODUwNjN8aW1hZ2UvcG5nfDkzOTU3MDgzOTU1NTAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUxNi5wbmd8NWU5YjRmNDViYmY5ZjgzZmYzNmIyMjUzOGY4MDMyM2MyMmNlZjBjYTc2OWQ3MGNlOTI2OTNjYTA5NGI1ZjUxNg</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1Mjc0Nzl8aW1hZ2UvcG5nfDkzOTU2OTA4NjQ2NzAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUxOS5wbmd8MzIxNTJiOWUxYWZlMGM3YzgxOWFlNTkwNTQ0ZjhkNWI4M2E2NTNlYjFhMzM5OGE1MDY2OTJkYTU0ODc3ZGRmNg</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0303018190007</ITEM_ID>
@@ -1247829,6 +1246915,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03030181</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5MzE1MjR8aW1hZ2UvcG5nfDkzODI3Mzk3Mzg2NTQvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX0RTQ18yMzY1LnBuZ3w5MmIxZmMxYzI4ODEwNTMwODI5MThlODBjMWUwMmM3OTlmM2Y3NDA4NTU5NGFjNWZhNWVlYmUyYWI5NzQ1YzEz</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w3OTU5ODZ8aW1hZ2UvcG5nfDkzODI3NDU1Mzg1OTAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX0RTQ18yMzY2LnBuZ3wxZjdiYjY2OWI0ZGE0YmJhODUyMTg1NzA3OWZlYWUyMzY0MDdlYjA4ZDU3MjgxYThjZjRmYzRiYzM0YzRkZjkw</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MzA2NjZ8aW1hZ2UvcG5nfDkzOTU3MTUwODAyMjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUwNS5wbmd8ZmIzODIxMzZlNTdjMTExNzViYTZiZGFhNDBkZDY1NWU4NWJkNWYyZWY3NmMyMGFiMDRlY2U1Y2UyNWM4YzI3Zg</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w0ODUwNjN8aW1hZ2UvcG5nfDkzOTU3MDgzOTU1NTAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUxNi5wbmd8NWU5YjRmNDViYmY5ZjgzZmYzNmIyMjUzOGY4MDMyM2MyMmNlZjBjYTc2OWQ3MGNlOTI2OTNjYTA5NGI1ZjUxNg</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1Mjc0Nzl8aW1hZ2UvcG5nfDkzOTU2OTA4NjQ2NzAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUxOS5wbmd8MzIxNTJiOWUxYWZlMGM3YzgxOWFlNTkwNTQ0ZjhkNWI4M2E2NTNlYjFhMzM5OGE1MDY2OTJkYTU0ODc3ZGRmNg</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0303018190006</ITEM_ID>
@@ -1247961,6 +1247050,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03030181</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5MzE1MjR8aW1hZ2UvcG5nfDkzODI3Mzk3Mzg2NTQvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX0RTQ18yMzY1LnBuZ3w5MmIxZmMxYzI4ODEwNTMwODI5MThlODBjMWUwMmM3OTlmM2Y3NDA4NTU5NGFjNWZhNWVlYmUyYWI5NzQ1YzEz</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w3OTU5ODZ8aW1hZ2UvcG5nfDkzODI3NDU1Mzg1OTAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX0RTQ18yMzY2LnBuZ3wxZjdiYjY2OWI0ZGE0YmJhODUyMTg1NzA3OWZlYWUyMzY0MDdlYjA4ZDU3MjgxYThjZjRmYzRiYzM0YzRkZjkw</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MzA2NjZ8aW1hZ2UvcG5nfDkzOTU3MTUwODAyMjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUwNS5wbmd8ZmIzODIxMzZlNTdjMTExNzViYTZiZGFhNDBkZDY1NWU4NWJkNWYyZWY3NmMyMGFiMDRlY2U1Y2UyNWM4YzI3Zg</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w0ODUwNjN8aW1hZ2UvcG5nfDkzOTU3MDgzOTU1NTAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUxNi5wbmd8NWU5YjRmNDViYmY5ZjgzZmYzNmIyMjUzOGY4MDMyM2MyMmNlZjBjYTc2OWQ3MGNlOTI2OTNjYTA5NGI1ZjUxNg</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1Mjc0Nzl8aW1hZ2UvcG5nfDkzOTU2OTA4NjQ2NzAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUxOS5wbmd8MzIxNTJiOWUxYWZlMGM3YzgxOWFlNTkwNTQ0ZjhkNWI4M2E2NTNlYjFhMzM5OGE1MDY2OTJkYTU0ODc3ZGRmNg</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0303018190005</ITEM_ID>
@@ -1248093,6 +1247185,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03030181</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5MzE1MjR8aW1hZ2UvcG5nfDkzODI3Mzk3Mzg2NTQvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX0RTQ18yMzY1LnBuZ3w5MmIxZmMxYzI4ODEwNTMwODI5MThlODBjMWUwMmM3OTlmM2Y3NDA4NTU5NGFjNWZhNWVlYmUyYWI5NzQ1YzEz</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w3OTU5ODZ8aW1hZ2UvcG5nfDkzODI3NDU1Mzg1OTAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX0RTQ18yMzY2LnBuZ3wxZjdiYjY2OWI0ZGE0YmJhODUyMTg1NzA3OWZlYWUyMzY0MDdlYjA4ZDU3MjgxYThjZjRmYzRiYzM0YzRkZjkw</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MzA2NjZ8aW1hZ2UvcG5nfDkzOTU3MTUwODAyMjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUwNS5wbmd8ZmIzODIxMzZlNTdjMTExNzViYTZiZGFhNDBkZDY1NWU4NWJkNWYyZWY3NmMyMGFiMDRlY2U1Y2UyNWM4YzI3Zg</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w0ODUwNjN8aW1hZ2UvcG5nfDkzOTU3MDgzOTU1NTAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUxNi5wbmd8NWU5YjRmNDViYmY5ZjgzZmYzNmIyMjUzOGY4MDMyM2MyMmNlZjBjYTc2OWQ3MGNlOTI2OTNjYTA5NGI1ZjUxNg</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1Mjc0Nzl8aW1hZ2UvcG5nfDkzOTU2OTA4NjQ2NzAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUxOS5wbmd8MzIxNTJiOWUxYWZlMGM3YzgxOWFlNTkwNTQ0ZjhkNWI4M2E2NTNlYjFhMzM5OGE1MDY2OTJkYTU0ODc3ZGRmNg</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0303018190004</ITEM_ID>
@@ -1248225,6 +1247320,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03030181</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5MzE1MjR8aW1hZ2UvcG5nfDkzODI3Mzk3Mzg2NTQvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX0RTQ18yMzY1LnBuZ3w5MmIxZmMxYzI4ODEwNTMwODI5MThlODBjMWUwMmM3OTlmM2Y3NDA4NTU5NGFjNWZhNWVlYmUyYWI5NzQ1YzEz</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w3OTU5ODZ8aW1hZ2UvcG5nfDkzODI3NDU1Mzg1OTAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX0RTQ18yMzY2LnBuZ3wxZjdiYjY2OWI0ZGE0YmJhODUyMTg1NzA3OWZlYWUyMzY0MDdlYjA4ZDU3MjgxYThjZjRmYzRiYzM0YzRkZjkw</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MzA2NjZ8aW1hZ2UvcG5nfDkzOTU3MTUwODAyMjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUwNS5wbmd8ZmIzODIxMzZlNTdjMTExNzViYTZiZGFhNDBkZDY1NWU4NWJkNWYyZWY3NmMyMGFiMDRlY2U1Y2UyNWM4YzI3Zg</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w0ODUwNjN8aW1hZ2UvcG5nfDkzOTU3MDgzOTU1NTAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUxNi5wbmd8NWU5YjRmNDViYmY5ZjgzZmYzNmIyMjUzOGY4MDMyM2MyMmNlZjBjYTc2OWQ3MGNlOTI2OTNjYTA5NGI1ZjUxNg</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1Mjc0Nzl8aW1hZ2UvcG5nfDkzOTU2OTA4NjQ2NzAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUxOS5wbmd8MzIxNTJiOWUxYWZlMGM3YzgxOWFlNTkwNTQ0ZjhkNWI4M2E2NTNlYjFhMzM5OGE1MDY2OTJkYTU0ODc3ZGRmNg</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0303018190003</ITEM_ID>
@@ -1248357,6 +1247455,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03030181</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5MzE1MjR8aW1hZ2UvcG5nfDkzODI3Mzk3Mzg2NTQvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX0RTQ18yMzY1LnBuZ3w5MmIxZmMxYzI4ODEwNTMwODI5MThlODBjMWUwMmM3OTlmM2Y3NDA4NTU5NGFjNWZhNWVlYmUyYWI5NzQ1YzEz</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w3OTU5ODZ8aW1hZ2UvcG5nfDkzODI3NDU1Mzg1OTAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX0RTQ18yMzY2LnBuZ3wxZjdiYjY2OWI0ZGE0YmJhODUyMTg1NzA3OWZlYWUyMzY0MDdlYjA4ZDU3MjgxYThjZjRmYzRiYzM0YzRkZjkw</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MzA2NjZ8aW1hZ2UvcG5nfDkzOTU3MTUwODAyMjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUwNS5wbmd8ZmIzODIxMzZlNTdjMTExNzViYTZiZGFhNDBkZDY1NWU4NWJkNWYyZWY3NmMyMGFiMDRlY2U1Y2UyNWM4YzI3Zg</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w0ODUwNjN8aW1hZ2UvcG5nfDkzOTU3MDgzOTU1NTAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUxNi5wbmd8NWU5YjRmNDViYmY5ZjgzZmYzNmIyMjUzOGY4MDMyM2MyMmNlZjBjYTc2OWQ3MGNlOTI2OTNjYTA5NGI1ZjUxNg</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1Mjc0Nzl8aW1hZ2UvcG5nfDkzOTU2OTA4NjQ2NzAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUxOS5wbmd8MzIxNTJiOWUxYWZlMGM3YzgxOWFlNTkwNTQ0ZjhkNWI4M2E2NTNlYjFhMzM5OGE1MDY2OTJkYTU0ODc3ZGRmNg</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0303018190002</ITEM_ID>
@@ -1248489,6 +1247590,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03030181</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5MzE1MjR8aW1hZ2UvcG5nfDkzODI3Mzk3Mzg2NTQvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX0RTQ18yMzY1LnBuZ3w5MmIxZmMxYzI4ODEwNTMwODI5MThlODBjMWUwMmM3OTlmM2Y3NDA4NTU5NGFjNWZhNWVlYmUyYWI5NzQ1YzEz</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w3OTU5ODZ8aW1hZ2UvcG5nfDkzODI3NDU1Mzg1OTAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX0RTQ18yMzY2LnBuZ3wxZjdiYjY2OWI0ZGE0YmJhODUyMTg1NzA3OWZlYWUyMzY0MDdlYjA4ZDU3MjgxYThjZjRmYzRiYzM0YzRkZjkw</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MzA2NjZ8aW1hZ2UvcG5nfDkzOTU3MTUwODAyMjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUwNS5wbmd8ZmIzODIxMzZlNTdjMTExNzViYTZiZGFhNDBkZDY1NWU4NWJkNWYyZWY3NmMyMGFiMDRlY2U1Y2UyNWM4YzI3Zg</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w0ODUwNjN8aW1hZ2UvcG5nfDkzOTU3MDgzOTU1NTAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUxNi5wbmd8NWU5YjRmNDViYmY5ZjgzZmYzNmIyMjUzOGY4MDMyM2MyMmNlZjBjYTc2OWQ3MGNlOTI2OTNjYTA5NGI1ZjUxNg</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1Mjc0Nzl8aW1hZ2UvcG5nfDkzOTU2OTA4NjQ2NzAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUxOS5wbmd8MzIxNTJiOWUxYWZlMGM3YzgxOWFlNTkwNTQ0ZjhkNWI4M2E2NTNlYjFhMzM5OGE1MDY2OTJkYTU0ODc3ZGRmNg</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0303018190001</ITEM_ID>
@@ -1248621,6 +1247725,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03030181</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5MzE1MjR8aW1hZ2UvcG5nfDkzODI3Mzk3Mzg2NTQvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX0RTQ18yMzY1LnBuZ3w5MmIxZmMxYzI4ODEwNTMwODI5MThlODBjMWUwMmM3OTlmM2Y3NDA4NTU5NGFjNWZhNWVlYmUyYWI5NzQ1YzEz</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w3OTU5ODZ8aW1hZ2UvcG5nfDkzODI3NDU1Mzg1OTAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX0RTQ18yMzY2LnBuZ3wxZjdiYjY2OWI0ZGE0YmJhODUyMTg1NzA3OWZlYWUyMzY0MDdlYjA4ZDU3MjgxYThjZjRmYzRiYzM0YzRkZjkw</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MzA2NjZ8aW1hZ2UvcG5nfDkzOTU3MTUwODAyMjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUwNS5wbmd8ZmIzODIxMzZlNTdjMTExNzViYTZiZGFhNDBkZDY1NWU4NWJkNWYyZWY3NmMyMGFiMDRlY2U1Y2UyNWM4YzI3Zg</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w0ODUwNjN8aW1hZ2UvcG5nfDkzOTU3MDgzOTU1NTAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUxNi5wbmd8NWU5YjRmNDViYmY5ZjgzZmYzNmIyMjUzOGY4MDMyM2MyMmNlZjBjYTc2OWQ3MGNlOTI2OTNjYTA5NGI1ZjUxNg</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1Mjc0Nzl8aW1hZ2UvcG5nfDkzOTU2OTA4NjQ2NzAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUxOS5wbmd8MzIxNTJiOWUxYWZlMGM3YzgxOWFlNTkwNTQ0ZjhkNWI4M2E2NTNlYjFhMzM5OGE1MDY2OTJkYTU0ODc3ZGRmNg</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0303018190000</ITEM_ID>
@@ -1248753,6 +1247860,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03030181</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5MzE1MjR8aW1hZ2UvcG5nfDkzODI3Mzk3Mzg2NTQvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX0RTQ18yMzY1LnBuZ3w5MmIxZmMxYzI4ODEwNTMwODI5MThlODBjMWUwMmM3OTlmM2Y3NDA4NTU5NGFjNWZhNWVlYmUyYWI5NzQ1YzEz</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w3OTU5ODZ8aW1hZ2UvcG5nfDkzODI3NDU1Mzg1OTAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX0RTQ18yMzY2LnBuZ3wxZjdiYjY2OWI0ZGE0YmJhODUyMTg1NzA3OWZlYWUyMzY0MDdlYjA4ZDU3MjgxYThjZjRmYzRiYzM0YzRkZjkw</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MzA2NjZ8aW1hZ2UvcG5nfDkzOTU3MTUwODAyMjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUwNS5wbmd8ZmIzODIxMzZlNTdjMTExNzViYTZiZGFhNDBkZDY1NWU4NWJkNWYyZWY3NmMyMGFiMDRlY2U1Y2UyNWM4YzI3Zg</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w0ODUwNjN8aW1hZ2UvcG5nfDkzOTU3MDgzOTU1NTAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUxNi5wbmd8NWU5YjRmNDViYmY5ZjgzZmYzNmIyMjUzOGY4MDMyM2MyMmNlZjBjYTc2OWQ3MGNlOTI2OTNjYTA5NGI1ZjUxNg</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1Mjc0Nzl8aW1hZ2UvcG5nfDkzOTU2OTA4NjQ2NzAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfb3JhbmdlX21vZGVsX09SSUJJXzIwMjYtMTUxOS5wbmd8MzIxNTJiOWUxYWZlMGM3YzgxOWFlNTkwNTQ0ZjhkNWI4M2E2NTNlYjFhMzM5OGE1MDY2OTJkYTU0ODc3ZGRmNg</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0303018170008</ITEM_ID>
@@ -1248885,6 +1247995,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03030181</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTIzNDk1fGltYWdlL3BuZ3w5Mzg0MTQzMTI2NTU4LzAzMDMwMTgxX09SSUJJX0hWMl9ib2R5d2FybWVyX3llbGxvd19EU0NfMjM3OC5wbmd8MTYyN2EwMDkwMmY5ZTVkNTk0ZDViMTNmNGE0YWRiOGU4YTgyZmI3OTcwZmQ5NGI3NjA0NjAwZjRmM2RmYzRmOQ</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5ODY1Mzl8aW1hZ2UvcG5nfDkzODQxNDMyOTAzOTgvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X0RTQ18yMzc5LnBuZ3xhYTdmNTVlOWM0NzgyMjIxMzkzOTJkODRhM2Y5YTg4MGIzMmZkMWE0YWI1NDMwOTFmYWZjZjkxZGI3ZWU3MDY4</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NzMzMDV8aW1hZ2UvcG5nfDkzOTU3NTI5MjcyNjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMTQ5OC5wbmd8OGMzZmI3NDJiNzIzMTllNmJlNWEwZjlkZWI2YjJiZmMxZmNhYjE5YmEyOTM2OTFkYTkxNWY4MjdjZTdiMzUyZA</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1ODgzMTZ8aW1hZ2UvcG5nfDkzOTU3NTcyMTk4NzAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMTUwMC5wbmd8YWI0Yjc2N2ZiODk3YzlmMDk1MDM5MWE2ZTQ2MTZmMzgwYjFiYWQxOGQ2MTUyNzM2MjgwMjI3NjljMzAxZTZjZQ</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MTg0Nzd8aW1hZ2UvcG5nfDkzOTg2MDc4MzkyNjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMjI5My5wbmd8Nzg3ZjQzYzViNzQ3Y2Q0ZTg2ZGIzNDBhZGNhNGMzMjA2N2MyOTBjYzBiNDM0NWMzOTIyZmQ1ZGQwNTI3NDQ2Mg</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0303018170007</ITEM_ID>
@@ -1249017,6 +1248130,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03030181</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTIzNDk1fGltYWdlL3BuZ3w5Mzg0MTQzMTI2NTU4LzAzMDMwMTgxX09SSUJJX0hWMl9ib2R5d2FybWVyX3llbGxvd19EU0NfMjM3OC5wbmd8MTYyN2EwMDkwMmY5ZTVkNTk0ZDViMTNmNGE0YWRiOGU4YTgyZmI3OTcwZmQ5NGI3NjA0NjAwZjRmM2RmYzRmOQ</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5ODY1Mzl8aW1hZ2UvcG5nfDkzODQxNDMyOTAzOTgvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X0RTQ18yMzc5LnBuZ3xhYTdmNTVlOWM0NzgyMjIxMzkzOTJkODRhM2Y5YTg4MGIzMmZkMWE0YWI1NDMwOTFmYWZjZjkxZGI3ZWU3MDY4</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NzMzMDV8aW1hZ2UvcG5nfDkzOTU3NTI5MjcyNjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMTQ5OC5wbmd8OGMzZmI3NDJiNzIzMTllNmJlNWEwZjlkZWI2YjJiZmMxZmNhYjE5YmEyOTM2OTFkYTkxNWY4MjdjZTdiMzUyZA</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1ODgzMTZ8aW1hZ2UvcG5nfDkzOTU3NTcyMTk4NzAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMTUwMC5wbmd8YWI0Yjc2N2ZiODk3YzlmMDk1MDM5MWE2ZTQ2MTZmMzgwYjFiYWQxOGQ2MTUyNzM2MjgwMjI3NjljMzAxZTZjZQ</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MTg0Nzd8aW1hZ2UvcG5nfDkzOTg2MDc4MzkyNjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMjI5My5wbmd8Nzg3ZjQzYzViNzQ3Y2Q0ZTg2ZGIzNDBhZGNhNGMzMjA2N2MyOTBjYzBiNDM0NWMzOTIyZmQ1ZGQwNTI3NDQ2Mg</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0303018170006</ITEM_ID>
@@ -1249149,6 +1248265,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03030181</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTIzNDk1fGltYWdlL3BuZ3w5Mzg0MTQzMTI2NTU4LzAzMDMwMTgxX09SSUJJX0hWMl9ib2R5d2FybWVyX3llbGxvd19EU0NfMjM3OC5wbmd8MTYyN2EwMDkwMmY5ZTVkNTk0ZDViMTNmNGE0YWRiOGU4YTgyZmI3OTcwZmQ5NGI3NjA0NjAwZjRmM2RmYzRmOQ</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5ODY1Mzl8aW1hZ2UvcG5nfDkzODQxNDMyOTAzOTgvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X0RTQ18yMzc5LnBuZ3xhYTdmNTVlOWM0NzgyMjIxMzkzOTJkODRhM2Y5YTg4MGIzMmZkMWE0YWI1NDMwOTFmYWZjZjkxZGI3ZWU3MDY4</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NzMzMDV8aW1hZ2UvcG5nfDkzOTU3NTI5MjcyNjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMTQ5OC5wbmd8OGMzZmI3NDJiNzIzMTllNmJlNWEwZjlkZWI2YjJiZmMxZmNhYjE5YmEyOTM2OTFkYTkxNWY4MjdjZTdiMzUyZA</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1ODgzMTZ8aW1hZ2UvcG5nfDkzOTU3NTcyMTk4NzAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMTUwMC5wbmd8YWI0Yjc2N2ZiODk3YzlmMDk1MDM5MWE2ZTQ2MTZmMzgwYjFiYWQxOGQ2MTUyNzM2MjgwMjI3NjljMzAxZTZjZQ</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MTg0Nzd8aW1hZ2UvcG5nfDkzOTg2MDc4MzkyNjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMjI5My5wbmd8Nzg3ZjQzYzViNzQ3Y2Q0ZTg2ZGIzNDBhZGNhNGMzMjA2N2MyOTBjYzBiNDM0NWMzOTIyZmQ1ZGQwNTI3NDQ2Mg</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0303018170005</ITEM_ID>
@@ -1249281,6 +1248400,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03030181</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTIzNDk1fGltYWdlL3BuZ3w5Mzg0MTQzMTI2NTU4LzAzMDMwMTgxX09SSUJJX0hWMl9ib2R5d2FybWVyX3llbGxvd19EU0NfMjM3OC5wbmd8MTYyN2EwMDkwMmY5ZTVkNTk0ZDViMTNmNGE0YWRiOGU4YTgyZmI3OTcwZmQ5NGI3NjA0NjAwZjRmM2RmYzRmOQ</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5ODY1Mzl8aW1hZ2UvcG5nfDkzODQxNDMyOTAzOTgvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X0RTQ18yMzc5LnBuZ3xhYTdmNTVlOWM0NzgyMjIxMzkzOTJkODRhM2Y5YTg4MGIzMmZkMWE0YWI1NDMwOTFmYWZjZjkxZGI3ZWU3MDY4</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NzMzMDV8aW1hZ2UvcG5nfDkzOTU3NTI5MjcyNjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMTQ5OC5wbmd8OGMzZmI3NDJiNzIzMTllNmJlNWEwZjlkZWI2YjJiZmMxZmNhYjE5YmEyOTM2OTFkYTkxNWY4MjdjZTdiMzUyZA</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1ODgzMTZ8aW1hZ2UvcG5nfDkzOTU3NTcyMTk4NzAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMTUwMC5wbmd8YWI0Yjc2N2ZiODk3YzlmMDk1MDM5MWE2ZTQ2MTZmMzgwYjFiYWQxOGQ2MTUyNzM2MjgwMjI3NjljMzAxZTZjZQ</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MTg0Nzd8aW1hZ2UvcG5nfDkzOTg2MDc4MzkyNjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMjI5My5wbmd8Nzg3ZjQzYzViNzQ3Y2Q0ZTg2ZGIzNDBhZGNhNGMzMjA2N2MyOTBjYzBiNDM0NWMzOTIyZmQ1ZGQwNTI3NDQ2Mg</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0303018170004</ITEM_ID>
@@ -1249413,6 +1248535,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03030181</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTIzNDk1fGltYWdlL3BuZ3w5Mzg0MTQzMTI2NTU4LzAzMDMwMTgxX09SSUJJX0hWMl9ib2R5d2FybWVyX3llbGxvd19EU0NfMjM3OC5wbmd8MTYyN2EwMDkwMmY5ZTVkNTk0ZDViMTNmNGE0YWRiOGU4YTgyZmI3OTcwZmQ5NGI3NjA0NjAwZjRmM2RmYzRmOQ</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5ODY1Mzl8aW1hZ2UvcG5nfDkzODQxNDMyOTAzOTgvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X0RTQ18yMzc5LnBuZ3xhYTdmNTVlOWM0NzgyMjIxMzkzOTJkODRhM2Y5YTg4MGIzMmZkMWE0YWI1NDMwOTFmYWZjZjkxZGI3ZWU3MDY4</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NzMzMDV8aW1hZ2UvcG5nfDkzOTU3NTI5MjcyNjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMTQ5OC5wbmd8OGMzZmI3NDJiNzIzMTllNmJlNWEwZjlkZWI2YjJiZmMxZmNhYjE5YmEyOTM2OTFkYTkxNWY4MjdjZTdiMzUyZA</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1ODgzMTZ8aW1hZ2UvcG5nfDkzOTU3NTcyMTk4NzAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMTUwMC5wbmd8YWI0Yjc2N2ZiODk3YzlmMDk1MDM5MWE2ZTQ2MTZmMzgwYjFiYWQxOGQ2MTUyNzM2MjgwMjI3NjljMzAxZTZjZQ</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MTg0Nzd8aW1hZ2UvcG5nfDkzOTg2MDc4MzkyNjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMjI5My5wbmd8Nzg3ZjQzYzViNzQ3Y2Q0ZTg2ZGIzNDBhZGNhNGMzMjA2N2MyOTBjYzBiNDM0NWMzOTIyZmQ1ZGQwNTI3NDQ2Mg</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0303018170003</ITEM_ID>
@@ -1249545,6 +1248670,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03030181</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTIzNDk1fGltYWdlL3BuZ3w5Mzg0MTQzMTI2NTU4LzAzMDMwMTgxX09SSUJJX0hWMl9ib2R5d2FybWVyX3llbGxvd19EU0NfMjM3OC5wbmd8MTYyN2EwMDkwMmY5ZTVkNTk0ZDViMTNmNGE0YWRiOGU4YTgyZmI3OTcwZmQ5NGI3NjA0NjAwZjRmM2RmYzRmOQ</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5ODY1Mzl8aW1hZ2UvcG5nfDkzODQxNDMyOTAzOTgvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X0RTQ18yMzc5LnBuZ3xhYTdmNTVlOWM0NzgyMjIxMzkzOTJkODRhM2Y5YTg4MGIzMmZkMWE0YWI1NDMwOTFmYWZjZjkxZGI3ZWU3MDY4</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NzMzMDV8aW1hZ2UvcG5nfDkzOTU3NTI5MjcyNjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMTQ5OC5wbmd8OGMzZmI3NDJiNzIzMTllNmJlNWEwZjlkZWI2YjJiZmMxZmNhYjE5YmEyOTM2OTFkYTkxNWY4MjdjZTdiMzUyZA</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1ODgzMTZ8aW1hZ2UvcG5nfDkzOTU3NTcyMTk4NzAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMTUwMC5wbmd8YWI0Yjc2N2ZiODk3YzlmMDk1MDM5MWE2ZTQ2MTZmMzgwYjFiYWQxOGQ2MTUyNzM2MjgwMjI3NjljMzAxZTZjZQ</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MTg0Nzd8aW1hZ2UvcG5nfDkzOTg2MDc4MzkyNjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMjI5My5wbmd8Nzg3ZjQzYzViNzQ3Y2Q0ZTg2ZGIzNDBhZGNhNGMzMjA2N2MyOTBjYzBiNDM0NWMzOTIyZmQ1ZGQwNTI3NDQ2Mg</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0303018170002</ITEM_ID>
@@ -1249677,6 +1248805,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03030181</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTIzNDk1fGltYWdlL3BuZ3w5Mzg0MTQzMTI2NTU4LzAzMDMwMTgxX09SSUJJX0hWMl9ib2R5d2FybWVyX3llbGxvd19EU0NfMjM3OC5wbmd8MTYyN2EwMDkwMmY5ZTVkNTk0ZDViMTNmNGE0YWRiOGU4YTgyZmI3OTcwZmQ5NGI3NjA0NjAwZjRmM2RmYzRmOQ</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5ODY1Mzl8aW1hZ2UvcG5nfDkzODQxNDMyOTAzOTgvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X0RTQ18yMzc5LnBuZ3xhYTdmNTVlOWM0NzgyMjIxMzkzOTJkODRhM2Y5YTg4MGIzMmZkMWE0YWI1NDMwOTFmYWZjZjkxZGI3ZWU3MDY4</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NzMzMDV8aW1hZ2UvcG5nfDkzOTU3NTI5MjcyNjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMTQ5OC5wbmd8OGMzZmI3NDJiNzIzMTllNmJlNWEwZjlkZWI2YjJiZmMxZmNhYjE5YmEyOTM2OTFkYTkxNWY4MjdjZTdiMzUyZA</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1ODgzMTZ8aW1hZ2UvcG5nfDkzOTU3NTcyMTk4NzAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMTUwMC5wbmd8YWI0Yjc2N2ZiODk3YzlmMDk1MDM5MWE2ZTQ2MTZmMzgwYjFiYWQxOGQ2MTUyNzM2MjgwMjI3NjljMzAxZTZjZQ</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MTg0Nzd8aW1hZ2UvcG5nfDkzOTg2MDc4MzkyNjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMjI5My5wbmd8Nzg3ZjQzYzViNzQ3Y2Q0ZTg2ZGIzNDBhZGNhNGMzMjA2N2MyOTBjYzBiNDM0NWMzOTIyZmQ1ZGQwNTI3NDQ2Mg</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0303018170001</ITEM_ID>
@@ -1249809,6 +1248940,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03030181</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTIzNDk1fGltYWdlL3BuZ3w5Mzg0MTQzMTI2NTU4LzAzMDMwMTgxX09SSUJJX0hWMl9ib2R5d2FybWVyX3llbGxvd19EU0NfMjM3OC5wbmd8MTYyN2EwMDkwMmY5ZTVkNTk0ZDViMTNmNGE0YWRiOGU4YTgyZmI3OTcwZmQ5NGI3NjA0NjAwZjRmM2RmYzRmOQ</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5ODY1Mzl8aW1hZ2UvcG5nfDkzODQxNDMyOTAzOTgvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X0RTQ18yMzc5LnBuZ3xhYTdmNTVlOWM0NzgyMjIxMzkzOTJkODRhM2Y5YTg4MGIzMmZkMWE0YWI1NDMwOTFmYWZjZjkxZGI3ZWU3MDY4</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NzMzMDV8aW1hZ2UvcG5nfDkzOTU3NTI5MjcyNjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMTQ5OC5wbmd8OGMzZmI3NDJiNzIzMTllNmJlNWEwZjlkZWI2YjJiZmMxZmNhYjE5YmEyOTM2OTFkYTkxNWY4MjdjZTdiMzUyZA</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1ODgzMTZ8aW1hZ2UvcG5nfDkzOTU3NTcyMTk4NzAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMTUwMC5wbmd8YWI0Yjc2N2ZiODk3YzlmMDk1MDM5MWE2ZTQ2MTZmMzgwYjFiYWQxOGQ2MTUyNzM2MjgwMjI3NjljMzAxZTZjZQ</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MTg0Nzd8aW1hZ2UvcG5nfDkzOTg2MDc4MzkyNjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMjI5My5wbmd8Nzg3ZjQzYzViNzQ3Y2Q0ZTg2ZGIzNDBhZGNhNGMzMjA2N2MyOTBjYzBiNDM0NWMzOTIyZmQ1ZGQwNTI3NDQ2Mg</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0303018170000</ITEM_ID>
@@ -1249941,6 +1249075,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03030181</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTIzNDk1fGltYWdlL3BuZ3w5Mzg0MTQzMTI2NTU4LzAzMDMwMTgxX09SSUJJX0hWMl9ib2R5d2FybWVyX3llbGxvd19EU0NfMjM3OC5wbmd8MTYyN2EwMDkwMmY5ZTVkNTk0ZDViMTNmNGE0YWRiOGU4YTgyZmI3OTcwZmQ5NGI3NjA0NjAwZjRmM2RmYzRmOQ</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5ODY1Mzl8aW1hZ2UvcG5nfDkzODQxNDMyOTAzOTgvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X0RTQ18yMzc5LnBuZ3xhYTdmNTVlOWM0NzgyMjIxMzkzOTJkODRhM2Y5YTg4MGIzMmZkMWE0YWI1NDMwOTFmYWZjZjkxZGI3ZWU3MDY4</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NzMzMDV8aW1hZ2UvcG5nfDkzOTU3NTI5MjcyNjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMTQ5OC5wbmd8OGMzZmI3NDJiNzIzMTllNmJlNWEwZjlkZWI2YjJiZmMxZmNhYjE5YmEyOTM2OTFkYTkxNWY4MjdjZTdiMzUyZA</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1ODgzMTZ8aW1hZ2UvcG5nfDkzOTU3NTcyMTk4NzAvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMTUwMC5wbmd8YWI0Yjc2N2ZiODk3YzlmMDk1MDM5MWE2ZTQ2MTZmMzgwYjFiYWQxOGQ2MTUyNzM2MjgwMjI3NjljMzAxZTZjZQ</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MTg0Nzd8aW1hZ2UvcG5nfDkzOTg2MDc4MzkyNjIvMDMwMzAxODFfT1JJQklfSFYyX2JvZHl3YXJtZXJfeWVsbG93X21vZGVsX09SSUJJXzIwMjYtMjI5My5wbmd8Nzg3ZjQzYzViNzQ3Y2Q0ZTg2ZGIzNDBhZGNhNGMzMjA2N2MyOTBjYzBiNDM0NWMzOTIyZmQ1ZGQwNTI3NDQ2Mg</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0303018260008</ITEM_ID>
@@ -1488389,115 +1487526,6 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1MTE2MDd8aW1hZ2UvcG5nfDg5NDkyNzM1MjYzMDIvMDMxMzAwNDBfTkFOVE9VXzgxOTVBX0FQUk9OX2JsdWVfZGV0YWlsXzgxOTVfUm9CbF9EZXRhaWwwMS50aWYucG5nfDJkOWU0ZTZiNGE3NTRmZjA4MjEzMTI2ZDEwOTI1MmY1NGQ2ZTMxOWY3Y2M0MTRhYTY2Mzk0ZDBlOGExNjlmYWE</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
-      <ITEM_ID>0313004160999</ITEM_ID>
-      <PRODUCTNAME>SK Zástera krátka s vreckom</PRODUCTNAME>
-      <PRODUCT>SK Zástera krátka s vreckom čierna -</PRODUCT>
-      <DESCRIPTION/>
-      <URL>/sk/sk/sk-zastera-kratka-s-vreckom-cierna-/p/03130041?cl=60&amp;s=03-999</URL>
-      <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMzAxNDk1fGltYWdlL3BuZ3w4ODA3NTc3MDU5MzU4fGRmNzgwNTE2YzI4OTNjOTI0NTAzZDQxY2E2YTA0NmU0Y2IyMjMwYzhmZTFhMTZhZGI0OGFmNmJjYjE5ZmUyZWQ</IMGURL>
-      <PARAM>
-         <PARAM_NAME>Status</PARAM_NAME>
-         <VAL>Na objednávku</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Veľkosť</PARAM_NAME>
-         <VAL>-</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba</PARAM_NAME>
-         <VAL>čierna</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba2</PARAM_NAME>
-         <VAL>čierna</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>1 KS</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Odevy</VAL>
-      </PARAM>
-      <MANUFACTURER>CERVA</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS/>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Odevy</CATEGORYTEXT>
-      <EAN>8591806576278</EAN>
-      <ITEMGROUP_ID>03130041</ITEMGROUP_ID>
-      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wzNzgwNzZ8aW1hZ2UvcG5nfDg4NzEzODM3OTM2OTR8Zjk4YTg2OGEzZjI1OGRjNzdjY2Q5NjM0MDczZjVjYWY3YWY4YmQ2OGJjMDdlM2UzOTBmMzA3MzA3ODYxYTBmZQ</IMGURL_ALTERNATIVE>
-   </SHOPITEM>
-   <SHOPITEM>
-      <ITEM_ID>0313004260999</ITEM_ID>
-      <PRODUCTNAME>SK Zástera na krk s bielymi pásmi</PRODUCTNAME>
-      <PRODUCT>SK Zástera na krk s bielymi pás čierna -</PRODUCT>
-      <DESCRIPTION/>
-      <URL>/sk/sk/sk-zastera-na-krk-s-bielymi-pas-cierna-/p/03130042?cl=60&amp;s=03-999</URL>
-      <IMGURL/>
-      <PARAM>
-         <PARAM_NAME>Status</PARAM_NAME>
-         <VAL>Na objednávku</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Veľkosť</PARAM_NAME>
-         <VAL>-</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba</PARAM_NAME>
-         <VAL>čierna</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba2</PARAM_NAME>
-         <VAL>biela</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba2</PARAM_NAME>
-         <VAL>čierna</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vrchná časť oblečenia</PARAM_NAME>
-         <VAL>65% polyester, 35% bavlna</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>1 KS</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Odevy</VAL>
-      </PARAM>
-      <MANUFACTURER>CERVA</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS/>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Odevy</CATEGORYTEXT>
-      <EAN>8591806094956</EAN>
-      <ITEMGROUP_ID>03130042</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
       <ITEM_ID>0313004380005</ITEM_ID>
       <PRODUCTNAME>BOULOGNE zástera</PRODUCTNAME>
       <PRODUCT>BOULOGNE zástera biela XXL</PRODUCT>
@@ -1556628,6 +1555656,10 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <URL>/sk/sk/loet-baseballova-ciapka-pieskova-/p/03270001?cl=84&amp;s=03-999</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5ODIwMzZ8aW1hZ2UvcG5nfDg5Njg4ODc2OTc0MzgvMDMyNzAwMDFfMzk1MDE1X0xPRVRfYmFzZWJhbGxfY2FwX3NhbmRfYnJvd25fQ0VSVkEgU0FGRVdPUktFUl8zNDcxMi50aWYucG5nfDQ1MmI4MGM1NmU5NDYyMjVhNjcwZDhiYmFlNDY0Yzg1OThlYWY4N2JjNWI5NzlmYzI2YmQ4ZjMyMzhhOGFlZjk</IMGURL>
       <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
+      <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>-</VAL>
       </PARAM>
@@ -1592609,6 +1591641,8 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320025</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDA1OTQwfGltYWdlL3BuZ3w5MzgyNzg2NTMxMzU4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfb3JhbmdlX2JsYWNrX0RTQ18yMzA5LnBuZ3xkYTExNjA5ZGQwZGFhMzdmZmRmNDgxNGFmYTJhNWMyNTc0NmU3YmQxNWY3MTE5M2Y3ZTUxZWVmOGUyZGNlN2Iy</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDQ4NDIzfGltYWdlL3BuZ3w5MzgyNzg2MzY3NTE4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfb3JhbmdlX2JsYWNrX0RTQ18yMzExLnBuZ3xlYzRkMzhjMTQ3Yjc5ZmZjN2ExZTY3MDcwZjM4ZTY3YTI3MDdmZmYzNzE0ODljZWE4OGVjMjRmMjAzN2NmYmY3</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1Njc1MTN8aW1hZ2UvcG5nfDkzOTUwNDA4MTMwODYvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF9vcmFuZ2VfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNzMwLnBuZ3w5NjM2Y2UyNTU1ZTdlMzM5NGYzZmVkMzBhM2U0MTllNmIxZjk4ZDRlYjJjODg5ZTdiNmRhNmYyNjY5MmZiZTg4</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NjQwMTd8aW1hZ2UvcG5nfDkzOTUwNTkwNjQ4NjIvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF9vcmFuZ2VfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNzIwLnBuZ3xiOTMxM2E4MjY2ZDM4OGY4MzI2ZTY1YTk5NzU1ZjMxMWVhMGY5YWFmMzMzZThiOTAxZDc3MmJhNWNmZDc3MGJj</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002590007</ITEM_ID>
@@ -1592769,6 +1591803,8 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320025</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDA1OTQwfGltYWdlL3BuZ3w5MzgyNzg2NTMxMzU4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfb3JhbmdlX2JsYWNrX0RTQ18yMzA5LnBuZ3xkYTExNjA5ZGQwZGFhMzdmZmRmNDgxNGFmYTJhNWMyNTc0NmU3YmQxNWY3MTE5M2Y3ZTUxZWVmOGUyZGNlN2Iy</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDQ4NDIzfGltYWdlL3BuZ3w5MzgyNzg2MzY3NTE4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfb3JhbmdlX2JsYWNrX0RTQ18yMzExLnBuZ3xlYzRkMzhjMTQ3Yjc5ZmZjN2ExZTY3MDcwZjM4ZTY3YTI3MDdmZmYzNzE0ODljZWE4OGVjMjRmMjAzN2NmYmY3</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1Njc1MTN8aW1hZ2UvcG5nfDkzOTUwNDA4MTMwODYvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF9vcmFuZ2VfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNzMwLnBuZ3w5NjM2Y2UyNTU1ZTdlMzM5NGYzZmVkMzBhM2U0MTllNmIxZjk4ZDRlYjJjODg5ZTdiNmRhNmYyNjY5MmZiZTg4</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NjQwMTd8aW1hZ2UvcG5nfDkzOTUwNTkwNjQ4NjIvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF9vcmFuZ2VfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNzIwLnBuZ3xiOTMxM2E4MjY2ZDM4OGY4MzI2ZTY1YTk5NzU1ZjMxMWVhMGY5YWFmMzMzZThiOTAxZDc3MmJhNWNmZDc3MGJj</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002590006</ITEM_ID>
@@ -1592929,6 +1591965,8 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320025</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDA1OTQwfGltYWdlL3BuZ3w5MzgyNzg2NTMxMzU4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfb3JhbmdlX2JsYWNrX0RTQ18yMzA5LnBuZ3xkYTExNjA5ZGQwZGFhMzdmZmRmNDgxNGFmYTJhNWMyNTc0NmU3YmQxNWY3MTE5M2Y3ZTUxZWVmOGUyZGNlN2Iy</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDQ4NDIzfGltYWdlL3BuZ3w5MzgyNzg2MzY3NTE4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfb3JhbmdlX2JsYWNrX0RTQ18yMzExLnBuZ3xlYzRkMzhjMTQ3Yjc5ZmZjN2ExZTY3MDcwZjM4ZTY3YTI3MDdmZmYzNzE0ODljZWE4OGVjMjRmMjAzN2NmYmY3</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1Njc1MTN8aW1hZ2UvcG5nfDkzOTUwNDA4MTMwODYvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF9vcmFuZ2VfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNzMwLnBuZ3w5NjM2Y2UyNTU1ZTdlMzM5NGYzZmVkMzBhM2U0MTllNmIxZjk4ZDRlYjJjODg5ZTdiNmRhNmYyNjY5MmZiZTg4</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NjQwMTd8aW1hZ2UvcG5nfDkzOTUwNTkwNjQ4NjIvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF9vcmFuZ2VfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNzIwLnBuZ3xiOTMxM2E4MjY2ZDM4OGY4MzI2ZTY1YTk5NzU1ZjMxMWVhMGY5YWFmMzMzZThiOTAxZDc3MmJhNWNmZDc3MGJj</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002590005</ITEM_ID>
@@ -1593089,6 +1592127,8 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320025</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDA1OTQwfGltYWdlL3BuZ3w5MzgyNzg2NTMxMzU4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfb3JhbmdlX2JsYWNrX0RTQ18yMzA5LnBuZ3xkYTExNjA5ZGQwZGFhMzdmZmRmNDgxNGFmYTJhNWMyNTc0NmU3YmQxNWY3MTE5M2Y3ZTUxZWVmOGUyZGNlN2Iy</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDQ4NDIzfGltYWdlL3BuZ3w5MzgyNzg2MzY3NTE4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfb3JhbmdlX2JsYWNrX0RTQ18yMzExLnBuZ3xlYzRkMzhjMTQ3Yjc5ZmZjN2ExZTY3MDcwZjM4ZTY3YTI3MDdmZmYzNzE0ODljZWE4OGVjMjRmMjAzN2NmYmY3</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1Njc1MTN8aW1hZ2UvcG5nfDkzOTUwNDA4MTMwODYvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF9vcmFuZ2VfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNzMwLnBuZ3w5NjM2Y2UyNTU1ZTdlMzM5NGYzZmVkMzBhM2U0MTllNmIxZjk4ZDRlYjJjODg5ZTdiNmRhNmYyNjY5MmZiZTg4</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NjQwMTd8aW1hZ2UvcG5nfDkzOTUwNTkwNjQ4NjIvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF9vcmFuZ2VfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNzIwLnBuZ3xiOTMxM2E4MjY2ZDM4OGY4MzI2ZTY1YTk5NzU1ZjMxMWVhMGY5YWFmMzMzZThiOTAxZDc3MmJhNWNmZDc3MGJj</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002590004</ITEM_ID>
@@ -1593249,6 +1592289,8 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320025</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDA1OTQwfGltYWdlL3BuZ3w5MzgyNzg2NTMxMzU4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfb3JhbmdlX2JsYWNrX0RTQ18yMzA5LnBuZ3xkYTExNjA5ZGQwZGFhMzdmZmRmNDgxNGFmYTJhNWMyNTc0NmU3YmQxNWY3MTE5M2Y3ZTUxZWVmOGUyZGNlN2Iy</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDQ4NDIzfGltYWdlL3BuZ3w5MzgyNzg2MzY3NTE4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfb3JhbmdlX2JsYWNrX0RTQ18yMzExLnBuZ3xlYzRkMzhjMTQ3Yjc5ZmZjN2ExZTY3MDcwZjM4ZTY3YTI3MDdmZmYzNzE0ODljZWE4OGVjMjRmMjAzN2NmYmY3</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1Njc1MTN8aW1hZ2UvcG5nfDkzOTUwNDA4MTMwODYvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF9vcmFuZ2VfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNzMwLnBuZ3w5NjM2Y2UyNTU1ZTdlMzM5NGYzZmVkMzBhM2U0MTllNmIxZjk4ZDRlYjJjODg5ZTdiNmRhNmYyNjY5MmZiZTg4</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NjQwMTd8aW1hZ2UvcG5nfDkzOTUwNTkwNjQ4NjIvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF9vcmFuZ2VfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNzIwLnBuZ3xiOTMxM2E4MjY2ZDM4OGY4MzI2ZTY1YTk5NzU1ZjMxMWVhMGY5YWFmMzMzZThiOTAxZDc3MmJhNWNmZDc3MGJj</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002590003</ITEM_ID>
@@ -1593409,6 +1592451,8 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320025</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDA1OTQwfGltYWdlL3BuZ3w5MzgyNzg2NTMxMzU4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfb3JhbmdlX2JsYWNrX0RTQ18yMzA5LnBuZ3xkYTExNjA5ZGQwZGFhMzdmZmRmNDgxNGFmYTJhNWMyNTc0NmU3YmQxNWY3MTE5M2Y3ZTUxZWVmOGUyZGNlN2Iy</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDQ4NDIzfGltYWdlL3BuZ3w5MzgyNzg2MzY3NTE4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfb3JhbmdlX2JsYWNrX0RTQ18yMzExLnBuZ3xlYzRkMzhjMTQ3Yjc5ZmZjN2ExZTY3MDcwZjM4ZTY3YTI3MDdmZmYzNzE0ODljZWE4OGVjMjRmMjAzN2NmYmY3</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1Njc1MTN8aW1hZ2UvcG5nfDkzOTUwNDA4MTMwODYvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF9vcmFuZ2VfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNzMwLnBuZ3w5NjM2Y2UyNTU1ZTdlMzM5NGYzZmVkMzBhM2U0MTllNmIxZjk4ZDRlYjJjODg5ZTdiNmRhNmYyNjY5MmZiZTg4</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NjQwMTd8aW1hZ2UvcG5nfDkzOTUwNTkwNjQ4NjIvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF9vcmFuZ2VfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNzIwLnBuZ3xiOTMxM2E4MjY2ZDM4OGY4MzI2ZTY1YTk5NzU1ZjMxMWVhMGY5YWFmMzMzZThiOTAxZDc3MmJhNWNmZDc3MGJj</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002590002</ITEM_ID>
@@ -1593569,6 +1592613,8 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320025</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDA1OTQwfGltYWdlL3BuZ3w5MzgyNzg2NTMxMzU4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfb3JhbmdlX2JsYWNrX0RTQ18yMzA5LnBuZ3xkYTExNjA5ZGQwZGFhMzdmZmRmNDgxNGFmYTJhNWMyNTc0NmU3YmQxNWY3MTE5M2Y3ZTUxZWVmOGUyZGNlN2Iy</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDQ4NDIzfGltYWdlL3BuZ3w5MzgyNzg2MzY3NTE4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfb3JhbmdlX2JsYWNrX0RTQ18yMzExLnBuZ3xlYzRkMzhjMTQ3Yjc5ZmZjN2ExZTY3MDcwZjM4ZTY3YTI3MDdmZmYzNzE0ODljZWE4OGVjMjRmMjAzN2NmYmY3</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1Njc1MTN8aW1hZ2UvcG5nfDkzOTUwNDA4MTMwODYvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF9vcmFuZ2VfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNzMwLnBuZ3w5NjM2Y2UyNTU1ZTdlMzM5NGYzZmVkMzBhM2U0MTllNmIxZjk4ZDRlYjJjODg5ZTdiNmRhNmYyNjY5MmZiZTg4</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NjQwMTd8aW1hZ2UvcG5nfDkzOTUwNTkwNjQ4NjIvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF9vcmFuZ2VfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNzIwLnBuZ3xiOTMxM2E4MjY2ZDM4OGY4MzI2ZTY1YTk5NzU1ZjMxMWVhMGY5YWFmMzMzZThiOTAxZDc3MmJhNWNmZDc3MGJj</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002590001</ITEM_ID>
@@ -1593729,6 +1592775,8 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320025</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDA1OTQwfGltYWdlL3BuZ3w5MzgyNzg2NTMxMzU4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfb3JhbmdlX2JsYWNrX0RTQ18yMzA5LnBuZ3xkYTExNjA5ZGQwZGFhMzdmZmRmNDgxNGFmYTJhNWMyNTc0NmU3YmQxNWY3MTE5M2Y3ZTUxZWVmOGUyZGNlN2Iy</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDQ4NDIzfGltYWdlL3BuZ3w5MzgyNzg2MzY3NTE4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfb3JhbmdlX2JsYWNrX0RTQ18yMzExLnBuZ3xlYzRkMzhjMTQ3Yjc5ZmZjN2ExZTY3MDcwZjM4ZTY3YTI3MDdmZmYzNzE0ODljZWE4OGVjMjRmMjAzN2NmYmY3</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1Njc1MTN8aW1hZ2UvcG5nfDkzOTUwNDA4MTMwODYvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF9vcmFuZ2VfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNzMwLnBuZ3w5NjM2Y2UyNTU1ZTdlMzM5NGYzZmVkMzBhM2U0MTllNmIxZjk4ZDRlYjJjODg5ZTdiNmRhNmYyNjY5MmZiZTg4</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NjQwMTd8aW1hZ2UvcG5nfDkzOTUwNTkwNjQ4NjIvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF9vcmFuZ2VfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNzIwLnBuZ3xiOTMxM2E4MjY2ZDM4OGY4MzI2ZTY1YTk5NzU1ZjMxMWVhMGY5YWFmMzMzZThiOTAxZDc3MmJhNWNmZDc3MGJj</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002590000</ITEM_ID>
@@ -1593889,6 +1592937,8 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320025</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDA1OTQwfGltYWdlL3BuZ3w5MzgyNzg2NTMxMzU4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfb3JhbmdlX2JsYWNrX0RTQ18yMzA5LnBuZ3xkYTExNjA5ZGQwZGFhMzdmZmRmNDgxNGFmYTJhNWMyNTc0NmU3YmQxNWY3MTE5M2Y3ZTUxZWVmOGUyZGNlN2Iy</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDQ4NDIzfGltYWdlL3BuZ3w5MzgyNzg2MzY3NTE4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfb3JhbmdlX2JsYWNrX0RTQ18yMzExLnBuZ3xlYzRkMzhjMTQ3Yjc5ZmZjN2ExZTY3MDcwZjM4ZTY3YTI3MDdmZmYzNzE0ODljZWE4OGVjMjRmMjAzN2NmYmY3</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1Njc1MTN8aW1hZ2UvcG5nfDkzOTUwNDA4MTMwODYvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF9vcmFuZ2VfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNzMwLnBuZ3w5NjM2Y2UyNTU1ZTdlMzM5NGYzZmVkMzBhM2U0MTllNmIxZjk4ZDRlYjJjODg5ZTdiNmRhNmYyNjY5MmZiZTg4</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NjQwMTd8aW1hZ2UvcG5nfDkzOTUwNTkwNjQ4NjIvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF9vcmFuZ2VfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNzIwLnBuZ3xiOTMxM2E4MjY2ZDM4OGY4MzI2ZTY1YTk5NzU1ZjMxMWVhMGY5YWFmMzMzZThiOTAxZDc3MmJhNWNmZDc3MGJj</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002570008</ITEM_ID>
@@ -1594049,6 +1593099,8 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320025</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTk1NzEyfGltYWdlL3BuZ3w5Mzg0MTQzNjE4MDc4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfeWVsbG93X2JsYWNrX0RTQ18yMzQyLnBuZ3xkM2M3ODg0YTBhNDkxYjc0ZmUyNWQ5NmE3YjRkZGRjMWJhMGIzMTIwNjAyOTgwYzViMDM4NDQwOTA2YmUxZmQw</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDgxNDY0fGltYWdlL3BuZ3w5Mzg0MTQzNzgxOTE4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfeWVsbG93X2JsYWNrX0RTQ18yMzQ0LnBuZ3w5NjZiZmYyZWI2NDllM2I5M2UxYzNlNmQ3ZDc3NDE5NDFkM2Y5MjU2ZjdmMjJlMGFmY2VhM2E3OTllYWFkZjJk</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTM1OTN8aW1hZ2UvcG5nfDkzOTUwNzgxMDMwNzAvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF95ZWxsb3dfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNjY2LnBuZ3wyNzE3NzBlYzFmNTczMTllYzMzZDQ5MmY1NWIzMzdlYzgxMmJlOTEwMGJiMDQzYWZjN2RmODE4Y2IwODZlYmE1</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTE3MDd8aW1hZ2UvcG5nfDkzOTUwNzM2NzkzOTAvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF95ZWxsb3dfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNjc3LnBuZ3xmZTRjZWZmYmI4ZWQ4OTEyZWQyMzFjYmI0M2Y0MDUzZWJjMzk5N2UwODc0ODNmMDUxMWFlMDI0NzhiNWUwNGUz</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002570007</ITEM_ID>
@@ -1594209,6 +1593261,8 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320025</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTk1NzEyfGltYWdlL3BuZ3w5Mzg0MTQzNjE4MDc4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfeWVsbG93X2JsYWNrX0RTQ18yMzQyLnBuZ3xkM2M3ODg0YTBhNDkxYjc0ZmUyNWQ5NmE3YjRkZGRjMWJhMGIzMTIwNjAyOTgwYzViMDM4NDQwOTA2YmUxZmQw</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDgxNDY0fGltYWdlL3BuZ3w5Mzg0MTQzNzgxOTE4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfeWVsbG93X2JsYWNrX0RTQ18yMzQ0LnBuZ3w5NjZiZmYyZWI2NDllM2I5M2UxYzNlNmQ3ZDc3NDE5NDFkM2Y5MjU2ZjdmMjJlMGFmY2VhM2E3OTllYWFkZjJk</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTM1OTN8aW1hZ2UvcG5nfDkzOTUwNzgxMDMwNzAvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF95ZWxsb3dfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNjY2LnBuZ3wyNzE3NzBlYzFmNTczMTllYzMzZDQ5MmY1NWIzMzdlYzgxMmJlOTEwMGJiMDQzYWZjN2RmODE4Y2IwODZlYmE1</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTE3MDd8aW1hZ2UvcG5nfDkzOTUwNzM2NzkzOTAvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF95ZWxsb3dfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNjc3LnBuZ3xmZTRjZWZmYmI4ZWQ4OTEyZWQyMzFjYmI0M2Y0MDUzZWJjMzk5N2UwODc0ODNmMDUxMWFlMDI0NzhiNWUwNGUz</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002570006</ITEM_ID>
@@ -1594369,6 +1593423,8 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320025</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTk1NzEyfGltYWdlL3BuZ3w5Mzg0MTQzNjE4MDc4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfeWVsbG93X2JsYWNrX0RTQ18yMzQyLnBuZ3xkM2M3ODg0YTBhNDkxYjc0ZmUyNWQ5NmE3YjRkZGRjMWJhMGIzMTIwNjAyOTgwYzViMDM4NDQwOTA2YmUxZmQw</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDgxNDY0fGltYWdlL3BuZ3w5Mzg0MTQzNzgxOTE4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfeWVsbG93X2JsYWNrX0RTQ18yMzQ0LnBuZ3w5NjZiZmYyZWI2NDllM2I5M2UxYzNlNmQ3ZDc3NDE5NDFkM2Y5MjU2ZjdmMjJlMGFmY2VhM2E3OTllYWFkZjJk</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTM1OTN8aW1hZ2UvcG5nfDkzOTUwNzgxMDMwNzAvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF95ZWxsb3dfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNjY2LnBuZ3wyNzE3NzBlYzFmNTczMTllYzMzZDQ5MmY1NWIzMzdlYzgxMmJlOTEwMGJiMDQzYWZjN2RmODE4Y2IwODZlYmE1</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTE3MDd8aW1hZ2UvcG5nfDkzOTUwNzM2NzkzOTAvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF95ZWxsb3dfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNjc3LnBuZ3xmZTRjZWZmYmI4ZWQ4OTEyZWQyMzFjYmI0M2Y0MDUzZWJjMzk5N2UwODc0ODNmMDUxMWFlMDI0NzhiNWUwNGUz</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002570005</ITEM_ID>
@@ -1594529,6 +1593585,8 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320025</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTk1NzEyfGltYWdlL3BuZ3w5Mzg0MTQzNjE4MDc4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfeWVsbG93X2JsYWNrX0RTQ18yMzQyLnBuZ3xkM2M3ODg0YTBhNDkxYjc0ZmUyNWQ5NmE3YjRkZGRjMWJhMGIzMTIwNjAyOTgwYzViMDM4NDQwOTA2YmUxZmQw</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDgxNDY0fGltYWdlL3BuZ3w5Mzg0MTQzNzgxOTE4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfeWVsbG93X2JsYWNrX0RTQ18yMzQ0LnBuZ3w5NjZiZmYyZWI2NDllM2I5M2UxYzNlNmQ3ZDc3NDE5NDFkM2Y5MjU2ZjdmMjJlMGFmY2VhM2E3OTllYWFkZjJk</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTM1OTN8aW1hZ2UvcG5nfDkzOTUwNzgxMDMwNzAvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF95ZWxsb3dfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNjY2LnBuZ3wyNzE3NzBlYzFmNTczMTllYzMzZDQ5MmY1NWIzMzdlYzgxMmJlOTEwMGJiMDQzYWZjN2RmODE4Y2IwODZlYmE1</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTE3MDd8aW1hZ2UvcG5nfDkzOTUwNzM2NzkzOTAvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF95ZWxsb3dfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNjc3LnBuZ3xmZTRjZWZmYmI4ZWQ4OTEyZWQyMzFjYmI0M2Y0MDUzZWJjMzk5N2UwODc0ODNmMDUxMWFlMDI0NzhiNWUwNGUz</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002570004</ITEM_ID>
@@ -1594689,6 +1593747,8 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320025</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTk1NzEyfGltYWdlL3BuZ3w5Mzg0MTQzNjE4MDc4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfeWVsbG93X2JsYWNrX0RTQ18yMzQyLnBuZ3xkM2M3ODg0YTBhNDkxYjc0ZmUyNWQ5NmE3YjRkZGRjMWJhMGIzMTIwNjAyOTgwYzViMDM4NDQwOTA2YmUxZmQw</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDgxNDY0fGltYWdlL3BuZ3w5Mzg0MTQzNzgxOTE4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfeWVsbG93X2JsYWNrX0RTQ18yMzQ0LnBuZ3w5NjZiZmYyZWI2NDllM2I5M2UxYzNlNmQ3ZDc3NDE5NDFkM2Y5MjU2ZjdmMjJlMGFmY2VhM2E3OTllYWFkZjJk</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTM1OTN8aW1hZ2UvcG5nfDkzOTUwNzgxMDMwNzAvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF95ZWxsb3dfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNjY2LnBuZ3wyNzE3NzBlYzFmNTczMTllYzMzZDQ5MmY1NWIzMzdlYzgxMmJlOTEwMGJiMDQzYWZjN2RmODE4Y2IwODZlYmE1</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTE3MDd8aW1hZ2UvcG5nfDkzOTUwNzM2NzkzOTAvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF95ZWxsb3dfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNjc3LnBuZ3xmZTRjZWZmYmI4ZWQ4OTEyZWQyMzFjYmI0M2Y0MDUzZWJjMzk5N2UwODc0ODNmMDUxMWFlMDI0NzhiNWUwNGUz</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002570003</ITEM_ID>
@@ -1594849,6 +1593909,8 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320025</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTk1NzEyfGltYWdlL3BuZ3w5Mzg0MTQzNjE4MDc4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfeWVsbG93X2JsYWNrX0RTQ18yMzQyLnBuZ3xkM2M3ODg0YTBhNDkxYjc0ZmUyNWQ5NmE3YjRkZGRjMWJhMGIzMTIwNjAyOTgwYzViMDM4NDQwOTA2YmUxZmQw</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDgxNDY0fGltYWdlL3BuZ3w5Mzg0MTQzNzgxOTE4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfeWVsbG93X2JsYWNrX0RTQ18yMzQ0LnBuZ3w5NjZiZmYyZWI2NDllM2I5M2UxYzNlNmQ3ZDc3NDE5NDFkM2Y5MjU2ZjdmMjJlMGFmY2VhM2E3OTllYWFkZjJk</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTM1OTN8aW1hZ2UvcG5nfDkzOTUwNzgxMDMwNzAvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF95ZWxsb3dfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNjY2LnBuZ3wyNzE3NzBlYzFmNTczMTllYzMzZDQ5MmY1NWIzMzdlYzgxMmJlOTEwMGJiMDQzYWZjN2RmODE4Y2IwODZlYmE1</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTE3MDd8aW1hZ2UvcG5nfDkzOTUwNzM2NzkzOTAvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF95ZWxsb3dfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNjc3LnBuZ3xmZTRjZWZmYmI4ZWQ4OTEyZWQyMzFjYmI0M2Y0MDUzZWJjMzk5N2UwODc0ODNmMDUxMWFlMDI0NzhiNWUwNGUz</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002570002</ITEM_ID>
@@ -1595009,6 +1594071,8 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320025</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTk1NzEyfGltYWdlL3BuZ3w5Mzg0MTQzNjE4MDc4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfeWVsbG93X2JsYWNrX0RTQ18yMzQyLnBuZ3xkM2M3ODg0YTBhNDkxYjc0ZmUyNWQ5NmE3YjRkZGRjMWJhMGIzMTIwNjAyOTgwYzViMDM4NDQwOTA2YmUxZmQw</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDgxNDY0fGltYWdlL3BuZ3w5Mzg0MTQzNzgxOTE4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfeWVsbG93X2JsYWNrX0RTQ18yMzQ0LnBuZ3w5NjZiZmYyZWI2NDllM2I5M2UxYzNlNmQ3ZDc3NDE5NDFkM2Y5MjU2ZjdmMjJlMGFmY2VhM2E3OTllYWFkZjJk</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTM1OTN8aW1hZ2UvcG5nfDkzOTUwNzgxMDMwNzAvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF95ZWxsb3dfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNjY2LnBuZ3wyNzE3NzBlYzFmNTczMTllYzMzZDQ5MmY1NWIzMzdlYzgxMmJlOTEwMGJiMDQzYWZjN2RmODE4Y2IwODZlYmE1</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTE3MDd8aW1hZ2UvcG5nfDkzOTUwNzM2NzkzOTAvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF95ZWxsb3dfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNjc3LnBuZ3xmZTRjZWZmYmI4ZWQ4OTEyZWQyMzFjYmI0M2Y0MDUzZWJjMzk5N2UwODc0ODNmMDUxMWFlMDI0NzhiNWUwNGUz</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002570001</ITEM_ID>
@@ -1595169,6 +1594233,8 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320025</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTk1NzEyfGltYWdlL3BuZ3w5Mzg0MTQzNjE4MDc4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfeWVsbG93X2JsYWNrX0RTQ18yMzQyLnBuZ3xkM2M3ODg0YTBhNDkxYjc0ZmUyNWQ5NmE3YjRkZGRjMWJhMGIzMTIwNjAyOTgwYzViMDM4NDQwOTA2YmUxZmQw</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDgxNDY0fGltYWdlL3BuZ3w5Mzg0MTQzNzgxOTE4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfeWVsbG93X2JsYWNrX0RTQ18yMzQ0LnBuZ3w5NjZiZmYyZWI2NDllM2I5M2UxYzNlNmQ3ZDc3NDE5NDFkM2Y5MjU2ZjdmMjJlMGFmY2VhM2E3OTllYWFkZjJk</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTM1OTN8aW1hZ2UvcG5nfDkzOTUwNzgxMDMwNzAvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF95ZWxsb3dfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNjY2LnBuZ3wyNzE3NzBlYzFmNTczMTllYzMzZDQ5MmY1NWIzMzdlYzgxMmJlOTEwMGJiMDQzYWZjN2RmODE4Y2IwODZlYmE1</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTE3MDd8aW1hZ2UvcG5nfDkzOTUwNzM2NzkzOTAvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF95ZWxsb3dfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNjc3LnBuZ3xmZTRjZWZmYmI4ZWQ4OTEyZWQyMzFjYmI0M2Y0MDUzZWJjMzk5N2UwODc0ODNmMDUxMWFlMDI0NzhiNWUwNGUz</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002570000</ITEM_ID>
@@ -1595329,6 +1594395,8 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320025</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTk1NzEyfGltYWdlL3BuZ3w5Mzg0MTQzNjE4MDc4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfeWVsbG93X2JsYWNrX0RTQ18yMzQyLnBuZ3xkM2M3ODg0YTBhNDkxYjc0ZmUyNWQ5NmE3YjRkZGRjMWJhMGIzMTIwNjAyOTgwYzViMDM4NDQwOTA2YmUxZmQw</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDgxNDY0fGltYWdlL3BuZ3w5Mzg0MTQzNzgxOTE4LzAzMzIwMDI1X09SSUJJX0hWMl9waWxvdF9qYWNrZXRfeWVsbG93X2JsYWNrX0RTQ18yMzQ0LnBuZ3w5NjZiZmYyZWI2NDllM2I5M2UxYzNlNmQ3ZDc3NDE5NDFkM2Y5MjU2ZjdmMjJlMGFmY2VhM2E3OTllYWFkZjJk</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTM1OTN8aW1hZ2UvcG5nfDkzOTUwNzgxMDMwNzAvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF95ZWxsb3dfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNjY2LnBuZ3wyNzE3NzBlYzFmNTczMTllYzMzZDQ5MmY1NWIzMzdlYzgxMmJlOTEwMGJiMDQzYWZjN2RmODE4Y2IwODZlYmE1</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTE3MDd8aW1hZ2UvcG5nfDkzOTUwNzM2NzkzOTAvMDMzMjAwMjVfT1JJQklfSFYyX3BpbG90X2phY2tldF95ZWxsb3dfYmxhY2tfbW9kZWxfT1JJQklfMjAyNi0xNjc3LnBuZ3xmZTRjZWZmYmI4ZWQ4OTEyZWQyMzFjYmI0M2Y0MDUzZWJjMzk5N2UwODc0ODNmMDUxMWFlMDI0NzhiNWUwNGUz</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002690008</ITEM_ID>
@@ -1595485,6 +1594553,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320026</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5OTgwNTV8aW1hZ2UvcG5nfDkzODI3NTAyODk5NTAvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfRFNDXzIzMjAucG5nfGI0MjFjNjcyY2U1YjEwNTIwNDFjZTIyNzJlMDdjNWY4YWVlMjc3YjMwNGIwNzc5Y2Q5MDA0MTVmMjBmYjJiYzU</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDAwNTk0fGltYWdlL3BuZ3w5MzgyNzUwNTE5MzI2LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfb3JhbmdlX0RTQ18yMzIyLnBuZ3wwMjhmZDUzNTQxODNiYjg4M2UwOGQwYjE2ZThhODI2NDJkZDllMzIyNmYwZTk3NDRlMWYxNGZlMDIzMjQ5MWZi</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NDI2MTV8aW1hZ2UvcG5nfDkzODUzNjY1ODUzNzQvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0xOTk0LnBuZ3wwMDRhODAyNTFkYWJiMTQ5Yzg0NjY2MTgzYjViOWQyNzE3MTY0OTEyOGYxZmI0ZTg3M2U0OTNhODFhYzA1MmU0</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1ODIxOTl8aW1hZ2UvcG5nfDkzOTUxMzYzMzE4MDYvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0yMDAwLnBuZ3w1YjUyNzQ2N2U4MDU2YWQ5M2IxNmQ2MjVmNTNmOTdmNTk4MzQ3NjRkNTQ4OTE5NTdmM2NmYzQ4M2E0MDE3NWRi</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NDA1NDh8aW1hZ2UvcG5nfDkzOTUxMzEyNTI3NjYvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0xOTkwLnBuZ3xjYmVlM2UxMGEzODI1NWEzYWNmNjk2YWNmMTFmNzQwYTI3ZDg2NmE1ZWIxODA3ZjMxNWFhZjhiZWNlMzcxMTAw</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002690007</ITEM_ID>
@@ -1595641,6 +1594712,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320026</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5OTgwNTV8aW1hZ2UvcG5nfDkzODI3NTAyODk5NTAvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfRFNDXzIzMjAucG5nfGI0MjFjNjcyY2U1YjEwNTIwNDFjZTIyNzJlMDdjNWY4YWVlMjc3YjMwNGIwNzc5Y2Q5MDA0MTVmMjBmYjJiYzU</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDAwNTk0fGltYWdlL3BuZ3w5MzgyNzUwNTE5MzI2LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfb3JhbmdlX0RTQ18yMzIyLnBuZ3wwMjhmZDUzNTQxODNiYjg4M2UwOGQwYjE2ZThhODI2NDJkZDllMzIyNmYwZTk3NDRlMWYxNGZlMDIzMjQ5MWZi</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NDI2MTV8aW1hZ2UvcG5nfDkzODUzNjY1ODUzNzQvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0xOTk0LnBuZ3wwMDRhODAyNTFkYWJiMTQ5Yzg0NjY2MTgzYjViOWQyNzE3MTY0OTEyOGYxZmI0ZTg3M2U0OTNhODFhYzA1MmU0</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1ODIxOTl8aW1hZ2UvcG5nfDkzOTUxMzYzMzE4MDYvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0yMDAwLnBuZ3w1YjUyNzQ2N2U4MDU2YWQ5M2IxNmQ2MjVmNTNmOTdmNTk4MzQ3NjRkNTQ4OTE5NTdmM2NmYzQ4M2E0MDE3NWRi</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NDA1NDh8aW1hZ2UvcG5nfDkzOTUxMzEyNTI3NjYvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0xOTkwLnBuZ3xjYmVlM2UxMGEzODI1NWEzYWNmNjk2YWNmMTFmNzQwYTI3ZDg2NmE1ZWIxODA3ZjMxNWFhZjhiZWNlMzcxMTAw</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002690006</ITEM_ID>
@@ -1595797,6 +1594871,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320026</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5OTgwNTV8aW1hZ2UvcG5nfDkzODI3NTAyODk5NTAvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfRFNDXzIzMjAucG5nfGI0MjFjNjcyY2U1YjEwNTIwNDFjZTIyNzJlMDdjNWY4YWVlMjc3YjMwNGIwNzc5Y2Q5MDA0MTVmMjBmYjJiYzU</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDAwNTk0fGltYWdlL3BuZ3w5MzgyNzUwNTE5MzI2LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfb3JhbmdlX0RTQ18yMzIyLnBuZ3wwMjhmZDUzNTQxODNiYjg4M2UwOGQwYjE2ZThhODI2NDJkZDllMzIyNmYwZTk3NDRlMWYxNGZlMDIzMjQ5MWZi</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NDI2MTV8aW1hZ2UvcG5nfDkzODUzNjY1ODUzNzQvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0xOTk0LnBuZ3wwMDRhODAyNTFkYWJiMTQ5Yzg0NjY2MTgzYjViOWQyNzE3MTY0OTEyOGYxZmI0ZTg3M2U0OTNhODFhYzA1MmU0</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1ODIxOTl8aW1hZ2UvcG5nfDkzOTUxMzYzMzE4MDYvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0yMDAwLnBuZ3w1YjUyNzQ2N2U4MDU2YWQ5M2IxNmQ2MjVmNTNmOTdmNTk4MzQ3NjRkNTQ4OTE5NTdmM2NmYzQ4M2E0MDE3NWRi</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NDA1NDh8aW1hZ2UvcG5nfDkzOTUxMzEyNTI3NjYvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0xOTkwLnBuZ3xjYmVlM2UxMGEzODI1NWEzYWNmNjk2YWNmMTFmNzQwYTI3ZDg2NmE1ZWIxODA3ZjMxNWFhZjhiZWNlMzcxMTAw</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002690005</ITEM_ID>
@@ -1595953,6 +1595030,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320026</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5OTgwNTV8aW1hZ2UvcG5nfDkzODI3NTAyODk5NTAvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfRFNDXzIzMjAucG5nfGI0MjFjNjcyY2U1YjEwNTIwNDFjZTIyNzJlMDdjNWY4YWVlMjc3YjMwNGIwNzc5Y2Q5MDA0MTVmMjBmYjJiYzU</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDAwNTk0fGltYWdlL3BuZ3w5MzgyNzUwNTE5MzI2LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfb3JhbmdlX0RTQ18yMzIyLnBuZ3wwMjhmZDUzNTQxODNiYjg4M2UwOGQwYjE2ZThhODI2NDJkZDllMzIyNmYwZTk3NDRlMWYxNGZlMDIzMjQ5MWZi</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NDI2MTV8aW1hZ2UvcG5nfDkzODUzNjY1ODUzNzQvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0xOTk0LnBuZ3wwMDRhODAyNTFkYWJiMTQ5Yzg0NjY2MTgzYjViOWQyNzE3MTY0OTEyOGYxZmI0ZTg3M2U0OTNhODFhYzA1MmU0</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1ODIxOTl8aW1hZ2UvcG5nfDkzOTUxMzYzMzE4MDYvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0yMDAwLnBuZ3w1YjUyNzQ2N2U4MDU2YWQ5M2IxNmQ2MjVmNTNmOTdmNTk4MzQ3NjRkNTQ4OTE5NTdmM2NmYzQ4M2E0MDE3NWRi</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NDA1NDh8aW1hZ2UvcG5nfDkzOTUxMzEyNTI3NjYvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0xOTkwLnBuZ3xjYmVlM2UxMGEzODI1NWEzYWNmNjk2YWNmMTFmNzQwYTI3ZDg2NmE1ZWIxODA3ZjMxNWFhZjhiZWNlMzcxMTAw</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002690004</ITEM_ID>
@@ -1596109,6 +1595189,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320026</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5OTgwNTV8aW1hZ2UvcG5nfDkzODI3NTAyODk5NTAvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfRFNDXzIzMjAucG5nfGI0MjFjNjcyY2U1YjEwNTIwNDFjZTIyNzJlMDdjNWY4YWVlMjc3YjMwNGIwNzc5Y2Q5MDA0MTVmMjBmYjJiYzU</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDAwNTk0fGltYWdlL3BuZ3w5MzgyNzUwNTE5MzI2LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfb3JhbmdlX0RTQ18yMzIyLnBuZ3wwMjhmZDUzNTQxODNiYjg4M2UwOGQwYjE2ZThhODI2NDJkZDllMzIyNmYwZTk3NDRlMWYxNGZlMDIzMjQ5MWZi</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NDI2MTV8aW1hZ2UvcG5nfDkzODUzNjY1ODUzNzQvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0xOTk0LnBuZ3wwMDRhODAyNTFkYWJiMTQ5Yzg0NjY2MTgzYjViOWQyNzE3MTY0OTEyOGYxZmI0ZTg3M2U0OTNhODFhYzA1MmU0</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1ODIxOTl8aW1hZ2UvcG5nfDkzOTUxMzYzMzE4MDYvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0yMDAwLnBuZ3w1YjUyNzQ2N2U4MDU2YWQ5M2IxNmQ2MjVmNTNmOTdmNTk4MzQ3NjRkNTQ4OTE5NTdmM2NmYzQ4M2E0MDE3NWRi</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NDA1NDh8aW1hZ2UvcG5nfDkzOTUxMzEyNTI3NjYvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0xOTkwLnBuZ3xjYmVlM2UxMGEzODI1NWEzYWNmNjk2YWNmMTFmNzQwYTI3ZDg2NmE1ZWIxODA3ZjMxNWFhZjhiZWNlMzcxMTAw</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002690003</ITEM_ID>
@@ -1596265,6 +1595348,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320026</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5OTgwNTV8aW1hZ2UvcG5nfDkzODI3NTAyODk5NTAvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfRFNDXzIzMjAucG5nfGI0MjFjNjcyY2U1YjEwNTIwNDFjZTIyNzJlMDdjNWY4YWVlMjc3YjMwNGIwNzc5Y2Q5MDA0MTVmMjBmYjJiYzU</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDAwNTk0fGltYWdlL3BuZ3w5MzgyNzUwNTE5MzI2LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfb3JhbmdlX0RTQ18yMzIyLnBuZ3wwMjhmZDUzNTQxODNiYjg4M2UwOGQwYjE2ZThhODI2NDJkZDllMzIyNmYwZTk3NDRlMWYxNGZlMDIzMjQ5MWZi</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NDI2MTV8aW1hZ2UvcG5nfDkzODUzNjY1ODUzNzQvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0xOTk0LnBuZ3wwMDRhODAyNTFkYWJiMTQ5Yzg0NjY2MTgzYjViOWQyNzE3MTY0OTEyOGYxZmI0ZTg3M2U0OTNhODFhYzA1MmU0</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1ODIxOTl8aW1hZ2UvcG5nfDkzOTUxMzYzMzE4MDYvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0yMDAwLnBuZ3w1YjUyNzQ2N2U4MDU2YWQ5M2IxNmQ2MjVmNTNmOTdmNTk4MzQ3NjRkNTQ4OTE5NTdmM2NmYzQ4M2E0MDE3NWRi</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NDA1NDh8aW1hZ2UvcG5nfDkzOTUxMzEyNTI3NjYvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0xOTkwLnBuZ3xjYmVlM2UxMGEzODI1NWEzYWNmNjk2YWNmMTFmNzQwYTI3ZDg2NmE1ZWIxODA3ZjMxNWFhZjhiZWNlMzcxMTAw</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002690002</ITEM_ID>
@@ -1596421,6 +1595507,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320026</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5OTgwNTV8aW1hZ2UvcG5nfDkzODI3NTAyODk5NTAvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfRFNDXzIzMjAucG5nfGI0MjFjNjcyY2U1YjEwNTIwNDFjZTIyNzJlMDdjNWY4YWVlMjc3YjMwNGIwNzc5Y2Q5MDA0MTVmMjBmYjJiYzU</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDAwNTk0fGltYWdlL3BuZ3w5MzgyNzUwNTE5MzI2LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfb3JhbmdlX0RTQ18yMzIyLnBuZ3wwMjhmZDUzNTQxODNiYjg4M2UwOGQwYjE2ZThhODI2NDJkZDllMzIyNmYwZTk3NDRlMWYxNGZlMDIzMjQ5MWZi</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NDI2MTV8aW1hZ2UvcG5nfDkzODUzNjY1ODUzNzQvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0xOTk0LnBuZ3wwMDRhODAyNTFkYWJiMTQ5Yzg0NjY2MTgzYjViOWQyNzE3MTY0OTEyOGYxZmI0ZTg3M2U0OTNhODFhYzA1MmU0</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1ODIxOTl8aW1hZ2UvcG5nfDkzOTUxMzYzMzE4MDYvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0yMDAwLnBuZ3w1YjUyNzQ2N2U4MDU2YWQ5M2IxNmQ2MjVmNTNmOTdmNTk4MzQ3NjRkNTQ4OTE5NTdmM2NmYzQ4M2E0MDE3NWRi</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NDA1NDh8aW1hZ2UvcG5nfDkzOTUxMzEyNTI3NjYvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0xOTkwLnBuZ3xjYmVlM2UxMGEzODI1NWEzYWNmNjk2YWNmMTFmNzQwYTI3ZDg2NmE1ZWIxODA3ZjMxNWFhZjhiZWNlMzcxMTAw</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002690001</ITEM_ID>
@@ -1596577,6 +1595666,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320026</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5OTgwNTV8aW1hZ2UvcG5nfDkzODI3NTAyODk5NTAvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfRFNDXzIzMjAucG5nfGI0MjFjNjcyY2U1YjEwNTIwNDFjZTIyNzJlMDdjNWY4YWVlMjc3YjMwNGIwNzc5Y2Q5MDA0MTVmMjBmYjJiYzU</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDAwNTk0fGltYWdlL3BuZ3w5MzgyNzUwNTE5MzI2LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfb3JhbmdlX0RTQ18yMzIyLnBuZ3wwMjhmZDUzNTQxODNiYjg4M2UwOGQwYjE2ZThhODI2NDJkZDllMzIyNmYwZTk3NDRlMWYxNGZlMDIzMjQ5MWZi</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NDI2MTV8aW1hZ2UvcG5nfDkzODUzNjY1ODUzNzQvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0xOTk0LnBuZ3wwMDRhODAyNTFkYWJiMTQ5Yzg0NjY2MTgzYjViOWQyNzE3MTY0OTEyOGYxZmI0ZTg3M2U0OTNhODFhYzA1MmU0</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1ODIxOTl8aW1hZ2UvcG5nfDkzOTUxMzYzMzE4MDYvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0yMDAwLnBuZ3w1YjUyNzQ2N2U4MDU2YWQ5M2IxNmQ2MjVmNTNmOTdmNTk4MzQ3NjRkNTQ4OTE5NTdmM2NmYzQ4M2E0MDE3NWRi</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NDA1NDh8aW1hZ2UvcG5nfDkzOTUxMzEyNTI3NjYvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0xOTkwLnBuZ3xjYmVlM2UxMGEzODI1NWEzYWNmNjk2YWNmMTFmNzQwYTI3ZDg2NmE1ZWIxODA3ZjMxNWFhZjhiZWNlMzcxMTAw</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002690000</ITEM_ID>
@@ -1596733,6 +1595825,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320026</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5OTgwNTV8aW1hZ2UvcG5nfDkzODI3NTAyODk5NTAvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfRFNDXzIzMjAucG5nfGI0MjFjNjcyY2U1YjEwNTIwNDFjZTIyNzJlMDdjNWY4YWVlMjc3YjMwNGIwNzc5Y2Q5MDA0MTVmMjBmYjJiYzU</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDAwNTk0fGltYWdlL3BuZ3w5MzgyNzUwNTE5MzI2LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfb3JhbmdlX0RTQ18yMzIyLnBuZ3wwMjhmZDUzNTQxODNiYjg4M2UwOGQwYjE2ZThhODI2NDJkZDllMzIyNmYwZTk3NDRlMWYxNGZlMDIzMjQ5MWZi</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NDI2MTV8aW1hZ2UvcG5nfDkzODUzNjY1ODUzNzQvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0xOTk0LnBuZ3wwMDRhODAyNTFkYWJiMTQ5Yzg0NjY2MTgzYjViOWQyNzE3MTY0OTEyOGYxZmI0ZTg3M2U0OTNhODFhYzA1MmU0</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1ODIxOTl8aW1hZ2UvcG5nfDkzOTUxMzYzMzE4MDYvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0yMDAwLnBuZ3w1YjUyNzQ2N2U4MDU2YWQ5M2IxNmQ2MjVmNTNmOTdmNTk4MzQ3NjRkNTQ4OTE5NTdmM2NmYzQ4M2E0MDE3NWRi</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w1NDA1NDh8aW1hZ2UvcG5nfDkzOTUxMzEyNTI3NjYvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF9vcmFuZ2VfbW9kZWxfT1JJQklfMjAyNi0xOTkwLnBuZ3xjYmVlM2UxMGEzODI1NWEzYWNmNjk2YWNmMTFmNzQwYTI3ZDg2NmE1ZWIxODA3ZjMxNWFhZjhiZWNlMzcxMTAw</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002670008</ITEM_ID>
@@ -1596889,6 +1595984,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320026</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMjY4MjQyfGltYWdlL3BuZ3w5Mzg0MTQ0MTA5NTk4LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfeWVsbG93X0RTQ18yMzUwLnBuZ3w3M2EwMGRhNjA3MWQ1NGI4OWQ3Y2VkNDg3MTFjODEzYjcyZDk5MmI0NzE0ZjY5OTMxY2IyYmY3YWRjNmQ2NmEx</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTMwMjg5fGltYWdlL3BuZ3w5Mzg0MTQ0MjczNDM4LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfeWVsbG93X0RTQ18yMzUyLnBuZ3xmODQyNTU0YzMwYjdmOGFhZDg1MzA3ZDQ3MWUwODk3ZDAwMjMxOGNjODZkMGRkN2QzZDAwOGM0ZWQ5MjdjMmEy</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTk3NjJ8aW1hZ2UvcG5nfDkzOTUwODM4Mzc0NzAvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDA1LnBuZ3xkYWU3ZjlmZWVkNjQxMGI2YjVjMjE4MDI4NjdhOTY5NGZiODY1YzM3ZTc1NmU3NmE4NTM1MjdmMTc5MDFhYzI5</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTUxNjN8aW1hZ2UvcG5nfDkzOTUxMjU5NzcxMTgvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDE3LnBuZ3xkYTA0YWI0Y2I3ZWFjYWNkMmRhYjY0YWUwOWU3MjljMjk3ODRmNzM1Yjk5NTAyNzQ1YWI0Yjk2ZGEyNjYyOWI3</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MDMwODB8aW1hZ2UvcG5nfDkzOTUwODc1NzMwMjIvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDE0LnBuZ3xjNmMxNDRmYTRjNWEzNGI0NWVlMmM2ZTNlZDI1MDcyNzE5MDVjZTVhOWM4NDE0NDU3Mjk3MWYyMTIxYTUzZGRh</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002670007</ITEM_ID>
@@ -1597045,6 +1596143,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320026</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMjY4MjQyfGltYWdlL3BuZ3w5Mzg0MTQ0MTA5NTk4LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfeWVsbG93X0RTQ18yMzUwLnBuZ3w3M2EwMGRhNjA3MWQ1NGI4OWQ3Y2VkNDg3MTFjODEzYjcyZDk5MmI0NzE0ZjY5OTMxY2IyYmY3YWRjNmQ2NmEx</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTMwMjg5fGltYWdlL3BuZ3w5Mzg0MTQ0MjczNDM4LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfeWVsbG93X0RTQ18yMzUyLnBuZ3xmODQyNTU0YzMwYjdmOGFhZDg1MzA3ZDQ3MWUwODk3ZDAwMjMxOGNjODZkMGRkN2QzZDAwOGM0ZWQ5MjdjMmEy</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTk3NjJ8aW1hZ2UvcG5nfDkzOTUwODM4Mzc0NzAvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDA1LnBuZ3xkYWU3ZjlmZWVkNjQxMGI2YjVjMjE4MDI4NjdhOTY5NGZiODY1YzM3ZTc1NmU3NmE4NTM1MjdmMTc5MDFhYzI5</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTUxNjN8aW1hZ2UvcG5nfDkzOTUxMjU5NzcxMTgvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDE3LnBuZ3xkYTA0YWI0Y2I3ZWFjYWNkMmRhYjY0YWUwOWU3MjljMjk3ODRmNzM1Yjk5NTAyNzQ1YWI0Yjk2ZGEyNjYyOWI3</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MDMwODB8aW1hZ2UvcG5nfDkzOTUwODc1NzMwMjIvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDE0LnBuZ3xjNmMxNDRmYTRjNWEzNGI0NWVlMmM2ZTNlZDI1MDcyNzE5MDVjZTVhOWM4NDE0NDU3Mjk3MWYyMTIxYTUzZGRh</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002670006</ITEM_ID>
@@ -1597201,6 +1596302,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320026</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMjY4MjQyfGltYWdlL3BuZ3w5Mzg0MTQ0MTA5NTk4LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfeWVsbG93X0RTQ18yMzUwLnBuZ3w3M2EwMGRhNjA3MWQ1NGI4OWQ3Y2VkNDg3MTFjODEzYjcyZDk5MmI0NzE0ZjY5OTMxY2IyYmY3YWRjNmQ2NmEx</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTMwMjg5fGltYWdlL3BuZ3w5Mzg0MTQ0MjczNDM4LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfeWVsbG93X0RTQ18yMzUyLnBuZ3xmODQyNTU0YzMwYjdmOGFhZDg1MzA3ZDQ3MWUwODk3ZDAwMjMxOGNjODZkMGRkN2QzZDAwOGM0ZWQ5MjdjMmEy</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTk3NjJ8aW1hZ2UvcG5nfDkzOTUwODM4Mzc0NzAvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDA1LnBuZ3xkYWU3ZjlmZWVkNjQxMGI2YjVjMjE4MDI4NjdhOTY5NGZiODY1YzM3ZTc1NmU3NmE4NTM1MjdmMTc5MDFhYzI5</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTUxNjN8aW1hZ2UvcG5nfDkzOTUxMjU5NzcxMTgvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDE3LnBuZ3xkYTA0YWI0Y2I3ZWFjYWNkMmRhYjY0YWUwOWU3MjljMjk3ODRmNzM1Yjk5NTAyNzQ1YWI0Yjk2ZGEyNjYyOWI3</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MDMwODB8aW1hZ2UvcG5nfDkzOTUwODc1NzMwMjIvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDE0LnBuZ3xjNmMxNDRmYTRjNWEzNGI0NWVlMmM2ZTNlZDI1MDcyNzE5MDVjZTVhOWM4NDE0NDU3Mjk3MWYyMTIxYTUzZGRh</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002670005</ITEM_ID>
@@ -1597357,6 +1596461,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320026</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMjY4MjQyfGltYWdlL3BuZ3w5Mzg0MTQ0MTA5NTk4LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfeWVsbG93X0RTQ18yMzUwLnBuZ3w3M2EwMGRhNjA3MWQ1NGI4OWQ3Y2VkNDg3MTFjODEzYjcyZDk5MmI0NzE0ZjY5OTMxY2IyYmY3YWRjNmQ2NmEx</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTMwMjg5fGltYWdlL3BuZ3w5Mzg0MTQ0MjczNDM4LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfeWVsbG93X0RTQ18yMzUyLnBuZ3xmODQyNTU0YzMwYjdmOGFhZDg1MzA3ZDQ3MWUwODk3ZDAwMjMxOGNjODZkMGRkN2QzZDAwOGM0ZWQ5MjdjMmEy</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTk3NjJ8aW1hZ2UvcG5nfDkzOTUwODM4Mzc0NzAvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDA1LnBuZ3xkYWU3ZjlmZWVkNjQxMGI2YjVjMjE4MDI4NjdhOTY5NGZiODY1YzM3ZTc1NmU3NmE4NTM1MjdmMTc5MDFhYzI5</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTUxNjN8aW1hZ2UvcG5nfDkzOTUxMjU5NzcxMTgvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDE3LnBuZ3xkYTA0YWI0Y2I3ZWFjYWNkMmRhYjY0YWUwOWU3MjljMjk3ODRmNzM1Yjk5NTAyNzQ1YWI0Yjk2ZGEyNjYyOWI3</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MDMwODB8aW1hZ2UvcG5nfDkzOTUwODc1NzMwMjIvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDE0LnBuZ3xjNmMxNDRmYTRjNWEzNGI0NWVlMmM2ZTNlZDI1MDcyNzE5MDVjZTVhOWM4NDE0NDU3Mjk3MWYyMTIxYTUzZGRh</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002670004</ITEM_ID>
@@ -1597513,6 +1596620,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320026</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMjY4MjQyfGltYWdlL3BuZ3w5Mzg0MTQ0MTA5NTk4LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfeWVsbG93X0RTQ18yMzUwLnBuZ3w3M2EwMGRhNjA3MWQ1NGI4OWQ3Y2VkNDg3MTFjODEzYjcyZDk5MmI0NzE0ZjY5OTMxY2IyYmY3YWRjNmQ2NmEx</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTMwMjg5fGltYWdlL3BuZ3w5Mzg0MTQ0MjczNDM4LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfeWVsbG93X0RTQ18yMzUyLnBuZ3xmODQyNTU0YzMwYjdmOGFhZDg1MzA3ZDQ3MWUwODk3ZDAwMjMxOGNjODZkMGRkN2QzZDAwOGM0ZWQ5MjdjMmEy</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTk3NjJ8aW1hZ2UvcG5nfDkzOTUwODM4Mzc0NzAvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDA1LnBuZ3xkYWU3ZjlmZWVkNjQxMGI2YjVjMjE4MDI4NjdhOTY5NGZiODY1YzM3ZTc1NmU3NmE4NTM1MjdmMTc5MDFhYzI5</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTUxNjN8aW1hZ2UvcG5nfDkzOTUxMjU5NzcxMTgvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDE3LnBuZ3xkYTA0YWI0Y2I3ZWFjYWNkMmRhYjY0YWUwOWU3MjljMjk3ODRmNzM1Yjk5NTAyNzQ1YWI0Yjk2ZGEyNjYyOWI3</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MDMwODB8aW1hZ2UvcG5nfDkzOTUwODc1NzMwMjIvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDE0LnBuZ3xjNmMxNDRmYTRjNWEzNGI0NWVlMmM2ZTNlZDI1MDcyNzE5MDVjZTVhOWM4NDE0NDU3Mjk3MWYyMTIxYTUzZGRh</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002670003</ITEM_ID>
@@ -1597669,6 +1596779,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320026</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMjY4MjQyfGltYWdlL3BuZ3w5Mzg0MTQ0MTA5NTk4LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfeWVsbG93X0RTQ18yMzUwLnBuZ3w3M2EwMGRhNjA3MWQ1NGI4OWQ3Y2VkNDg3MTFjODEzYjcyZDk5MmI0NzE0ZjY5OTMxY2IyYmY3YWRjNmQ2NmEx</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTMwMjg5fGltYWdlL3BuZ3w5Mzg0MTQ0MjczNDM4LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfeWVsbG93X0RTQ18yMzUyLnBuZ3xmODQyNTU0YzMwYjdmOGFhZDg1MzA3ZDQ3MWUwODk3ZDAwMjMxOGNjODZkMGRkN2QzZDAwOGM0ZWQ5MjdjMmEy</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTk3NjJ8aW1hZ2UvcG5nfDkzOTUwODM4Mzc0NzAvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDA1LnBuZ3xkYWU3ZjlmZWVkNjQxMGI2YjVjMjE4MDI4NjdhOTY5NGZiODY1YzM3ZTc1NmU3NmE4NTM1MjdmMTc5MDFhYzI5</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTUxNjN8aW1hZ2UvcG5nfDkzOTUxMjU5NzcxMTgvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDE3LnBuZ3xkYTA0YWI0Y2I3ZWFjYWNkMmRhYjY0YWUwOWU3MjljMjk3ODRmNzM1Yjk5NTAyNzQ1YWI0Yjk2ZGEyNjYyOWI3</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MDMwODB8aW1hZ2UvcG5nfDkzOTUwODc1NzMwMjIvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDE0LnBuZ3xjNmMxNDRmYTRjNWEzNGI0NWVlMmM2ZTNlZDI1MDcyNzE5MDVjZTVhOWM4NDE0NDU3Mjk3MWYyMTIxYTUzZGRh</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002670002</ITEM_ID>
@@ -1597825,6 +1596938,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320026</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMjY4MjQyfGltYWdlL3BuZ3w5Mzg0MTQ0MTA5NTk4LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfeWVsbG93X0RTQ18yMzUwLnBuZ3w3M2EwMGRhNjA3MWQ1NGI4OWQ3Y2VkNDg3MTFjODEzYjcyZDk5MmI0NzE0ZjY5OTMxY2IyYmY3YWRjNmQ2NmEx</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTMwMjg5fGltYWdlL3BuZ3w5Mzg0MTQ0MjczNDM4LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfeWVsbG93X0RTQ18yMzUyLnBuZ3xmODQyNTU0YzMwYjdmOGFhZDg1MzA3ZDQ3MWUwODk3ZDAwMjMxOGNjODZkMGRkN2QzZDAwOGM0ZWQ5MjdjMmEy</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTk3NjJ8aW1hZ2UvcG5nfDkzOTUwODM4Mzc0NzAvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDA1LnBuZ3xkYWU3ZjlmZWVkNjQxMGI2YjVjMjE4MDI4NjdhOTY5NGZiODY1YzM3ZTc1NmU3NmE4NTM1MjdmMTc5MDFhYzI5</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTUxNjN8aW1hZ2UvcG5nfDkzOTUxMjU5NzcxMTgvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDE3LnBuZ3xkYTA0YWI0Y2I3ZWFjYWNkMmRhYjY0YWUwOWU3MjljMjk3ODRmNzM1Yjk5NTAyNzQ1YWI0Yjk2ZGEyNjYyOWI3</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MDMwODB8aW1hZ2UvcG5nfDkzOTUwODc1NzMwMjIvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDE0LnBuZ3xjNmMxNDRmYTRjNWEzNGI0NWVlMmM2ZTNlZDI1MDcyNzE5MDVjZTVhOWM4NDE0NDU3Mjk3MWYyMTIxYTUzZGRh</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002670001</ITEM_ID>
@@ -1597981,6 +1597097,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320026</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMjY4MjQyfGltYWdlL3BuZ3w5Mzg0MTQ0MTA5NTk4LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfeWVsbG93X0RTQ18yMzUwLnBuZ3w3M2EwMGRhNjA3MWQ1NGI4OWQ3Y2VkNDg3MTFjODEzYjcyZDk5MmI0NzE0ZjY5OTMxY2IyYmY3YWRjNmQ2NmEx</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTMwMjg5fGltYWdlL3BuZ3w5Mzg0MTQ0MjczNDM4LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfeWVsbG93X0RTQ18yMzUyLnBuZ3xmODQyNTU0YzMwYjdmOGFhZDg1MzA3ZDQ3MWUwODk3ZDAwMjMxOGNjODZkMGRkN2QzZDAwOGM0ZWQ5MjdjMmEy</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTk3NjJ8aW1hZ2UvcG5nfDkzOTUwODM4Mzc0NzAvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDA1LnBuZ3xkYWU3ZjlmZWVkNjQxMGI2YjVjMjE4MDI4NjdhOTY5NGZiODY1YzM3ZTc1NmU3NmE4NTM1MjdmMTc5MDFhYzI5</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTUxNjN8aW1hZ2UvcG5nfDkzOTUxMjU5NzcxMTgvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDE3LnBuZ3xkYTA0YWI0Y2I3ZWFjYWNkMmRhYjY0YWUwOWU3MjljMjk3ODRmNzM1Yjk5NTAyNzQ1YWI0Yjk2ZGEyNjYyOWI3</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MDMwODB8aW1hZ2UvcG5nfDkzOTUwODc1NzMwMjIvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDE0LnBuZ3xjNmMxNDRmYTRjNWEzNGI0NWVlMmM2ZTNlZDI1MDcyNzE5MDVjZTVhOWM4NDE0NDU3Mjk3MWYyMTIxYTUzZGRh</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>0332002670000</ITEM_ID>
@@ -1598137,6 +1597256,9 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
       <ITEMGROUP_ID>03320026</ITEMGROUP_ID>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMjY4MjQyfGltYWdlL3BuZ3w5Mzg0MTQ0MTA5NTk4LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfeWVsbG93X0RTQ18yMzUwLnBuZ3w3M2EwMGRhNjA3MWQ1NGI4OWQ3Y2VkNDg3MTFjODEzYjcyZDk5MmI0NzE0ZjY5OTMxY2IyYmY3YWRjNmQ2NmEx</IMGURL_ALTERNATIVE>
       <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTMwMjg5fGltYWdlL3BuZ3w5Mzg0MTQ0MjczNDM4LzAzMzIwMDI2X09SSUJJX0hWM19waWxvdF9qYWNrZXRfeWVsbG93X0RTQ18yMzUyLnBuZ3xmODQyNTU0YzMwYjdmOGFhZDg1MzA3ZDQ3MWUwODk3ZDAwMjMxOGNjODZkMGRkN2QzZDAwOGM0ZWQ5MjdjMmEy</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTk3NjJ8aW1hZ2UvcG5nfDkzOTUwODM4Mzc0NzAvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDA1LnBuZ3xkYWU3ZjlmZWVkNjQxMGI2YjVjMjE4MDI4NjdhOTY5NGZiODY1YzM3ZTc1NmU3NmE4NTM1MjdmMTc5MDFhYzI5</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MTUxNjN8aW1hZ2UvcG5nfDkzOTUxMjU5NzcxMTgvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDE3LnBuZ3xkYTA0YWI0Y2I3ZWFjYWNkMmRhYjY0YWUwOWU3MjljMjk3ODRmNzM1Yjk5NTAyNzQ1YWI0Yjk2ZGEyNjYyOWI3</IMGURL_ALTERNATIVE>
+      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2MDMwODB8aW1hZ2UvcG5nfDkzOTUwODc1NzMwMjIvMDMzMjAwMjZfT1JJQklfSFYzX3BpbG90X2phY2tldF95ZWxsb3dfbW9kZWxfT1JJQklfMjAyNi0yMDE0LnBuZ3xjNmMxNDRmYTRjNWEzNGI0NWVlMmM2ZTNlZDI1MDcyNzE5MDVjZTVhOWM4NDE0NDU3Mjk3MWYyMTIxYTUzZGRh</IMGURL_ALTERNATIVE>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>03360001E4006</ITEM_ID>
@@ -2170599,72 +2169721,6 @@ Možnost objednání náhradních zorníků.
       <ITEMGROUP_ID>0501041899999</ITEMGROUP_ID>
    </SHOPITEM>
    <SHOPITEM>
-      <ITEM_ID>0501042099999</ITEM_ID>
-      <PRODUCTNAME>Okuliare BV 38 číre</PRODUCTNAME>
-      <PRODUCT>Okuliare BV 38 číre</PRODUCT>
-      <DESCRIPTION>Uzavřené ochranné brýle s přímou ventilací osazené čirým plastovým zorníkem bez filtračních vlastností. Určeny k ochraně očí před nárazem pomalu letících částic.
-
-Tvarové řešení očnice umožňuje použití dioptrických brýlových obrub.
-
-Pro koho jsou ochranné brýle vhodné:  Slouží k ochraně očí v laboratořích, zdravotnictví, v prašném prostředí a jsou vhodné pro všechny druhy mechanického obrábění – zejména dřeva a plastických hmot.
-
-Nejsou vhodné proti odletu horkých tělísek a jisker.
-
-Možnost objednání náhradních zorníků.
-    Materiál zorníků: PC 1 mm
-    Materiál: PC čirý tloušťka 3 mm (ochranný), CA folie čirá
-    Barva zorníků: čirá
-    Optická třída: 1
-    Možnost výměny zorníků: ano
-    Možnost kombinace s dioptrickými brýlemi: ano
-    Materiál očnice/obruby a stranic: Decelith
-    Ochrana: mechanická
-    Ochrana proti postřiku kapalinami: ano
-    Ochrana proti nárazu: rychle letící částice F
-    Ochrana proti poškrábání: ne
-    Ochrana proti UV záření: ano
-    Odolnost proti teplotám: -5 °C / +55°C
-    Hmotnost: 61 g
-    Odpovídá normám: EN 166, EN 170
-    Atestace CE: ano</DESCRIPTION>
-      <URL>/sk/sk/okuliare-bv-38-cire/p/0501042099999</URL>
-      <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w2NTg5NDN8aW1hZ2UvcG5nfDg5Mzc2OTM5Mzc2OTQvMDUwMTA0MjBfR2xhc2VzIEJWIDM4IGNsZWFyLnRpZi5wbmd8OWYyMGQwMTcwNDk4YjBiZGQ2ZGMyMzVkMTg1MDgyMDkwOTc4ZGI0Y2Y5MjQwMTNlZjhlODhiOGZmODZmYmQxNw</IMGURL>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>5 KS</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Ochrana očí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Ochranné okuliare</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Okuliare</VAL>
-      </PARAM>
-      <MANUFACTURER>Okula</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS>OKULA Nýrsko a.s., Klostermannova 53, 340 22 Nýrsko, Czech Republic</MANUFACTURER_POSTAL_ADDRESS>
-      <MANUFACTURER_ELECTRONIC_ADDRESS>http://www.okula.cz/</MANUFACTURER_ELECTRONIC_ADDRESS>
-      <CATEGORYTEXT>Produkty | Ochrana očí | Okuliare | Ochranné okuliare</CATEGORYTEXT>
-      <EAN>8595112132302</EAN>
-      <ITEMGROUP_ID>0501042099999</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
       <ITEM_ID>0501042281999</ITEM_ID>
       <PRODUCTNAME>Okuliare IS FINNEY AF, AS</PRODUCTNAME>
       <PRODUCT>Okuliare IS FINNEY AF, AS číre</PRODUCT>
@@ -2261500,74 +2260556,6 @@ Výkon filtru: Nabízí přiřazený ochranný faktor (APF) 20 x limit expozice 
       <ITEMGROUP_ID>0707001799999</ITEMGROUP_ID>
    </SHOPITEM>
    <SHOPITEM>
-      <ITEM_ID>0708000955999</ITEM_ID>
-      <PRODUCTNAME>NEURUM CAMOU rúško</PRODUCTNAME>
-      <PRODUCT>NEURUM CAMOU rúško petrolejová -</PRODUCT>
-      <DESCRIPTION>ochranné bavlnené rúška; horný lem prispôsobiteľný tvaru koreňa nosa; pružné pásiky s nastaviteľnou dĺžkou pre pohodlné uchytenie za ušami, možno opakovane prať na 60°C a žehliť na 150°C.</DESCRIPTION>
-      <URL>/sk/sk/neurum-camou-rusko-petrolejova-/p/07080009?cl=55&amp;s=07-999</URL>
-      <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w4MDI1NzB8aW1hZ2UvcG5nfDkwMTgzMDE1MTM3NTgvMDcwODAwMDlfTkVVUlVNX21hc2tfcGV0cm9sLWJsdWVfRFNDXzE0MDYudGlmLnBuZ3wyM2RjM2MyODVjNzM2NWFmNTkxZGUyNDg0M2NlYmE5YzY2OWQxZTBlNmYzOTVmM2IwZjIyYWU3MTBmYzE0YWJk</IMGURL>
-      <PARAM>
-         <PARAM_NAME>Veľkosť</PARAM_NAME>
-         <VAL>-</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba</PARAM_NAME>
-         <VAL>petrolejová</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Farba2</PARAM_NAME>
-         <VAL>petrolejová</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vnútorná podšívka odevu</PARAM_NAME>
-         <VAL>100% bavlna, 150 g/m², knittes single jersey</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Vrchná časť oblečenia</PARAM_NAME>
-         <VAL>100% bavlna, 150 g/m²</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>1 KS</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Prašné prostředí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>NEURUM</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Tvárová maska</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Ochrana dýchacích ciest</VAL>
-      </PARAM>
-      <MANUFACTURER>CERVA</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS/>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Ochrana dýchacích ciest | Tvárová maska</CATEGORYTEXT>
-      <EAN>8591806259508</EAN>
-      <ITEMGROUP_ID>07080009</ITEMGROUP_ID>
-      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDMxODE0fGltYWdlL3BuZ3w5MDE4MzAyMTAzNTgyLzA3MDgwMDA5X05FVVJVTV9tYXNrX3BldHJvbC1ibHVlX21vZGVsX0RTQ18xMzk0LnRpZi5wbmd8NWYwNzgyNzMwMTIyZjZjMGE2MzgzZDkwMmE3ZDE1MDQyMWM3MGZhMzYxNGQ0ZGQ4YjVkMThkN2EyMDM3OGJmYQ</IMGURL_ALTERNATIVE>
-      <IMGURL_ALTERNATIVE>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMjM4ODc3fGltYWdlL3BuZ3w4OTUwMDIzMzIzNjc4LzA3MDgwMDA5X05FVVJVTV9tYXNrX3BldHJvbC1ibHVlX3BhY2tpbmdfRFNDXzEzODcudGlmLnBuZ3w1MjI4OWIyMDgxMDg2Y2ZhMzQ0ODRiNWJhM2E5YTQ3NzBkZGM1NTdiNmIwNDFiNWQ3MzA2ZDk3OWEyYWU2YTk3</IMGURL_ALTERNATIVE>
-   </SHOPITEM>
-   <SHOPITEM>
       <ITEM_ID>0708001460999</ITEM_ID>
       <PRODUCTNAME>HYGOTRENDY VIRAZON 50ks rúška 3vrstvá</PRODUCTNAME>
       <PRODUCT>HYGOTRENDY VIRAZON 50ks rúška 3vr čierna</PRODUCT>
@@ -2278058,6 +2277046,10 @@ Tradiční prachovky prach výří, Easy Trap Duster všechen prach zachytí.
       <URL>/sk/sk/laksam-reflexna-paska-hv-zlta-34-cm/p/99050007?cl=79&amp;s=09-034</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMzU2MDF8aW1hZ2UvcG5nfDg5NzE2NjUwMTQ4MTQvOTkwNTAwMDdfTEFLU0FNX3llbGxvd19JTUdfOTA2MV9ERVNJR05VSi50aWYucG5nfGRkNjRiMjUyMGEwMzBhZjQ5N2I2YjE2NzA0OGY4NWMwM2QwNTU5ZWZmOTNhOGM3MDY3MjYzYWRhYTQ0MzcxMjg</IMGURL>
       <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
+      <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>34cm</VAL>
       </PARAM>
@@ -2278112,6 +2277104,10 @@ Tradiční prachovky prach výří, Easy Trap Duster všechen prach zachytí.
       <DESCRIPTION>• reflexný pásik pre zvýšenie viditeľnosti, vhodný ako doplnok na odev pri pohybe v šere a v tme</DESCRIPTION>
       <URL>/sk/sk/laksam-reflexna-pask-hv-strieborna-40-cm/p/99050007?cl=04&amp;s=09-040</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTg5OTI3fGltYWdlL3BuZ3w4OTcxNjY0ODgzNzQyLzk5MDUwMDA3X0xBS1NBTV9zaWx2ZXJfSU1HXzkwNThfREVTSUdOVUoudGlmLnBuZ3w0OTIxMDEzY2E4NjUxMTBjYmE4OTI2NGFkYzdiMmY3NDhlZGJlN2NhMDY5ODJmOGUyZWE0M2QyNjlkNTRhNDJj</IMGURL>
+      <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
       <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>40cm</VAL>
@@ -2284824,44 +2283820,6 @@ Výška - 5 cm. Délka - 20 cm. Šířka - 40 cm. Hmotnost - 4,5 kg</DESCRIPTION
       <ITEMGROUP_ID>9911012999999</ITEMGROUP_ID>
    </SHOPITEM>
    <SHOPITEM>
-      <ITEM_ID>9912004399999</ITEM_ID>
-      <PRODUCTNAME>TILIA krém nechtík 100ml/12 ks</PRODUCTNAME>
-      <PRODUCT>TILIA krém nechtík 100ml/12 ks</PRODUCT>
-      <DESCRIPTION>Krém na ruky s nechtíkovým extraktom je veľmi jemný krém gélovitej konzistecie.</DESCRIPTION>
-      <URL>/sk/sk/tilia-krem-nechtik-100ml-12-ks/p/9912004399999</URL>
-      <IMGURL/>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>1 KA1</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Prvá pomoc</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Krémy a emulzie</VAL>
-      </PARAM>
-      <MANUFACTURER>Drogéria</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS/>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Prvá pomoc | Krémy a emulzie</CATEGORYTEXT>
-      <EAN>8591806735828</EAN>
-      <ITEMGROUP_ID>9912004399999</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
       <ITEM_ID>9912004499999</ITEM_ID>
       <PRODUCTNAME>TILIA krém Silver 100ml/12 ks</PRODUCTNAME>
       <PRODUCT>TILIA krém Silver 100ml/12 ks</PRODUCT>
@@ -2285232,78 +2284190,6 @@ Parfumácia: Fresh Wave</DESCRIPTION>
       <CATEGORYTEXT>Produkty | Prvá pomoc | Krémy a emulzie</CATEGORYTEXT>
       <EAN>8594166160026</EAN>
       <ITEMGROUP_ID>9913000499999</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
-      <ITEM_ID>9915000899999</ITEM_ID>
-      <PRODUCTNAME>ISOLDA krém na ruky aloe vera panth100ml</PRODUCTNAME>
-      <PRODUCT>ISOLDA krém na ruky aloe vera panth100ml</PRODUCT>
-      <DESCRIPTION>Spojenie dvoch účinných látok extraktu z aloe a D-panthenolu dáva vzniknúť vyváženému krému s vynikajúcimi vlastnosťami. 
-Vďaka zvýšenému 5% obsahu aloe a D-panthenolu má krém výborné regeneračné a ochranné vlastnosti, dobre sa vstrebáva a zanecháva pokožku jemnú a vláčnu.</DESCRIPTION>
-      <URL>/sk/sk/isolda-krem-na-ruky-aloe-vera-panth100ml/p/9915000899999</URL>
-      <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wzODkwMTB8aW1hZ2UvcG5nfDg5NzE2NzY2MTQ2ODYvOTkxNTAwMDhfaXNvbGRhX2tyZW1fYWxvZS12ZXJhLnRpZi5wbmd8NzE0NjFlMGM2OGY3OTJjMGUxNDg5YjE2MDdiNjlmMzZhYjgwOGE1MzIyYTg5YmIwMDliODg2MTU3YmU2MDY0Yw</IMGURL>
-      <PARAM>
-         <PARAM_NAME>Status</PARAM_NAME>
-         <VAL>Na objednávku</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>12 KS</VAL>
-      </PARAM>
-      <MANUFACTURER>Drogéria</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS/>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty</CATEGORYTEXT>
-      <EAN>8594011508126</EAN>
-      <ITEMGROUP_ID>9915000899999</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
-      <ITEM_ID>9915002299999</ITEM_ID>
-      <PRODUCTNAME>ISOLDA krém na ruky,lanolin,rakyt. 100ml</PRODUCTNAME>
-      <PRODUCT>ISOLDA krém na ruky,lanolin,rakyt. 100ml</PRODUCT>
-      <DESCRIPTION>Tento mastný krém vďaka svojej jedinečnej kombinácii čisteného farmaceutického lanolínu, rakytníkového a sójového oleja vytvára bohatú konzistenciu, ktorá pomáha pokožku vyživovať a chrániť pred nepriaznivými vplyvmi prostredia, najmä proti vlhku. 
-Aj napriek vysokému podielu olejov a voskov zostáva pokožka po aplikácii príjemne vláčna. Krém je vhodný na namáhanú pokožku rúk pri práci vo vlhku, s čistidlami a rozpúšťadlami. 
-Krém je možné používať aj na regeneračné zábaly.</DESCRIPTION>
-      <URL>/sk/sk/isolda-krem-na-ruky-lanolin-rakyt.-100ml/p/9915002299999</URL>
-      <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wzNDk5MDh8aW1hZ2UvcG5nfDkyMjI4ODQyNjE5MTgvOTkxNTAwMjJfMzcxLlZQS1JMMDAxMDk3X0lTT0xEQV9sYW5vbGluLnRpZi5wbmd8NzBhNTc3MTc1ZTQ3OTdkOTlhYmIwOGM1M2E1ZjY3NTUwYzQ4OWNkZWFjNGMzODQ5OGFmMjczZDUxNjY5MjIwYw</IMGURL>
-      <PARAM>
-         <PARAM_NAME>Status</PARAM_NAME>
-         <VAL>Na objednávku</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>12 KS</VAL>
-      </PARAM>
-      <MANUFACTURER>Drogéria</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS/>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty</CATEGORYTEXT>
-      <EAN>8594011508164</EAN>
-      <ITEMGROUP_ID>9915002299999</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
-      <ITEM_ID>9915002399999</ITEM_ID>
-      <PRODUCTNAME>ISOLDA krém na ruky šalvia,biotín, 100ml</PRODUCTNAME>
-      <PRODUCT>ISOLDA krém na ruky šalvia,biotín, 100ml</PRODUCT>
-      <DESCRIPTION>Dezinfekcia pokožky je často nevyhnutnou súčasťou hygienických postupov. 
-Potreba antibakteriálneho účinku vyvstáva obzvlášť v podmienkach zvýšenej záťaže, ako sú kozmetické salóny, potravinárske prevádzky a podobne. Jedinečná kombinácia jemného krémového základu s antibakteriálnou zložkou je vhodným doplnkom hygienických postupov. 
-Krém bol testovaný na baktericídne účinky pri dezinfekcii rúk a pokožky pre špecifické kmene baktérií. 
-Krém sa ľahko vstrebáva a pokožku jedinečne zvláčňuje. Nezastupiteľnú úlohu v starostlivosti o pokožku má aj šalviový extrakt.</DESCRIPTION>
-      <URL>/sk/sk/isolda-krem-na-ruky-salvia-biotin-100ml/p/9915002399999</URL>
-      <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wzODYzODJ8aW1hZ2UvcG5nfDkyMjI4NzAyMzcyMTQvOTkxNTAwMjNfMzcxLlZQS1JEMDAxMDk3U0tfSVNPTERBX2Rpc2luZmVjdGluZ19zYWdlLnRpZi5wbmd8N2Q1OTc5YmE0OWI5YWFkODJiM2EyMjkwYWUxMzJlNjdiNTc0YjczYzZjMDk1MWQ2N2M3ZGU3MzAwODdhMzU2Nw</IMGURL>
-      <PARAM>
-         <PARAM_NAME>Status</PARAM_NAME>
-         <VAL>Na objednávku</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>12 KS</VAL>
-      </PARAM>
-      <MANUFACTURER>Drogéria</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS/>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty</CATEGORYTEXT>
-      <EAN>8594011508140</EAN>
-      <ITEMGROUP_ID>9915002399999</ITEMGROUP_ID>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>9920000152999</ITEM_ID>
@@ -2286733,6 +2285619,10 @@ Krém sa ľahko vstrebáva a pokožku jedinečne zvláčňuje. Nezastupiteľnú 
       <URL>/sk/sk/uraim-opasok-navy-135-cm/p/99300016?cl=41&amp;s=09-135</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w4ODI0NzV8aW1hZ2UvcG5nfDg5NzE2ODEzMzMyNzgvOTkzMDAwMTZfVVJBSU1fYmVsdF9ibHVlX0NFUlZBIDIwMTZfMTQ4MTcudGlmLnBuZ3xmOTQ5NjQ4MjljOTk3MDFlYjY1Yzg5MjYxZTQyODNjYmJmYzczMzdiYWNhYTJkNzc3ODdiZjFjOGQxYmY3Y2Y2</IMGURL>
       <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
+      <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>135cm</VAL>
       </PARAM>
@@ -2287007,6 +2285897,10 @@ Krém sa ľahko vstrebáva a pokožku jedinečne zvláčňuje. Nezastupiteľnú 
       <URL>/sk/sk/yowie-lady-opasok-hneda-zelena-l-xl/p/99300021?cl=87&amp;s=09-017</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5Mzk1NDR8aW1hZ2UvcG5nfDg5NzE2ODI5MDYxNDIvOTkzMDAwMjFfWU9XSUVfQkVMVF9ncmVlbl9DRVJWQSAwNDIwMTdfODIwNC50aWYucG5nfDc5OTAyNzhlMmY4YmUxM2YyMTBiMGZhNmEzYWM1YTMwZmE1NGRlMThlZGIzNDhkMGYyZWJhYTllNTZjN2M0YmM</IMGURL>
       <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
+      <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>L/XL</VAL>
       </PARAM>
@@ -2287068,6 +2285962,10 @@ Krém sa ľahko vstrebáva a pokožku jedinečne zvláčňuje. Nezastupiteľnú 
       <DESCRIPTION>• dizajn vhodný na kombinovanie s dámskou kolekciou pracovných odevov YOWIE</DESCRIPTION>
       <URL>/sk/sk/yowie-lady-opasok-hneda-zelena-s-m/p/99300021?cl=87&amp;s=09-011</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5Mzk1NDR8aW1hZ2UvcG5nfDg5NzE2ODI5MDYxNDIvOTkzMDAwMjFfWU9XSUVfQkVMVF9ncmVlbl9DRVJWQSAwNDIwMTdfODIwNC50aWYucG5nfDc5OTAyNzhlMmY4YmUxM2YyMTBiMGZhNmEzYWM1YTMwZmE1NGRlMThlZGIzNDhkMGYyZWJhYTllNTZjN2M0YmM</IMGURL>
+      <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
       <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>S/M</VAL>
@@ -2287131,6 +2286029,10 @@ Krém sa ľahko vstrebáva a pokožku jedinečne zvláčňuje. Nezastupiteľnú 
       <URL>/sk/sk/yowie-lady-opasok-navy-sv.-fialova-l-xl/p/99300021?cl=39&amp;s=09-017</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w4NzMyODd8aW1hZ2UvcG5nfDg5NzE2ODMwMzcyMTQvOTkzMDAwMjFfWU9XSUVfQkVMVF9uYXZ5X0NFUlZBIDA0MjAxN184MjA3LnRpZi5wbmd8MDhjMzA1YWY4MzM4YzVkOTJmZGU2Y2M5ZjgyNjE0YjJkZmU0OWZhZGNhNzFjN2Q2MDAwNzU1YTVlMDE3NGI3NQ</IMGURL>
       <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
+      <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>L/XL</VAL>
       </PARAM>
@@ -2287192,6 +2286094,10 @@ Krém sa ľahko vstrebáva a pokožku jedinečne zvláčňuje. Nezastupiteľnú 
       <DESCRIPTION>• dizajn vhodný na kombinovanie s dámskou kolekciou pracovných odevov YOWIE</DESCRIPTION>
       <URL>/sk/sk/yowie-lady-opasok-navy-sv.-fialova-s-m/p/99300021?cl=39&amp;s=09-011</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w4NzMyODd8aW1hZ2UvcG5nfDg5NzE2ODMwMzcyMTQvOTkzMDAwMjFfWU9XSUVfQkVMVF9uYXZ5X0NFUlZBIDA0MjAxN184MjA3LnRpZi5wbmd8MDhjMzA1YWY4MzM4YzVkOTJmZGU2Y2M5ZjgyNjE0YjJkZmU0OWZhZGNhNzFjN2Q2MDAwNzU1YTVlMDE3NGI3NQ</IMGURL>
+      <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
       <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>S/M</VAL>
@@ -2287306,6 +2286212,10 @@ Krém sa ľahko vstrebáva a pokožku jedinečne zvláčňuje. Nezastupiteľnú 
       <URL>/sk/sk/knoxfield-opasok-oranzova-135cm/p/99300025?cl=90&amp;s=09-135</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMjU3NzYwfGltYWdlL3BuZ3w4OTcxNjgzODg5MTgyLzk5MzAwMDI1X0tOT1hGSUVMRF9CRUxUX29yYW5nZV9DRVJWQSAyMDE4XzI1NTg0LnRpZi5wbmd8OGI5NGNmMWVhMGQ3MTUwMjYzYjhlNzAyZDA3YzZmNTNhZWJhMWZlN2QzNGFkOTAwZTY0ZDk0ZWExNmM1Nzc4Yg</IMGURL>
       <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
+      <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>135cm</VAL>
       </PARAM>
@@ -2287363,6 +2286273,10 @@ Krém sa ľahko vstrebáva a pokožku jedinečne zvláčňuje. Nezastupiteľnú 
       <DESCRIPTION>• univerzálny opasok v atraktívnom farebnom prevedení a potlačeným dekorom, šírka 40 mm</DESCRIPTION>
       <URL>/sk/sk/knoxfield-opasok-oranzova-110cm/p/99300025?cl=90&amp;s=09-110</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMjU3NzYwfGltYWdlL3BuZ3w4OTcxNjgzODg5MTgyLzk5MzAwMDI1X0tOT1hGSUVMRF9CRUxUX29yYW5nZV9DRVJWQSAyMDE4XzI1NTg0LnRpZi5wbmd8OGI5NGNmMWVhMGQ3MTUwMjYzYjhlNzAyZDA3YzZmNTNhZWJhMWZlN2QzNGFkOTAwZTY0ZDk0ZWExNmM1Nzc4Yg</IMGURL>
+      <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
       <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>110cm</VAL>
@@ -2287422,6 +2286336,10 @@ Krém sa ľahko vstrebáva a pokožku jedinečne zvláčňuje. Nezastupiteľnú 
       <URL>/sk/sk/knoxfield-opasok-oranzova-95cm/p/99300025?cl=90&amp;s=09-095</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMjU3NzYwfGltYWdlL3BuZ3w4OTcxNjgzODg5MTgyLzk5MzAwMDI1X0tOT1hGSUVMRF9CRUxUX29yYW5nZV9DRVJWQSAyMDE4XzI1NTg0LnRpZi5wbmd8OGI5NGNmMWVhMGQ3MTUwMjYzYjhlNzAyZDA3YzZmNTNhZWJhMWZlN2QzNGFkOTAwZTY0ZDk0ZWExNmM1Nzc4Yg</IMGURL>
       <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
+      <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>95cm</VAL>
       </PARAM>
@@ -2287479,6 +2286397,10 @@ Krém sa ľahko vstrebáva a pokožku jedinečne zvláčňuje. Nezastupiteľnú 
       <DESCRIPTION>• univerzálny opasok v atraktívnom farebnom prevedení a potlačeným dekorom, šírka 40 mm</DESCRIPTION>
       <URL>/sk/sk/knoxfield-opasok-zlta-135cm/p/99300025?cl=70&amp;s=09-135</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTAzMzc4fGltYWdlL3BuZ3w4OTcxNjg0MTUxMzI2Lzk5MzAwMDI1X0tOT1hGSUVMRF9CRUxUX3llbGxvd19DRVJWQSAyMDE4XzI1NTg3LnRpZi5wbmd8MjNhY2EyODE0OTA0NmU5OTZjYzg4MDgxMGI1OWI4MzEzZTRjYzUxZjEyMTAwZDZkNWE2ZGRlZGRiY2VhMTI3Mg</IMGURL>
+      <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
       <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>135cm</VAL>
@@ -2287538,6 +2286460,10 @@ Krém sa ľahko vstrebáva a pokožku jedinečne zvláčňuje. Nezastupiteľnú 
       <URL>/sk/sk/knoxfield-opasok-zlta-110cm/p/99300025?cl=70&amp;s=09-110</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTAzMzc4fGltYWdlL3BuZ3w4OTcxNjg0MTUxMzI2Lzk5MzAwMDI1X0tOT1hGSUVMRF9CRUxUX3llbGxvd19DRVJWQSAyMDE4XzI1NTg3LnRpZi5wbmd8MjNhY2EyODE0OTA0NmU5OTZjYzg4MDgxMGI1OWI4MzEzZTRjYzUxZjEyMTAwZDZkNWE2ZGRlZGRiY2VhMTI3Mg</IMGURL>
       <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
+      <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>110cm</VAL>
       </PARAM>
@@ -2287595,6 +2286521,10 @@ Krém sa ľahko vstrebáva a pokožku jedinečne zvláčňuje. Nezastupiteľnú 
       <DESCRIPTION>• univerzálny opasok v atraktívnom farebnom prevedení a potlačeným dekorom, šírka 40 mm</DESCRIPTION>
       <URL>/sk/sk/knoxfield-opasok-zlta-95cm/p/99300025?cl=70&amp;s=09-095</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTAzMzc4fGltYWdlL3BuZ3w4OTcxNjg0MTUxMzI2Lzk5MzAwMDI1X0tOT1hGSUVMRF9CRUxUX3llbGxvd19DRVJWQSAyMDE4XzI1NTg3LnRpZi5wbmd8MjNhY2EyODE0OTA0NmU5OTZjYzg4MDgxMGI1OWI4MzEzZTRjYzUxZjEyMTAwZDZkNWE2ZGRlZGRiY2VhMTI3Mg</IMGURL>
+      <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
       <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>95cm</VAL>
@@ -2287778,6 +2286708,10 @@ Krém sa ľahko vstrebáva a pokožku jedinečne zvláčňuje. Nezastupiteľnú 
       <URL>/sk/sk/knoxfield-opasok-siva-135cm/p/99300025?cl=00&amp;s=09-135</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDUzMjkxfGltYWdlL3BuZ3w4OTcxNjgzNzU4MTEwLzk5MzAwMDI1X0tOT1hGSUVMRF9CRUxUX2dyZXlfQ0VSVkEgMjAxOF8yNTU3OS50aWYucG5nfDM0NGMxZTViMWRiMTY4ZTcyMmUzNDRjNGUyYWM3Y2EwMGQyNzExMTAxYzViOTA0YzNkMTg2NTVlNTU5YTljZmI</IMGURL>
       <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
+      <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>135cm</VAL>
       </PARAM>
@@ -2287836,6 +2286770,10 @@ Krém sa ľahko vstrebáva a pokožku jedinečne zvláčňuje. Nezastupiteľnú 
       <URL>/sk/sk/knoxfield-opasok-siva-110cm/p/99300025?cl=00&amp;s=09-110</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDUzMjkxfGltYWdlL3BuZ3w4OTcxNjgzNzU4MTEwLzk5MzAwMDI1X0tOT1hGSUVMRF9CRUxUX2dyZXlfQ0VSVkEgMjAxOF8yNTU3OS50aWYucG5nfDM0NGMxZTViMWRiMTY4ZTcyMmUzNDRjNGUyYWM3Y2EwMGQyNzExMTAxYzViOTA0YzNkMTg2NTVlNTU5YTljZmI</IMGURL>
       <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
+      <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>110cm</VAL>
       </PARAM>
@@ -2287893,6 +2286831,10 @@ Krém sa ľahko vstrebáva a pokožku jedinečne zvláčňuje. Nezastupiteľnú 
       <DESCRIPTION>• univerzálny opasok v atraktívnom farebnom prevedení a potlačeným dekorom, šírka 40 mm</DESCRIPTION>
       <URL>/sk/sk/knoxfield-opasok-siva-95cm/p/99300025?cl=00&amp;s=09-095</URL>
       <IMGURL>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDUzMjkxfGltYWdlL3BuZ3w4OTcxNjgzNzU4MTEwLzk5MzAwMDI1X0tOT1hGSUVMRF9CRUxUX2dyZXlfQ0VSVkEgMjAxOF8yNTU3OS50aWYucG5nfDM0NGMxZTViMWRiMTY4ZTcyMmUzNDRjNGUyYWM3Y2EwMGQyNzExMTAxYzViOTA0YzNkMTg2NTVlNTU5YTljZmI</IMGURL>
+      <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
       <PARAM>
          <PARAM_NAME>Veľkosť</PARAM_NAME>
          <VAL>95cm</VAL>
@@ -2294767,12 +2293709,16 @@ Krém sa ľahko vstrebáva a pokožku jedinečne zvláčňuje. Nezastupiteľnú 
       <ITEMGROUP_ID>9999001099999</ITEMGROUP_ID>
    </SHOPITEM>
    <SHOPITEM>
-      <ITEM_ID>9999011499999</ITEM_ID>
-      <PRODUCTNAME>Zmeták Eko s tyčou Klasic</PRODUCTNAME>
-      <PRODUCT>Zmeták Eko s tyčou Klasic</PRODUCT>
+      <ITEM_ID>9999006399999</ITEM_ID>
+      <PRODUCTNAME>FREE HAND taška</PRODUCTNAME>
+      <PRODUCT>FREE HAND taška</PRODUCT>
       <DESCRIPTION/>
-      <URL>/sk/sk/zmetak-eko-s-tycou-klasic/p/9999011499999</URL>
+      <URL>/sk/sk/free-hand-taska/p/9999006399999</URL>
       <IMGURL/>
+      <PARAM>
+         <PARAM_NAME>Status</PARAM_NAME>
+         <VAL>Dopredaj</VAL>
+      </PARAM>
       <PARAM>
          <PARAM_NAME>MOQ</PARAM_NAME>
          <VAL>1 KS</VAL>
@@ -2294793,168 +2293739,12 @@ Krém sa ľahko vstrebáva a pokožku jedinečne zvláčňuje. Nezastupiteľnú 
          <PARAM_NAME>Kategórie</PARAM_NAME>
          <VAL>Nepříznivé počasí</VAL>
       </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Upratovanie</VAL>
-      </PARAM>
-      <MANUFACTURER>Protect</MANUFACTURER>
+      <MANUFACTURER>CERVA</MANUFACTURER>
       <MANUFACTURER_POSTAL_ADDRESS/>
       <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Ostatné | Upratovanie</CATEGORYTEXT>
-      <EAN>8591806147140</EAN>
-      <ITEMGROUP_ID>9999011499999</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
-      <ITEM_ID>9999011599999</ITEM_ID>
-      <PRODUCTNAME>Lopatka s metličkou</PRODUCTNAME>
-      <PRODUCT>Lopatka s metličkou</PRODUCT>
-      <DESCRIPTION/>
-      <URL>/sk/sk/lopatka-s-metlickou/p/9999011599999</URL>
-      <IMGURL/>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>1 SET</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Ostatné</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Upratovanie</VAL>
-      </PARAM>
-      <MANUFACTURER>Protect</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS/>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Ostatné | Upratovanie</CATEGORYTEXT>
-      <EAN>8591806147157</EAN>
-      <ITEMGROUP_ID>9999011599999</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
-      <ITEM_ID>9999011699999</ITEM_ID>
-      <PRODUCTNAME>Metla ciroková</PRODUCTNAME>
-      <PRODUCT>Metla ciroková</PRODUCT>
-      <DESCRIPTION/>
-      <URL>/sk/sk/metla-cirokova/p/9999011699999</URL>
-      <IMGURL/>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>1 KS</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Ostatné</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Upratovanie</VAL>
-      </PARAM>
-      <MANUFACTURER>Protect</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS/>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Ostatné | Upratovanie</CATEGORYTEXT>
-      <EAN>8591806147164</EAN>
-      <ITEMGROUP_ID>9999011699999</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
-      <ITEM_ID>9999011799999</ITEM_ID>
-      <PRODUCTNAME>Metla priemyselná drev. 25 cm s  násadou</PRODUCTNAME>
-      <PRODUCT>Metla priemyselná drev. 25 cm s  násadou</PRODUCT>
-      <DESCRIPTION/>
-      <URL>/sk/sk/metla-priemyselna-drev.-25-cm-s-nasadou/p/9999011799999</URL>
-      <IMGURL/>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>1 KS</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Ostatné</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Upratovanie</VAL>
-      </PARAM>
-      <MANUFACTURER>Protect</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS/>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Ostatné | Upratovanie</CATEGORYTEXT>
-      <EAN>8591806147171</EAN>
-      <ITEMGROUP_ID>9999011799999</ITEMGROUP_ID>
-   </SHOPITEM>
-   <SHOPITEM>
-      <ITEM_ID>9999011899999</ITEM_ID>
-      <PRODUCTNAME>Zmeták drevený ručný</PRODUCTNAME>
-      <PRODUCT>Zmeták drevený ručný</PRODUCT>
-      <DESCRIPTION/>
-      <URL>/sk/sk/zmetak-dreveny-rucny/p/9999011899999</URL>
-      <IMGURL/>
-      <PARAM>
-         <PARAM_NAME>MOQ</PARAM_NAME>
-         <VAL>1 KS</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>EN 20471</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Cutting</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Ostatné</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Nepříznivé počasí</VAL>
-      </PARAM>
-      <PARAM>
-         <PARAM_NAME>Kategórie</PARAM_NAME>
-         <VAL>Upratovanie</VAL>
-      </PARAM>
-      <MANUFACTURER>Protect</MANUFACTURER>
-      <MANUFACTURER_POSTAL_ADDRESS/>
-      <MANUFACTURER_ELECTRONIC_ADDRESS/>
-      <CATEGORYTEXT>Produkty | Ostatné | Upratovanie</CATEGORYTEXT>
-      <EAN>8591806147188</EAN>
-      <ITEMGROUP_ID>9999011899999</ITEMGROUP_ID>
+      <CATEGORYTEXT>Produkty | Ostatné</CATEGORYTEXT>
+      <EAN>8591806114036</EAN>
+      <ITEMGROUP_ID>9999006399999</ITEMGROUP_ID>
    </SHOPITEM>
    <SHOPITEM>
       <ITEM_ID>9999012099999</ITEM_ID>
