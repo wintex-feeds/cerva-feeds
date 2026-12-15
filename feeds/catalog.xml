@@ -12134,34 +12134,6 @@ Tieto 5-prstové bezšvové rukavice sú vyrobené z bielej recyklovanej polyest
          <unit>PÁR</unit>
       </product>
       <product>
-         <code>01100025</code>
-         <title>UNIVERSAL AS rukavice 35 cm</title>
-         <description>• rukavice šité z bavlneného úpletu • máčané v PVC s obsahom nitrilu • s posypom granulovaného PVC v dlani • odolné mechanickým a chemickým rizikám • v celkovej dĺžke 35 cm • výrobca DG Tachov</description>
-         <categoryPath>Produkty/Rukavice</categoryPath>
-         <packaging></packaging>
-         <sizes>
-            <size code="105" title="10"/>
-         </sizes>
-         <colors>
-            <color code="99" title="-"/>
-         </colors>
-         <standards>
-            <standard code="EN ISO 21420" title="EN ISO 21420"/>
-            <standard code="EN 388" title="EN 388 | 3121X"/>
-            <standard code="EN ISO 374-1" title="EN ISO 374-1 | typeA A2 J2 K6 L6 M4 N3 O2 P6 S6 T6"/>
-         </standards>
-         <brand>TACH</brand>
-         <images>
-            <image>
-               <path>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxNjQ1MnxpbWFnZS93ZWJwfDkyNTA2Mzg4ODg5OTAvMDExMDAwMjVfVU5JVkVSU0FMX2FudGlfc2xpcF8zNWNtX2dyZWVuLnRpZi5wbmd8NjMyNTExZWI3YTVjMGE4YzhmY2E4NzQ0NDhkMzc1YWRlMDFhYzA1OGVjYjdhZjc3Nzk0NDllMjIwOTY1MTdiYQ</path>
-            </image>
-            <image>
-               <path>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxOTQyMnxpbWFnZS93ZWJwfDkyNTA3MDE1NDE0MDYvMDExMDAwMjVfVU5JVkVSU0FMX2FudGlfc2xpcF8zNWNtX2JsdWUudGlmLnBuZ3w4ZWVhZTZmMjliMzQyZDcyNjQzMGZkMGNhMTVjMzg1ZGM4ZmU3NzU2Y2Y3NDdhNGFjNjY3MTBkYjgyNDE0NjNh</path>
-            </image>
-         </images>
-         <unit>PÁR</unit>
-      </product>
-      <product>
          <code>01100029</code>
          <title>Ansell AlphaTec 02100 rukavice</title>
          <description>• zvárané, ergonomicky tvarované rukavice z päťvrstvovej chemicky odolnej fólie • s podšívkou z netkaného materiálu • odolnosťou proti chemikáliám a rozpúšťadlám • možno chrániť PVC, nitrilovými alebo latexovými rukavicami pre zníženie mechanického rizika</description>
