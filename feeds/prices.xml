@@ -924,7 +924,6 @@
       <variant code="0107002899090" title="Ansell ActivArmr 47200 rukavice - 9" price="4.079" currency="EUR" unit="PÁR"/>
       <variant code="0107002899080" title="Ansell ActivArmr 47200 rukavice - 8" price="4.079" currency="EUR" unit="PÁR"/>
       <variant code="0107002899070" title="Ansell ActivArmr 47200 rukavice - 7" price="4.079" currency="EUR" unit="PÁR"/>
-      <variant code="0107002899065" title="Ansell ActivArmr 47200 rukavice - 6,5" price="4.079" currency="EUR" unit="PÁR"/>
    </product>
    <product code="01070029" title="ANSELL  47-400 Hylite">
       <variant code="0107002999100" title="ANSELL  47-400/100 Hylite" price="4.336" currency="EUR" unit="PÁR"/>
@@ -1485,6 +1484,7 @@
       <variant code="0108008539090BN" title="PINTAIL rukavic blist navy/sv.fialová 9" price="2.021" currency="EUR" unit="PÁR"/>
       <variant code="0108008539080BN" title="PINTAIL rukavic blist navy/sv.fialová 8" price="2.021" currency="EUR" unit="PÁR"/>
       <variant code="0108008539070BN" title="PINTAIL rukavic blist navy/sv.fialová 7" price="2.021" currency="EUR" unit="PÁR"/>
+      <variant code="0108008539060BN" title="PINTAIL rukavic blist navy/sv.fialová 6" price="Bude upresnené" currency="" unit="PÁR"/>
    </product>
    <product code="01080089" title="BUNTING EVOLUTION GREY rukavice PU">
       <variant code="0108008999110" title="BUNTING EVOLUTION GREY rukavice PU - 11" price="0.792" currency="EUR" unit="PÁR"/>
@@ -4651,7 +4651,6 @@
    </product>
    <product code="02010617J" title="ULTRALIGHT MF S1PS SR poltopánky 2.akosť">
       <variant code="0201061760048J" title="ULTRALIGHT MF S1PS SR pol.2.ak. čier 48" price="25.0" currency="EUR" unit="PÁR"/>
-      <variant code="0201061760036J" title="ULTRALIGHT MF S1PS SR pol.2.ak. čier 36" price="25.0" currency="EUR" unit="PÁR"/>
       <variant code="0201061760035J" title="ULTRALIGHT MF S1PS SR pol.2.ak. čier 35" price="25.0" currency="EUR" unit="PÁR"/>
       <variant code="0201061760034J" title="ULTRALIGHT MF S1PS SR pol.2.ak. čier 34" price="25.0" currency="EUR" unit="PÁR"/>
    </product>
@@ -4932,7 +4931,6 @@
       <variant code="0201062820037" title="ENERGY S1PL FO SR poltop. červená 37" price="69.634" currency="EUR" unit="PÁR"/>
       <variant code="0201062820036" title="ENERGY S1PL FO SR poltop. červená 36" price="69.634" currency="EUR" unit="PÁR"/>
       <variant code="0201062820035" title="ENERGY S1PL FO SR poltop. červená 35" price="69.634" currency="EUR" unit="PÁR"/>
-      <variant code="0201062800050" title="ENERGY S1PL FO SR poltop. sivá 50" price="69.634" currency="EUR" unit="PÁR"/>
       <variant code="0201062800049" title="ENERGY S1PL FO SR poltop. sivá 49" price="69.634" currency="EUR" unit="PÁR"/>
       <variant code="0201062800048" title="ENERGY S1PL FO SR poltop. sivá 48" price="69.634" currency="EUR" unit="PÁR"/>
       <variant code="0201062800035" title="ENERGY S1PL FO SR poltop. sivá 35" price="69.634" currency="EUR" unit="PÁR"/>
@@ -6766,6 +6764,8 @@
    <product code="02030097" title="RAVEN MF ESD S1 SRC sandále">
       <variant code="0203009780037" title="RAVEN MF ESD S1 SRC sandále 37 biela" price="14.439" currency="EUR" unit="PÁR"/>
       <variant code="0203009780036" title="RAVEN MF ESD S1 SRC sandále 36 biela" price="14.439" currency="EUR" unit="PÁR"/>
+      <variant code="0203009760045" title="RAVEN MF ESD S1 SRC sandále 45 čierna" price="14.439" currency="EUR" unit="PÁR"/>
+      <variant code="0203009760042" title="RAVEN MF ESD S1 SRC sandále 42 čierna" price="14.439" currency="EUR" unit="PÁR"/>
       <variant code="0203009760037" title="RAVEN MF ESD S1 SRC sandále 37 čierna" price="14.439" currency="EUR" unit="PÁR"/>
    </product>
    <product code="02030116" title="HALWILL MF ESD S1P SRC sandále">
@@ -7446,7 +7446,6 @@
       <variant code="0204010560045" title="COLDMAX zateplené čižmy 45 čierna" price="23.52" currency="EUR" unit="PÁR"/>
       <variant code="0204010560044" title="COLDMAX zateplené čižmy 44 čierna" price="23.52" currency="EUR" unit="PÁR"/>
       <variant code="0204010560042" title="COLDMAX zateplené čižmy 42 čierna" price="23.52" currency="EUR" unit="PÁR"/>
-      <variant code="0204010560041" title="COLDMAX zateplené čižmy 41 čierna" price="23.52" currency="EUR" unit="PÁR"/>
       <variant code="0204010560040" title="COLDMAX zateplené čižmy 40 čierna" price="23.52" currency="EUR" unit="PÁR"/>
       <variant code="0204010560036" title="COLDMAX zateplené čižmy 36 čierna" price="23.52" currency="EUR" unit="PÁR"/>
    </product>
@@ -8203,7 +8202,6 @@
       <variant code="0301000540005" title="NYALA bunda modrá 2XL" price="44.924" currency="EUR" unit="KS"/>
       <variant code="0301000520006" title="NYALA bunda červená 3XL" price="44.924" currency="EUR" unit="KS"/>
       <variant code="0301000520005" title="NYALA bunda červená 2XL" price="44.924" currency="EUR" unit="KS"/>
-      <variant code="0301000520004" title="NYALA bunda červená XL" price="44.924" currency="EUR" unit="KS"/>
       <variant code="0301000520003" title="NYALA bunda červená L" price="44.924" currency="EUR" unit="KS"/>
       <variant code="0301000520002" title="NYALA bunda červená M" price="44.924" currency="EUR" unit="KS"/>
       <variant code="0301000520001" title="NYALA bunda červená S" price="44.924" currency="EUR" unit="KS"/>
@@ -9405,7 +9403,6 @@
    <product code="03010464" title="KNOXFIELD HV 290 bunda">
       <variant code="0301046490064" title="KNOXFIELD HV 290 bunda oranžová 64" price="38.0" currency="EUR" unit="KS"/>
       <variant code="0301046490046" title="KNOXFIELD HV 290 bunda oranžová 46" price="38.0" currency="EUR" unit="KS"/>
-      <variant code="0301046420064" title="KNOXFIELD HV 290 bunda červená 64" price="38.0" currency="EUR" unit="KS"/>
       <variant code="0301046420060" title="KNOXFIELD HV 290 bunda červená 60" price="38.0" currency="EUR" unit="KS"/>
       <variant code="0301046420056" title="KNOXFIELD HV 290 bunda červená 56" price="49.088" currency="EUR" unit="KS"/>
       <variant code="0301046420054" title="KNOXFIELD HV 290 bunda červená 54" price="38.0" currency="EUR" unit="KS"/>
@@ -9755,6 +9752,7 @@
       <variant code="0301054270005" title="KNOXFIELD PROFI HV oboustr.bunda žlt XXL" price="112.627" currency="EUR" unit="KS"/>
       <variant code="0301054270004" title="KNOXFIELD PROFI HV oboustr.bunda žltá XL" price="112.627" currency="EUR" unit="KS"/>
       <variant code="0301054270003" title="KNOXFIELD PROFI HV oboustr.bunda žltá L" price="112.627" currency="EUR" unit="KS"/>
+      <variant code="0301054270002" title="KNOXFIELD PROFI HV oboustr.bunda žltá M" price="112.627" currency="EUR" unit="KS"/>
       <variant code="0301054270001" title="KNOXFIELD PROFI HV oboustr.bunda žltá S" price="112.627" currency="EUR" unit="KS"/>
       <variant code="0301054270000" title="KNOXFIELD PROFI HV oboustr.bun žltá XS" price="112.627" currency="EUR" unit="KS"/>
    </product>
@@ -10428,7 +10426,6 @@
    </product>
    <product code="03010661" title="MAX NEO LIGHT bunda">
       <variant code="0301066180007" title="MAX NEO LIGHT bunda biela 4XL" price="33.945" currency="EUR" unit="KS"/>
-      <variant code="0301066180006" title="MAX NEO LIGHT bunda biela 3XL" price="33.945" currency="EUR" unit="KS"/>
       <variant code="0301066180005" title="MAX NEO LIGHT bunda biela XXL" price="33.945" currency="EUR" unit="KS"/>
       <variant code="0301066180004" title="MAX NEO LIGHT bunda biela XL" price="33.945" currency="EUR" unit="KS"/>
       <variant code="0301066180003" title="MAX NEO LIGHT bunda biela L" price="33.945" currency="EUR" unit="KS"/>
@@ -10896,6 +10893,7 @@
       <variant code="0302000369060" title="STANMORE nohavice náprs tm. hnedá 60" price="43.95" currency="EUR" unit="KS"/>
       <variant code="0302000369054" title="STANMORE nohavice náprs tm. hnedá 54" price="43.95" currency="EUR" unit="KS"/>
       <variant code="0302000369052" title="STANMORE nohavice náprs tm. hnedá 52" price="43.95" currency="EUR" unit="KS"/>
+      <variant code="0302000369050" title="STANMORE nohavice náprs tm. hnedá 50" price="43.95" currency="EUR" unit="KS"/>
       <variant code="0302000369048" title="STANMORE nohavice náprs tm. hnedá 48" price="43.95" currency="EUR" unit="KS"/>
       <variant code="0302000342064" title="STANMORE nohavice náprs tm.modrá 64" price="46.148" currency="EUR" unit="KS"/>
       <variant code="0302000342062" title="STANMORE nohavice náprs tm.modrá 62" price="46.148" currency="EUR" unit="KS"/>
@@ -10952,7 +10950,6 @@
       <variant code="0302000560048" title="RHINO nohavice čierne - 48" price="28.623" currency="EUR" unit="KS"/>
    </product>
    <product code="03020009" title="RODD nohavice">
-      <variant code="0302000960006" title="RODD nohavice čierne - 3XL" price="41.249" currency="EUR" unit="KS"/>
       <variant code="0302000960005" title="RODD nohavice čierne - XXL" price="41.249" currency="EUR" unit="KS"/>
       <variant code="0302000960004" title="RODD nohavice čierne - XL" price="41.249" currency="EUR" unit="KS"/>
       <variant code="0302000960003" title="RODD nohavice čierne - L" price="41.249" currency="EUR" unit="KS"/>
@@ -10997,6 +10994,7 @@
       <variant code="0302002690056" title="DESMAN nohavice 2v1 sivá/oranžová 56" price="25.605" currency="EUR" unit="KS"/>
       <variant code="0302002690054" title="DESMAN nohavice 2v1 sivá/oranžová 54" price="25.605" currency="EUR" unit="KS"/>
       <variant code="0302002690052" title="DESMAN nohavice 2v1 sivá/oranžová 52" price="25.605" currency="EUR" unit="KS"/>
+      <variant code="0302002690048" title="DESMAN nohavice 2v1 sivá/oranžová 48" price="25.605" currency="EUR" unit="KS"/>
       <variant code="0302002690046" title="DESMAN nohavice 2v1 sivá/oranžová 46" price="25.605" currency="EUR" unit="KS"/>
    </product>
    <product code="03020027" title="APUS nohavice pánske">
@@ -11378,7 +11376,6 @@
       <variant code="0302020560003" title="CHENA CRV nohavice čierna L" price="36.643" currency="EUR" unit="KS"/>
       <variant code="0302020560002" title="CHENA CRV nohavice čierna M" price="36.643" currency="EUR" unit="KS"/>
       <variant code="0302020560001" title="CHENA CRV nohavice čierna S" price="36.643" currency="EUR" unit="KS"/>
-      <variant code="0302020514005" title="CHENA CRV nohavice olivová XXL" price="36.643" currency="EUR" unit="KS"/>
       <variant code="0302020514004" title="CHENA CRV nohavice olivová XL" price="36.643" currency="EUR" unit="KS"/>
       <variant code="0302020514003" title="CHENA CRV nohavice olivová L" price="36.643" currency="EUR" unit="KS"/>
       <variant code="0302020514002" title="CHENA CRV nohavice olivová M" price="36.643" currency="EUR" unit="KS"/>
@@ -13998,6 +13995,7 @@
       <variant code="03040110A0000" title="KNOXFIELD triko antracit/červená XS" price="1.74" currency="EUR" unit="KS"/>
       <variant code="0304011061006" title="KNOXFIELD RYO triko 3XL" price="11.43" currency="EUR" unit="KS"/>
       <variant code="0304011061005" title="KNOXFIELD RYO triko XXL" price="11.43" currency="EUR" unit="KS"/>
+      <variant code="0304011061001" title="KNOXFIELD RYO triko S" price="11.43" currency="EUR" unit="KS"/>
    </product>
    <product code="03040111" title="KNOXFIELD HV triko">
       <variant code="0304011190006" title="KNOXFIELD HV triko oranžová 3XL" price="17.864" currency="EUR" unit="KS"/>
@@ -14190,6 +14188,7 @@
       <variant code="0304013600000" title="NOYO ESD LS triko sivá XS" price="19.718" currency="EUR" unit="KS"/>
    </product>
    <product code="03040137" title="MAAS tričko">
+      <variant code="03040137C1003" title="MAAS tričko čierna/oranžová L" price="11.945" currency="EUR" unit="KS"/>
       <variant code="03040137C1002" title="MAAS tričko čierna/oranžová M" price="11.945" currency="EUR" unit="KS"/>
       <variant code="03040137C1001" title="MAAS tričko čierna/oranžová S" price="11.945" currency="EUR" unit="KS"/>
       <variant code="0304013767002" title="MAAS tričko čierna/zelená M" price="11.945" currency="EUR" unit="KS"/>
@@ -14976,6 +14975,7 @@
       <variant code="0306007555003" title="CREMORNE mikina s kapucňou petrolejová L" price="42.118" currency="EUR" unit="KS"/>
       <variant code="0306007555002" title="CREMORNE mikina s kapucňou petrolejová M" price="42.118" currency="EUR" unit="KS"/>
       <variant code="0306007555001" title="CREMORNE mikina s kapucňou petrolejová S" price="42.118" currency="EUR" unit="KS"/>
+      <variant code="0306007541007" title="CREMORNE mikina s kapucňou navy 4XL" price="39.9" currency="EUR" unit="KS"/>
       <variant code="0306007541006" title="CREMORNE mikina s kapucňou navy 3XL" price="42.118" currency="EUR" unit="KS"/>
       <variant code="0306007541005" title="CREMORNE mikina s kapucňou navy XXL" price="42.118" currency="EUR" unit="KS"/>
       <variant code="0306007541004" title="CREMORNE mikina s kapucňou navy XL" price="42.118" currency="EUR" unit="KS"/>
@@ -15015,7 +15015,6 @@
       <variant code="0306013041006" title="NEURUM mikina s kapucňou navy 3XL" price="45.595" currency="EUR" unit="KS"/>
       <variant code="0306013041005" title="NEURUM mikina s kapucňou navy XXL" price="45.595" currency="EUR" unit="KS"/>
       <variant code="0306013041004" title="NEURUM mikina s kapucňou navy XL" price="45.595" currency="EUR" unit="KS"/>
-      <variant code="0306013041003" title="NEURUM mikina s kapucňou navy L" price="45.595" currency="EUR" unit="KS"/>
       <variant code="0306013041002" title="NEURUM mikina s kapucňou navy M" price="45.595" currency="EUR" unit="KS"/>
       <variant code="0306013041001" title="NEURUM mikina s kapucňou navy S" price="45.595" currency="EUR" unit="KS"/>
       <variant code="0306013041000" title="NEURUM mikina s kapucňou navy XS" price="45.595" currency="EUR" unit="KS"/>
@@ -16478,11 +16477,6 @@
       <variant code="0314017121999" title="STIRLING STRETCH pletená čiapka tehlová" price="16.328" currency="EUR" unit="KS"/>
       <variant code="0314017110999" title="STIRLING STRETCH pletená čiapka zelená" price="16.328" currency="EUR" unit="KS"/>
    </product>
-   <product code="03150006" title="EMERTON kombinéza">
-      <variant code="0315000690050" title="EMERTON kombinéza - 50" price="67.346" currency="EUR" unit="KS"/>
-      <variant code="0315000690048" title="EMERTON kombinéza - 48" price="67.346" currency="EUR" unit="KS"/>
-      <variant code="0315000690046" title="EMERTON kombinéza - 46" price="67.346" currency="EUR" unit="KS"/>
-   </product>
    <product code="03150010" title="CHEMSAFE 500 OVERAL">
       <variant code="0315001080006" title="CHEMSAFE 500 OVERAL 3XL" price="3.235" currency="EUR" unit="KS"/>
       <variant code="0315001080005" title="CHEMSAFE 500 OVERAL XXL" price="3.235" currency="EUR" unit="KS"/>
@@ -17492,8 +17486,6 @@
       <variant code="0332000180000" title="DAYBORO pilot bunda biela XS" price="71.728" currency="EUR" unit="KS"/>
       <variant code="0332000169007" title="DAYBORO pilot bunda tm.hnedá 4XL" price="71.728" currency="EUR" unit="KS"/>
       <variant code="0332000169004" title="DAYBORO pilot bunda tm.hnedá XL" price="71.728" currency="EUR" unit="KS"/>
-      <variant code="0332000169003" title="DAYBORO pilot bunda tm.hnedá L" price="71.728" currency="EUR" unit="KS"/>
-      <variant code="0332000169002" title="DAYBORO pilot bunda tm.hnedá M" price="71.728" currency="EUR" unit="KS"/>
       <variant code="0332000169001" title="DAYBORO pilot bunda tm.hnedá S" price="71.728" currency="EUR" unit="KS"/>
       <variant code="0332000160007" title="DAYBORO pilot bunda čierna 4XL" price="71.728" currency="EUR" unit="KS"/>
       <variant code="0332000160006" title="DAYBORO pilot bunda čierna 3XL" price="71.728" currency="EUR" unit="KS"/>
