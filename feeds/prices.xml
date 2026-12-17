@@ -2787,7 +2787,6 @@
    </product>
    <product code="01130001" title="GADWALL rukavice bezš.úplet,Kevlar">
       <variant code="0113000199100" title="GADWALL r 10 rukavice bezš.úplet,Kevlar" price="8.87" currency="EUR" unit="PÁR"/>
-      <variant code="0113000199070" title="GADWALL ru 7 rukavice bezš.úplet,Kevlar" price="8.87" currency="EUR" unit="PÁR"/>
    </product>
    <product code="01130003" title="CHIFFCHAFF ruk.Kevlar str.silný, terč.">
       <variant code="0113000399100" title="CHIFFCHAF 10 ruk.Kevlar str.silný,terč." price="10.261" currency="EUR" unit="PÁR"/>
@@ -10282,24 +10281,12 @@
       <variant code="0301059170001" title="MURCIA HV SOFTSHELL bunda žltá S" price="47.472" currency="EUR" unit="KS"/>
    </product>
    <product code="03010592" title="GRANADA HV SOFTSH.bunda">
-      <variant code="0301059294006" title="GRANADA HV SOFTSH.bunda žltá/sivá 3XL" price="49.067" currency="EUR" unit="KS"/>
-      <variant code="0301059294005" title="GRANADA HV SOFTSH.bunda žltá/sivá XXL" price="49.067" currency="EUR" unit="KS"/>
-      <variant code="0301059294004" title="GRANADA HV SOFTSH.bunda žltá/sivá XL" price="49.067" currency="EUR" unit="KS"/>
-      <variant code="0301059294003" title="GRANADA HV SOFTSH.bunda žltá/sivá L" price="49.067" currency="EUR" unit="KS"/>
-      <variant code="0301059294002" title="GRANADA HV SOFTSH.bunda žltá/sivá M" price="49.067" currency="EUR" unit="KS"/>
-      <variant code="0301059294001" title="GRANADA HV SOFTSH.bunda žltá/sivá S" price="49.067" currency="EUR" unit="KS"/>
       <variant code="0301059291006" title="GRANADA HV SOFTSH.bunda oranžov/navy 3XL" price="49.067" currency="EUR" unit="KS"/>
       <variant code="0301059291005" title="GRANADA HV SOFTSH.bunda oranžov/navy XXL" price="49.067" currency="EUR" unit="KS"/>
       <variant code="0301059291004" title="GRANADA HV SOFTSH.bunda oranžová/navy XL" price="49.067" currency="EUR" unit="KS"/>
       <variant code="0301059291003" title="GRANADA HV SOFTSH.bunda oranžová/navy L" price="49.067" currency="EUR" unit="KS"/>
       <variant code="0301059291002" title="GRANADA HV SOFTSH.bunda oranžová/navy M" price="49.067" currency="EUR" unit="KS"/>
       <variant code="0301059291001" title="GRANADA HV SOFTSH.bunda oranžová/navy S" price="49.067" currency="EUR" unit="KS"/>
-      <variant code="0301059273006" title="GRANADA HV SOFTSH.bunda žltá/zelená 3XL" price="49.067" currency="EUR" unit="KS"/>
-      <variant code="0301059273005" title="GRANADA HV SOFTSH.bunda žltá/zelená XXL" price="49.067" currency="EUR" unit="KS"/>
-      <variant code="0301059273004" title="GRANADA HV SOFTSH.bunda žltá/zelená XL" price="49.067" currency="EUR" unit="KS"/>
-      <variant code="0301059273003" title="GRANADA HV SOFTSH.bunda žltá/zelená L" price="49.067" currency="EUR" unit="KS"/>
-      <variant code="0301059273002" title="GRANADA HV SOFTSH.bunda žltá/zelená M" price="49.067" currency="EUR" unit="KS"/>
-      <variant code="0301059273001" title="GRANADA HV SOFTSH.bunda žltá/zelená S" price="49.067" currency="EUR" unit="KS"/>
       <variant code="0301059272006" title="GRANADA HV SOFTSH.bunda žltá/navy 3XL" price="49.067" currency="EUR" unit="KS"/>
       <variant code="0301059272005" title="GRANADA HV SOFTSH.bunda žltá/navy XXL" price="49.067" currency="EUR" unit="KS"/>
       <variant code="0301059272004" title="GRANADA HV SOFTSH.bunda žltá/navy XL" price="49.067" currency="EUR" unit="KS"/>
@@ -11767,7 +11754,6 @@
       <variant code="03020326A1058A" title="KNOXFIELD HV DW275 nohavice antr/žltá 58" price="41.138" currency="EUR" unit="KS"/>
       <variant code="03020326A0062A" title="KNOXFIELD HV DW275 nohavice antr/červ 62" price="41.138" currency="EUR" unit="KS"/>
       <variant code="03020326A0058A" title="KNOXFIELD HV DW275 nohavice antr/červ 58" price="41.138" currency="EUR" unit="KS"/>
-      <variant code="03020326A0054A" title="KNOXFIELD HV DW275 nohavice antr/červ 54" price="41.138" currency="EUR" unit="KS"/>
    </product>
    <product code="03020328" title="KNOXFIELD HV FL290 náprs.nohavice">
       <variant code="0302032898056" title="KNOXFIELD HV FL290 náprs.n žltá/oranž 56" price="10.991" currency="EUR" unit="KS"/>
@@ -14264,7 +14250,6 @@
       <variant code="0304014261003" title="NEURUM tričko antracit L" price="12.033" currency="EUR" unit="KS"/>
       <variant code="0304014261002" title="NEURUM tričko antracit M" price="12.033" currency="EUR" unit="KS"/>
       <variant code="0304014261001" title="NEURUM tričko antracit S" price="12.033" currency="EUR" unit="KS"/>
-      <variant code="0304014255001" title="NEURUM tričko petrolejová S" price="12.033" currency="EUR" unit="KS"/>
       <variant code="0304014241006" title="NEURUM tričko navy 3XL" price="12.033" currency="EUR" unit="KS"/>
       <variant code="0304014241005" title="NEURUM tričko navy XXL" price="12.033" currency="EUR" unit="KS"/>
       <variant code="0304014241004" title="NEURUM tričko navy XL" price="12.033" currency="EUR" unit="KS"/>
