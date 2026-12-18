@@ -16093,7 +16093,7 @@ Reduced risks: CE-certified, EDGE™ 14-663 industrial gloves meet European safe
       </product>
       <product>
          <code>01150085</code>
-         <title>5-P22F900AL400 rukavice</title>
+         <title>VIKTOR 5-AL 35 cm rukavice</title>
          <description/>
          <categoryPath>Produkty/Rukavice</categoryPath>
          <packaging></packaging>
@@ -36935,7 +36935,7 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
          <brand>CERV</brand>
          <images>
             <image>
-               <path>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDc0MnxpbWFnZS93ZWJwfDkzNjczMDcyODg2MDYvMDMwMTA3MjZfU1RJUkxJTkdfU1RSRVRDSF93aW50ZXJfc29mdHNoZWxsX2phY2tldF90ZXJyYWNvdHRhX0RTQ18xOTAxLnBuZ3xlNDE5NGY4NzJjMzk4MmIzMTNlZDA2NmExZmZjZGYyZDYwM2UzZWQ2MzU2MDU3YmFiZTcxN2MzYTBkYjI4ZDBl</path>
+               <path>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMDc0OHxpbWFnZS9wbmd8OTQwNTcwNjI0MDAzMC8wMzAxMDcyNl9TVElSTElOR19TVFJFVENIX3dpbnRlcl9zb2Z0c2hlbGxfamFja2V0X3RlcnJhY290dGFfRFNDXzE5MDEucG5nfDYzMTE4MmJjNTUzNTFlZDQ4ODBkYTUzOTA1ODFjNjhlMTViMDljMWY0ZmZjYTNmZDhhZDhlMmNjMzA5MmViYzc</path>
             </image>
             <image>
                <path>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3w5Mjk0fGltYWdlL3dlYnB8OTM2NzQyMTc3OTk5OC8wMzAxMDcyNl9TVElSTElOR19TVFJFVENIX3dpbnRlcl9zb2Z0c2hlbGxfamFja2V0X2JsYWNrX0RTQ18xODgxLnBuZ3xkMjk1OGM4N2EwNGIxM2ViMzYxMDNhZTRiZGJjOTgxMDU0Mjg2NmI2ZTRhZWM4M2YzY2ZmNTE5ZTMzZWJmMTQ0</path>
@@ -59009,7 +59009,6 @@ Poznámka: Hodnota Icler bola stanovená v komplete s nohavicami KNOXFIELD HVPS 
             <color code="E5" title="tm.olivová"/>
          </colors>
          <standards>
-            <standard code="EN ISO 13688" title="EN ISO 13688"/>
             <standard code="EN ISO 13688" title="EN ISO 13688"/>
          </standards>
          <brand>CERV</brand>
@@ -89858,6 +89857,29 @@ Nasaďte si 3M™ Versaflo™ Kryt zorníku M-967 a 3M™ Versaflo™ Štíty na
             </image>
          </images>
          <unit>KS</unit>
+      </product>
+      <product>
+         <code>0799011999999</code>
+         <title>SR 570 nadstavec hlavového postroja</title>
+         <description>Head harness attachment for SR 570; 2pcs attachment and 2pcs of screws.</description>
+         <categoryPath>Produkty/Ochrana dýchacích ciest/Príslušenstvo/Príslušenstvo pre filtroventilačné jednotky</categoryPath>
+         <packaging></packaging>
+         <sizes>
+         </sizes>
+         <colors>
+         </colors>
+         <standards>
+         </standards>
+         <brand>SUND</brand>
+         <images>
+            <image>
+               <path>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMzU0MnxpbWFnZS9wbmd8OTQwNTcxMDkyNTg1NC8wNzk5MDExOV9IRUFEX0hBUk5FU1NfQVRUQUNITUVOVF9TUjU3MF9SMDYtMDYwOV8wMDEucG5nfDQ2NWRjYzUzNjcxZDEwYjc5YTRlODBjN2VjYjk2YWE0MDZiODhmOWFkOGU3MzllZjIwODdjNGIwZmM3NWFkOTU</path>
+            </image>
+            <image>
+               <path>https://media.cerva.com/medias/?context=bWFzdGVyfGltYWdlc3wxMTk5MnxpbWFnZS9wbmd8OTQwNTcxMTI1MzUzNC8wNzk5MDExOV9IRUFEX0hBUk5FU1NfQVRUQUNITUVOVF9TUjU3MF9SMDYtMDYwOV8wMDIucG5nfDg4ODEwMzY1ZDc4ZDYxZjkyYWE4MTMzNmUyOTc3MjcwZGUxZjJkODgxNTU0NDQzZWQ4YjQzOGZlMjgzMjg5N2Q</path>
+            </image>
+         </images>
+         <unit>BAL</unit>
       </product>
       <product>
          <code>0801000399999</code>

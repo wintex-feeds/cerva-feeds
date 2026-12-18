@@ -3253,8 +3253,8 @@
    <product code="01150074" title="TB 6226L rukavice">
       <variant code="0115007499100" title="TB 6226L rukavice - 10" price="152.312" currency="EUR" unit="PÁR"/>
    </product>
-   <product code="01150085" title="5-P22F900AL400 rukavice">
-      <variant code="0115008599100" title="5-P22F900AL400 rukavice - 10" price="161.07" currency="EUR" unit="PÁR"/>
+   <product code="01150085" title="VIKTOR 5-AL 35 cm rukavice">
+      <variant code="0115008599100" title="VIKTOR 5-AL 35 cm rukavice - 10" price="161.07" currency="EUR" unit="PÁR"/>
    </product>
    <product code="01160001" title="OVENBIRD ruk.2vrstvé,prstové,27cm">
       <variant code="0116000199100" title="OVENBIRD ruk.2vrstvé,prstové,27cm" price="14.85" currency="EUR" unit="PÁR"/>
@@ -26385,6 +26385,9 @@
    </product>
    <product code="0799011899999" title="Nabíjačka batérií SR 502 EX (EU/UK)">
       <variant code="0799011899999" title="Nabíjačka batérií SR 502 EX (EU/UK)" price="Bude upresnené" currency="" unit="KS"/>
+   </product>
+   <product code="0799011999999" title="SR 570 nadstavec hlavového postroja">
+      <variant code="0799011999999" title="SR 570 nadstavec hlavového postroja" price="Bude upresnené" currency="" unit="BAL"/>
    </product>
    <product code="0801000399999" title="LX2 postroj - M/XL">
       <variant code="0801000399999" title="LX2 postroj - M/XL" price="89.875" currency="EUR" unit="KS"/>
