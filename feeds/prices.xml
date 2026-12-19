@@ -1977,6 +1977,7 @@
       <variant code="0108026899060" title="POZON DOT rukavice - 6" price="4.239" currency="EUR" unit="PÁR"/>
    </product>
    <product code="01080269" title="FF BABBLER FULL light rukavice">
+      <variant code="0108026999090" title="FF BABBLER FULL light rukavice - 9" price="0.985" currency="EUR" unit="PÁR"/>
       <variant code="0108026999080" title="FF BABBLER FULL light rukavice - 8" price="0.985" currency="EUR" unit="PÁR"/>
    </product>
    <product code="01080274" title="TB 320 GRIP rukavice">
@@ -10496,6 +10497,7 @@
       <variant code="03010692A1000" title="SHELDON softshell bunda antracit/žltá XS" price="50.115" currency="EUR" unit="KS"/>
    </product>
    <product code="03010693" title="SHELDON HV softshell bunda">
+      <variant code="0301069370006" title="SHELDON HV softshell bunda žltá 3XL" price="64.793" currency="EUR" unit="KS"/>
       <variant code="0301069370005" title="SHELDON HV softshell bunda žltá XXL" price="64.793" currency="EUR" unit="KS"/>
       <variant code="0301069370004" title="SHELDON HV softshell bunda žltá XL" price="64.793" currency="EUR" unit="KS"/>
       <variant code="0301069370003" title="SHELDON HV softshell bunda žltá L" price="64.793" currency="EUR" unit="KS"/>
@@ -12031,6 +12033,7 @@
       <variant code="0302038350060" title="KEILOR FP STRETCH nohavice royal mod. 60" price="43.677" currency="EUR" unit="KS"/>
       <variant code="0302038350058" title="KEILOR FP STRETCH nohavice royal mod. 58" price="43.677" currency="EUR" unit="KS"/>
       <variant code="0302038350056" title="KEILOR FP STRETCH nohavice royal mod. 56" price="43.677" currency="EUR" unit="KS"/>
+      <variant code="0302038350054" title="KEILOR FP STRETCH nohavice royal mod. 54" price="43.677" currency="EUR" unit="KS"/>
       <variant code="0302038350048" title="KEILOR FP STRETCH nohavice royal mod. 48" price="43.677" currency="EUR" unit="KS"/>
       <variant code="0302038341062" title="KEILOR FP STRETCH nohavice navy 62" price="43.677" currency="EUR" unit="KS"/>
       <variant code="0302038341060" title="KEILOR FP STRETCH nohavice navy 60" price="43.677" currency="EUR" unit="KS"/>
@@ -16965,6 +16968,7 @@
       <variant code="03160040C1739" title="KNOXFIELD BASIC ponožky čierna/ora 39/40" price="3.935" currency="EUR" unit="PÁR"/>
       <variant code="0316004065745" title="KNOXFIELD BASIC ponožky černá/červ 45/46" price="3.935" currency="EUR" unit="PÁR"/>
       <variant code="0316004065743" title="KNOXFIELD BASIC ponožky černá/červ 43/44" price="3.935" currency="EUR" unit="PÁR"/>
+      <variant code="0316004065741" title="KNOXFIELD BASIC ponožky černá/červ 41/42" price="3.935" currency="EUR" unit="PÁR"/>
       <variant code="0316004065739" title="KNOXFIELD BASIC ponožky černá/červ 39/40" price="3.935" currency="EUR" unit="PÁR"/>
       <variant code="0316004064745" title="KNOXFIELD BASIC ponožky černá/žltá 45/46" price="3.935" currency="EUR" unit="PÁR"/>
       <variant code="0316004064743" title="KNOXFIELD BASIC ponožky černá/žltá 43/44" price="3.935" currency="EUR" unit="PÁR"/>
