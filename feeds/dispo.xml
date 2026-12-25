@@ -51,8 +51,8 @@
       <product code="0101001699110" generic="01010016" title="EIDER RED rukavice kombin.červená - 11" totalDispo="34436" unit="PÁR">
          <detail dispo="34436" site="Jeneč"/>
       </product>
-      <product code="0101001699105" generic="01010016" title="EIDER rukavice kombinované žltá - 10" totalDispo="24656" unit="PÁR">
-         <detail date="2027-01-13" dispo="24656" site="Jeneč"/>
+      <product code="0101001699105" generic="01010016" title="EIDER rukavice kombinované žltá - 10" totalDispo="23360" unit="PÁR">
+         <detail date="2027-01-13" dispo="23360" site="Jeneč"/>
       </product>
       <product code="0101001640090" generic="01010016" title="EIDER rukavice kombinované modrá - 9" totalDispo="23261" unit="PÁR">
          <detail dispo="23261" site="Jeneč"/>
@@ -282,8 +282,8 @@
       <product code="0101010199070" generic="01010101" title="PURPUREA rukavice - 7" totalDispo="1375" unit="PÁR">
          <detail dispo="1375" site="Jeneč"/>
       </product>
-      <product code="0101010199110BN" generic="01010101BN" title="PURPUREA rukavice s blistrom - 11" totalDispo="838" unit="PÁR">
-         <detail dispo="838" site="Jeneč"/>
+      <product code="0101010199110BN" generic="01010101BN" title="PURPUREA rukavice s blistrom - 11" totalDispo="814" unit="PÁR">
+         <detail dispo="814" site="Jeneč"/>
       </product>
       <product code="0101010199100BN" generic="01010101BN" title="PURPUREA rukavice s blistrom - 10" totalDispo="641" unit="PÁR">
          <detail dispo="641" site="Jeneč"/>
@@ -294,11 +294,11 @@
       <product code="0101010199080BN" generic="01010101BN" title="PURPUREA rukavice s blistrom - 8" totalDispo="328" unit="PÁR">
          <detail dispo="328" site="Jeneč"/>
       </product>
-      <product code="0101010299100" generic="01010102" title="GRYLLE rukavice kombinované - 10" totalDispo="1328" unit="PÁR">
-         <detail dispo="1328" site="Jeneč"/>
+      <product code="0101010299100" generic="01010102" title="GRYLLE rukavice kombinované - 10" totalDispo="1256" unit="PÁR">
+         <detail dispo="1256" site="Jeneč"/>
       </product>
-      <product code="0101010399100" generic="01010103" title="GRYLLE STRONG rukavice cuff 10 cm 10" totalDispo="13071" unit="PÁR">
-         <detail dispo="13071" site="Jeneč"/>
+      <product code="0101010399100" generic="01010103" title="GRYLLE STRONG rukavice cuff 10 cm 10" totalDispo="12231" unit="PÁR">
+         <detail dispo="12231" site="Jeneč"/>
       </product>
       <product code="0101010499100" generic="01010104" title="GRYLLE DOUBLE rukavice cuff 7 cm - 10" totalDispo="3652" unit="PÁR">
          <detail dispo="3652" site="Jeneč"/>
@@ -570,8 +570,8 @@
       <product code="0102000999110" generic="01020009" title="SNIPE rukavice celokožené - 11" totalDispo="20765" unit="PÁR">
          <detail dispo="20765" site="Jeneč"/>
       </product>
-      <product code="0102001199110" generic="01020011" title="MERLIN rukavice celokožené - 11" totalDispo="26103" unit="PÁR">
-         <detail dispo="26103" site="Jeneč"/>
+      <product code="0102001199110" generic="01020011" title="MERLIN rukavice celokožené - 11" totalDispo="25983" unit="PÁR">
+         <detail dispo="25983" site="Jeneč"/>
       </product>
       <product code="0102001199110BN" generic="01020011BN" title="MERLIN rukavice blistr - 11" totalDispo="6256" unit="PÁR">
          <detail dispo="6256" site="Jeneč"/>
@@ -660,8 +660,8 @@
       <product code="0102006599080BN" generic="01020065BN" title="PALLIDA rukavice-blister - 8" totalDispo="1592" unit="PÁR">
          <detail dispo="1592" site="Jeneč"/>
       </product>
-      <product code="0102006899100" generic="01020068" title="UNDULATA rukavice - 10" totalDispo="7611" unit="PÁR">
-         <detail date="2027-01-27" dispo="7611" site="Jeneč"/>
+      <product code="0102006899100" generic="01020068" title="UNDULATA rukavice - 10" totalDispo="7551" unit="PÁR">
+         <detail date="2027-01-27" dispo="7551" site="Jeneč"/>
       </product>
       <product code="0102006899090" generic="01020068" title="UNDULATA rukavice - 9" totalDispo="1302" unit="PÁR">
          <detail date="2027-01-27" dispo="1302" site="Jeneč"/>
@@ -846,8 +846,8 @@
       <product code="0103000599110" generic="01030005" title="KITE STRONG rukavice bavlna - 11" totalDispo="11460" unit="PÁR">
          <detail dispo="11460" site="Jeneč"/>
       </product>
-      <product code="0103000599100" generic="01030005" title="KITE STRONG rukavice 10 rukavice bavlna" totalDispo="1535" unit="PÁR">
-         <detail dispo="1535" site="Jeneč"/>
+      <product code="0103000599100" generic="01030005" title="KITE STRONG rukavice 10 rukavice bavlna" totalDispo="1511" unit="PÁR">
+         <detail dispo="1511" site="Jeneč"/>
       </product>
       <product code="0103000599090" generic="01030005" title="KITE STRONG rukavice 9 rukavice bavlna" totalDispo="1920" unit="PÁR">
          <detail dispo="1920" site="Jeneč"/>
@@ -939,8 +939,8 @@
       <product code="0104000199080" generic="01040001" title="AUK rukavcie BA úplet hrubý bezšvový -8" totalDispo="36933" unit="PÁR">
          <detail date="2028-02-01" dispo="36933" site="Jeneč"/>
       </product>
-      <product code="0104000299100" generic="01040002" title="AUKLET rukavic 10 rukavice bavlna režná" totalDispo="45988" unit="PÁR">
-         <detail dispo="45988" site="Jeneč"/>
+      <product code="0104000299100" generic="01040002" title="AUKLET rukavic 10 rukavice bavlna režná" totalDispo="45688" unit="PÁR">
+         <detail dispo="45688" site="Jeneč"/>
       </product>
       <product code="0104000299090" generic="01040002" title="AUKLET rukavice 9 rukavice bavlna režná" totalDispo="0" unit="PÁR">
          <detail date="2027-02-01" dispo="0" site="Jeneč"/>
@@ -1068,8 +1068,8 @@
       <product code="0104003899090" generic="01040038" title="TB 215 ba/pes rukavice - 9" totalDispo="0" unit="PÁR">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0104003899080" generic="01040038" title="TB 215 ba/pes rukavice - 8" totalDispo="90" unit="PÁR">
-         <detail dispo="90" site="Jeneč"/>
+      <product code="0104003899080" generic="01040038" title="TB 215 ba/pes rukavice - 8" totalDispo="20" unit="PÁR">
+         <detail dispo="20" site="Jeneč"/>
       </product>
       <product code="0104003899070" generic="01040038" title="TB 215 ba/pes rukavice - 7" totalDispo="118" unit="PÁR">
          <detail dispo="118" site="Jeneč"/>
@@ -1203,8 +1203,8 @@
       <product code="0105001899110" generic="01050018" title="RUFF ruk. nitril polomáč.tuhá manže - 11" totalDispo="132" unit="PÁR">
          <detail date="2027-02-24" dispo="132" site="Jeneč"/>
       </product>
-      <product code="0105001899100" generic="01050018" title="RUFF ruk. nitril polomáč.tuhá manžeta" totalDispo="24876" unit="PÁR">
-         <detail date="2027-02-24" dispo="24876" site="Jeneč"/>
+      <product code="0105001899100" generic="01050018" title="RUFF ruk. nitril polomáč.tuhá manžeta" totalDispo="24516" unit="PÁR">
+         <detail date="2027-02-24" dispo="24516" site="Jeneč"/>
       </product>
       <product code="0105001899090" generic="01050018" title="RUFF ruk. nitril polomáč.tuhá manžet - 9" totalDispo="0" unit="PÁR">
          <detail date="2027-02-24" dispo="0" site="Jeneč"/>
@@ -1299,8 +1299,8 @@
       <product code="0106000299090" generic="01060002" title="REDWING rukavice prevent - 9" totalDispo="612" unit="PÁR">
          <detail dispo="612" site="Jeneč"/>
       </product>
-      <product code="0106000399100" generic="01060003" title="PLOVER 10 ruk.umelé vlákno s PVC terčík." totalDispo="110112" unit="PÁR">
-         <detail dispo="110112" site="Jeneč"/>
+      <product code="0106000399100" generic="01060003" title="PLOVER 10 ruk.umelé vlákno s PVC terčík." totalDispo="94104" unit="PÁR">
+         <detail dispo="94104" site="Jeneč"/>
       </product>
       <product code="0106000399090" generic="01060003" title="PLOVER 9 ruk.umelé vlákno s PVC terčíkmi" totalDispo="56280" unit="PÁR">
          <detail dispo="56280" site="Jeneč"/>
@@ -1428,20 +1428,20 @@
       <product code="0106001796090" generic="01060017" title="PALAWAN WINTER rukavice latex HV oran 9" totalDispo="12950" unit="PÁR">
          <detail dispo="12950" site="Jeneč"/>
       </product>
-      <product code="0106001796080" generic="01060017" title="PALAWAN WINTER rukavice latex HV oran 8" totalDispo="1746" unit="PÁR">
-         <detail dispo="1746" site="Jeneč"/>
+      <product code="0106001796080" generic="01060017" title="PALAWAN WINTER rukavice latex HV oran 8" totalDispo="1734" unit="PÁR">
+         <detail dispo="1734" site="Jeneč"/>
       </product>
       <product code="0106001796070" generic="01060017" title="PALAWAN WINTER rukavice latex HV oran 7" totalDispo="1328" unit="PÁR">
          <detail dispo="1328" site="Jeneč"/>
       </product>
-      <product code="0106001779110BN" generic="01060017BN" title="PALAWAN WINTER rukavice blister žltá 11" totalDispo="309" unit="PÁR">
-         <detail dispo="309" site="Jeneč"/>
+      <product code="0106001779110BN" generic="01060017BN" title="PALAWAN WINTER rukavice blister žltá 11" totalDispo="273" unit="PÁR">
+         <detail dispo="273" site="Jeneč"/>
       </product>
-      <product code="0106001779100BN" generic="01060017BN" title="PALAWAN WINTER rukavice blister žltá 10" totalDispo="3558" unit="PÁR">
-         <detail dispo="3558" site="Jeneč"/>
+      <product code="0106001779100BN" generic="01060017BN" title="PALAWAN WINTER rukavice blister žltá 10" totalDispo="3534" unit="PÁR">
+         <detail dispo="3534" site="Jeneč"/>
       </product>
-      <product code="0106001779090BN" generic="01060017BN" title="PALAWAN WINTER rukavice blister žltá 9" totalDispo="5625" unit="PÁR">
-         <detail dispo="5625" site="Jeneč"/>
+      <product code="0106001779090BN" generic="01060017BN" title="PALAWAN WINTER rukavice blister žltá 9" totalDispo="5613" unit="PÁR">
+         <detail dispo="5613" site="Jeneč"/>
       </product>
       <product code="0106001779080BN" generic="01060017BN" title="PALAWAN WINTER rukavice blister žltá 8" totalDispo="737" unit="PÁR">
          <detail dispo="737" site="Jeneč"/>
@@ -1458,11 +1458,11 @@
       <product code="0106002199110BN" generic="01060021BN" title="PALAWAN WINTER HV ORANGE ruk.blister 11" totalDispo="0" unit="PÁR">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0106002199100BN" generic="01060021BN" title="PALAWAN WINTER HV ORANGE ruk.blister 10" totalDispo="5951" unit="PÁR">
-         <detail dispo="5951" site="Jeneč"/>
+      <product code="0106002199100BN" generic="01060021BN" title="PALAWAN WINTER HV ORANGE ruk.blister 10" totalDispo="5711" unit="PÁR">
+         <detail dispo="5711" site="Jeneč"/>
       </product>
-      <product code="0106002199090BN" generic="01060021BN" title="PALAWAN WINTER HV ORANGE ruk.blister 9" totalDispo="6327" unit="PÁR">
-         <detail dispo="6327" site="Jeneč"/>
+      <product code="0106002199090BN" generic="01060021BN" title="PALAWAN WINTER HV ORANGE ruk.blister 9" totalDispo="5847" unit="PÁR">
+         <detail dispo="5847" site="Jeneč"/>
       </product>
       <product code="0106002199080BN" generic="01060021BN" title="PALAWAN WINTER HV ORANGE ruk.blister 8" totalDispo="0" unit="PÁR">
          <detail dispo="0" site="Jeneč"/>
@@ -1557,17 +1557,17 @@
       <product code="0107000499070" generic="01070004" title="HARRIER RU rukavice nitrilové modré - 7" totalDispo="24192" unit="PÁR">
          <detail date="2027-02-24" dispo="24192" site="Jeneč"/>
       </product>
-      <product code="0107000570100" generic="01070005" title="HARRIER YELLOW 10 rukavice nitril žlté" totalDispo="105312" unit="PÁR">
-         <detail date="2027-02-01" dispo="105312" site="Jeneč"/>
+      <product code="0107000570100" generic="01070005" title="HARRIER YELLOW 10 rukavice nitril žlté" totalDispo="103512" unit="PÁR">
+         <detail date="2027-02-01" dispo="103512" site="Jeneč"/>
       </product>
-      <product code="0107000570090" generic="01070005" title="HARRIER Y YELLOW 9 rukavice nitril žlté" totalDispo="28512" unit="PÁR">
-         <detail date="2027-02-24" dispo="28512" site="Jeneč"/>
+      <product code="0107000570090" generic="01070005" title="HARRIER Y YELLOW 9 rukavice nitril žlté" totalDispo="28272" unit="PÁR">
+         <detail date="2027-02-24" dispo="28272" site="Jeneč"/>
       </product>
-      <product code="0107000570080" generic="01070005" title="HARRIER Y YELLOW 8 rukavice nitril žlté" totalDispo="20600" unit="PÁR">
-         <detail date="2027-02-24" dispo="20600" site="Jeneč"/>
+      <product code="0107000570080" generic="01070005" title="HARRIER Y YELLOW 8 rukavice nitril žlté" totalDispo="20540" unit="PÁR">
+         <detail date="2027-02-24" dispo="20540" site="Jeneč"/>
       </product>
-      <product code="0107000570070" generic="01070005" title="HARRIER Y YELLOW 7 rukavice nitril žlté" totalDispo="15756" unit="PÁR">
-         <detail date="2027-02-01" dispo="15756" site="Jeneč"/>
+      <product code="0107000570070" generic="01070005" title="HARRIER Y YELLOW 7 rukavice nitril žlté" totalDispo="15744" unit="PÁR">
+         <detail date="2027-02-01" dispo="15744" site="Jeneč"/>
       </product>
       <product code="0107000699100" generic="01070006" title="ROLLER ruk.nitril celomáč. úplet.manž" totalDispo="16880" unit="PÁR">
          <detail dispo="16880" site="Jeneč"/>
@@ -1743,11 +1743,11 @@
       <product code="0107004399100" generic="01070043" title="SABINI rukav. celomáčané v niri - 10" totalDispo="158" unit="PÁR">
          <detail dispo="158" site="Jeneč"/>
       </product>
-      <product code="0107004499110" generic="01070044" title="BORIN ruk.nitril celomáč.manže - 11" totalDispo="11446" unit="PÁR">
-         <detail dispo="11446" site="Jeneč"/>
+      <product code="0107004499110" generic="01070044" title="BORIN ruk.nitril celomáč.manže - 11" totalDispo="11398" unit="PÁR">
+         <detail dispo="11398" site="Jeneč"/>
       </product>
-      <product code="0107004499100" generic="01070044" title="BORIN ruk.nitril celomáč.manže - 10" totalDispo="15763" unit="PÁR">
-         <detail dispo="15763" site="Jeneč"/>
+      <product code="0107004499100" generic="01070044" title="BORIN ruk.nitril celomáč.manže - 10" totalDispo="15643" unit="PÁR">
+         <detail dispo="15643" site="Jeneč"/>
       </product>
       <product code="0107004499090" generic="01070044" title="BORIN ruk.nitril celomáč.manžet - 9" totalDispo="13057" unit="PÁR">
          <detail dispo="13057" site="Jeneč"/>
@@ -1929,8 +1929,8 @@
       <product code="0108000299110" generic="01080002" title="HORNBILL ruk. plet.nylon. máčané - 11" totalDispo="5582" unit="PÁR">
          <detail date="2027-02-11" dispo="5582" site="Jeneč"/>
       </product>
-      <product code="0108000299100" generic="01080002" title="HORNBILL ruk. plet.nylon. máčané - 10" totalDispo="39864" unit="PÁR">
-         <detail date="2027-02-11" dispo="39864" site="Jeneč"/>
+      <product code="0108000299100" generic="01080002" title="HORNBILL ruk. plet.nylon. máčané - 10" totalDispo="39744" unit="PÁR">
+         <detail date="2027-02-11" dispo="39744" site="Jeneč"/>
       </product>
       <product code="0108000299090" generic="01080002" title="HORNBILL ruk. plet.nylon. máčané - 9" totalDispo="31980" unit="PÁR">
          <detail date="2027-02-11" dispo="31980" site="Jeneč"/>
@@ -2010,14 +2010,14 @@
       <product code="0108000499080" generic="01080004" title="BUNTING black ruk.nylon. polyur - 8" totalDispo="171396" unit="PÁR">
          <detail dispo="171396" site="Jeneč"/>
       </product>
-      <product code="0108000499070" generic="01080004" title="BUNTING black ruk.nylon. polyur - 7" totalDispo="83652" unit="PÁR">
-         <detail dispo="83652" site="Jeneč"/>
+      <product code="0108000499070" generic="01080004" title="BUNTING black ruk.nylon. polyur - 7" totalDispo="83412" unit="PÁR">
+         <detail dispo="83412" site="Jeneč"/>
       </product>
       <product code="0108000499060" generic="01080004" title="BUNTING black ruk.nylon. polyur - 6" totalDispo="54071" unit="PÁR">
          <detail dispo="54071" site="Jeneč"/>
       </product>
-      <product code="0108000499110VAM" generic="01080004VAM" title="BUNTING black VAM ruk.nylon. polyu - 11" totalDispo="2490" unit="PÁR">
-         <detail dispo="2490" site="Jeneč"/>
+      <product code="0108000499110VAM" generic="01080004VAM" title="BUNTING black VAM ruk.nylon. polyu - 11" totalDispo="2466" unit="PÁR">
+         <detail dispo="2466" site="Jeneč"/>
       </product>
       <product code="0108000499100VAM" generic="01080004VAM" title="BUNTING black VAM ruk.nylon. polyu - 10" totalDispo="612" unit="PÁR">
          <detail dispo="612" site="Jeneč"/>
@@ -2118,14 +2118,14 @@
       <product code="0108000799100" generic="01080007" title="FLICKER ruk.AS,nylon.úplet,dlaň PU -10" totalDispo="3941" unit="PÁR">
          <detail dispo="3941" site="Jeneč"/>
       </product>
-      <product code="0108000799090" generic="01080007" title="FLICKER ruk.AS,nylon.úplet,dlaň PU - 9" totalDispo="13152" unit="PÁR">
-         <detail dispo="13152" site="Jeneč"/>
+      <product code="0108000799090" generic="01080007" title="FLICKER ruk.AS,nylon.úplet,dlaň PU - 9" totalDispo="12672" unit="PÁR">
+         <detail dispo="12672" site="Jeneč"/>
       </product>
       <product code="0108000799080" generic="01080007" title="FLICKER ruk.AS,nylon.úplet,dlaň PU - 8" totalDispo="9480" unit="PÁR">
          <detail dispo="9480" site="Jeneč"/>
       </product>
-      <product code="0108000799070" generic="01080007" title="FLICKER ruk.AS,nylon.úplet,dlaň PU - 7" totalDispo="4032" unit="PÁR">
-         <detail dispo="4032" site="Jeneč"/>
+      <product code="0108000799070" generic="01080007" title="FLICKER ruk.AS,nylon.úplet,dlaň PU - 7" totalDispo="2832" unit="PÁR">
+         <detail dispo="2832" site="Jeneč"/>
       </product>
       <product code="0108000799060" generic="01080007" title="FLICKER ruk.AS,nylon.úplet,dlaň PU - 6" totalDispo="4884" unit="PÁR">
          <detail dispo="4884" site="Jeneč"/>
@@ -2172,8 +2172,8 @@
       <product code="0108000899110BN" generic="01080008BN" title="BABBLER ruk.nylon úplet,nitril BL - 11" totalDispo="2210" unit="PÁR">
          <detail dispo="2210" site="Jeneč"/>
       </product>
-      <product code="0108000899100BN" generic="01080008BN" title="BABBLER ruk.nylon úplet,nitril BL - 10" totalDispo="2601" unit="PÁR">
-         <detail dispo="2601" site="Jeneč"/>
+      <product code="0108000899100BN" generic="01080008BN" title="BABBLER ruk.nylon úplet,nitril BL - 10" totalDispo="2577" unit="PÁR">
+         <detail dispo="2577" site="Jeneč"/>
       </product>
       <product code="0108000899090BN" generic="01080008BN" title="BABBLER ruk.nylon úplet,nitril BLI - 9" totalDispo="3714" unit="PÁR">
          <detail dispo="3714" site="Jeneč"/>
@@ -2424,29 +2424,29 @@
       <product code="0108002899060" generic="01080028" title="Ansell ActivArmr 80100 rukavice - 6" totalDispo="0" unit="PÁR">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0108002999110" generic="01080029" title="PALAWAN rukavice nylon. latex. dlaň - 11" totalDispo="41797" unit="PÁR">
-         <detail dispo="41797" site="Jeneč"/>
+      <product code="0108002999110" generic="01080029" title="PALAWAN rukavice nylon. latex. dlaň - 11" totalDispo="39397" unit="PÁR">
+         <detail dispo="39397" site="Jeneč"/>
       </product>
-      <product code="0108002999100" generic="01080029" title="PALAWAN rukavice nylon. late dlaň - 10" totalDispo="89650" unit="PÁR">
-         <detail date="2027-02-11" dispo="89650" site="Jeneč"/>
+      <product code="0108002999100" generic="01080029" title="PALAWAN rukavice nylon. late dlaň - 10" totalDispo="86050" unit="PÁR">
+         <detail date="2027-02-11" dispo="86050" site="Jeneč"/>
       </product>
-      <product code="0108002999090" generic="01080029" title="PALAWAN rukavice nylon. latex. dlaň - 9" totalDispo="171106" unit="PÁR">
-         <detail date="2027-02-11" dispo="171106" site="Jeneč"/>
+      <product code="0108002999090" generic="01080029" title="PALAWAN rukavice nylon. latex. dlaň - 9" totalDispo="168706" unit="PÁR">
+         <detail date="2027-02-11" dispo="168706" site="Jeneč"/>
       </product>
       <product code="0108002999080" generic="01080029" title="PALAWAN rukavice nylon. latex. dlaň - 8" totalDispo="79984" unit="PÁR">
          <detail dispo="79984" site="Jeneč"/>
       </product>
-      <product code="0108002999070" generic="01080029" title="PALAWAN rukavice nylon. latex. dlaň - 7" totalDispo="26459" unit="PÁR">
-         <detail dispo="26459" site="Jeneč"/>
+      <product code="0108002999070" generic="01080029" title="PALAWAN rukavice nylon. latex. dlaň - 7" totalDispo="26339" unit="PÁR">
+         <detail dispo="26339" site="Jeneč"/>
       </product>
       <product code="0108002999110BN" generic="01080029BN" title="PALAWAN s blistrom žltá - 11" totalDispo="4922" unit="PÁR">
          <detail date="2027-02-11" dispo="4922" site="Jeneč"/>
       </product>
-      <product code="0108002999100BN" generic="01080029BN" title="PALAWAN s blistrom žltá - 10" totalDispo="28032" unit="PÁR">
-         <detail date="2027-02-11" dispo="28032" site="Jeneč"/>
+      <product code="0108002999100BN" generic="01080029BN" title="PALAWAN s blistrom žltá - 10" totalDispo="27552" unit="PÁR">
+         <detail date="2027-02-11" dispo="27552" site="Jeneč"/>
       </product>
-      <product code="0108002999090BN" generic="01080029BN" title="PALAWAN s blistrom žltá - 9" totalDispo="19704" unit="PÁR">
-         <detail date="2027-02-11" dispo="19704" site="Jeneč"/>
+      <product code="0108002999090BN" generic="01080029BN" title="PALAWAN s blistrom žltá - 9" totalDispo="19104" unit="PÁR">
+         <detail date="2027-02-11" dispo="19104" site="Jeneč"/>
       </product>
       <product code="0108002999080BN" generic="01080029BN" title="PALAWAN s blistrom žltá - 8" totalDispo="9904" unit="PÁR">
          <detail date="2027-02-11" dispo="9904" site="Jeneč"/>
@@ -2520,8 +2520,8 @@
       <product code="0108004599100" generic="01080045" title="BUNTING EVOLUTION BLACK rukavice P - 10" totalDispo="105612" unit="PÁR">
          <detail dispo="105612" site="Jeneč"/>
       </product>
-      <product code="0108004599090" generic="01080045" title="BUNTING EVOLUTION BLACK rukavice PU - 9" totalDispo="158076" unit="PÁR">
-         <detail dispo="158076" site="Jeneč"/>
+      <product code="0108004599090" generic="01080045" title="BUNTING EVOLUTION BLACK rukavice PU - 9" totalDispo="156876" unit="PÁR">
+         <detail dispo="156876" site="Jeneč"/>
       </product>
       <product code="0108004599080" generic="01080045" title="BUNTING EVOLUTION BLACK rukavice PU - 8" totalDispo="100724" unit="PÁR">
          <detail dispo="100724" site="Jeneč"/>
@@ -2604,8 +2604,8 @@
       <product code="0108006380090" generic="01080063" title="FF BUNTING LIGHT rukavice biela 9" totalDispo="527302" unit="PÁR">
          <detail dispo="527302" site="Jeneč"/>
       </product>
-      <product code="0108006380080" generic="01080063" title="FF BUNTING LIGHT rukavice biela 8" totalDispo="413532" unit="PÁR">
-         <detail date="2027-01-10" dispo="413532" site="Jeneč"/>
+      <product code="0108006380080" generic="01080063" title="FF BUNTING LIGHT rukavice biela 8" totalDispo="413292" unit="PÁR">
+         <detail date="2027-01-10" dispo="413292" site="Jeneč"/>
       </product>
       <product code="0108006380070" generic="01080063" title="FF BUNTING LIGHT rukavice biela 7" totalDispo="550536" unit="PÁR">
          <detail date="2027-01-28" dispo="550536" site="Jeneč"/>
@@ -2619,11 +2619,11 @@
       <product code="0108006360110" generic="01080063" title="FF BUNTING LIGHT rukavice čierna 11" totalDispo="53820" unit="PÁR">
          <detail date="2027-01-10" dispo="53820" site="Jeneč"/>
       </product>
-      <product code="0108006360100" generic="01080063" title="FF BUNTING LIGHT rukavice čierna 10" totalDispo="81504" unit="PÁR">
-         <detail date="2027-01-10" dispo="81504" site="Jeneč"/>
+      <product code="0108006360100" generic="01080063" title="FF BUNTING LIGHT rukavice čierna 10" totalDispo="70944" unit="PÁR">
+         <detail date="2027-01-10" dispo="70944" site="Jeneč"/>
       </product>
-      <product code="0108006360090" generic="01080063" title="FF BUNTING LIGHT rukavice čierna 9" totalDispo="88743" unit="PÁR">
-         <detail date="2027-01-28" dispo="88743" site="Jeneč"/>
+      <product code="0108006360090" generic="01080063" title="FF BUNTING LIGHT rukavice čierna 9" totalDispo="81783" unit="PÁR">
+         <detail date="2027-01-28" dispo="81783" site="Jeneč"/>
       </product>
       <product code="0108006360080" generic="01080063" title="FF BUNTING LIGHT rukavice čierna 8" totalDispo="337516" unit="PÁR">
          <detail dispo="337516" site="Jeneč"/>
@@ -2706,8 +2706,8 @@
       <product code="0108006780050" generic="01080067" title="FF LARK LIGHT rukavice biela - 5" totalDispo="3738" unit="PÁR">
          <detail dispo="3738" site="Jeneč"/>
       </product>
-      <product code="0108006999110" generic="01080069" title="NYROCA MAXIM rukavice - 11" totalDispo="12590" unit="PÁR">
-         <detail dispo="12590" site="Jeneč"/>
+      <product code="0108006999110" generic="01080069" title="NYROCA MAXIM rukavice - 11" totalDispo="12110" unit="PÁR">
+         <detail dispo="12110" site="Jeneč"/>
       </product>
       <product code="0108006999100" generic="01080069" title="NYROCA MAXIM rukavice - 10" totalDispo="107176" unit="PÁR">
          <detail dispo="107176" site="Jeneč"/>
@@ -2715,8 +2715,8 @@
       <product code="0108006999090" generic="01080069" title="NYROCA MAXIM rukavice - 9" totalDispo="58413" unit="PÁR">
          <detail dispo="58413" site="Jeneč"/>
       </product>
-      <product code="0108006999080" generic="01080069" title="NYROCA MAXIM rukavice - 8" totalDispo="19980" unit="PÁR">
-         <detail dispo="19980" site="Jeneč"/>
+      <product code="0108006999080" generic="01080069" title="NYROCA MAXIM rukavice - 8" totalDispo="19860" unit="PÁR">
+         <detail dispo="19860" site="Jeneč"/>
       </product>
       <product code="0108006999070" generic="01080069" title="NYROCA MAXIM rukavice - 7" totalDispo="9878" unit="PÁR">
          <detail dispo="9878" site="Jeneč"/>
@@ -2724,11 +2724,11 @@
       <product code="0108006999110BN" generic="01080069BN" title="NYROCA MAXIM rukavice s blistr - 11" totalDispo="3916" unit="PÁR">
          <detail dispo="3916" site="Jeneč"/>
       </product>
-      <product code="0108006999100BN" generic="01080069BN" title="NYROCA MAXIM rukavice s blistr - 10" totalDispo="18844" unit="PÁR">
-         <detail dispo="18844" site="Jeneč"/>
+      <product code="0108006999100BN" generic="01080069BN" title="NYROCA MAXIM rukavice s blistr - 10" totalDispo="18724" unit="PÁR">
+         <detail dispo="18724" site="Jeneč"/>
       </product>
-      <product code="0108006999090BN" generic="01080069BN" title="NYROCA MAXIM rukavice s blistrom - 9" totalDispo="12151" unit="PÁR">
-         <detail dispo="12151" site="Jeneč"/>
+      <product code="0108006999090BN" generic="01080069BN" title="NYROCA MAXIM rukavice s blistrom - 9" totalDispo="12031" unit="PÁR">
+         <detail dispo="12031" site="Jeneč"/>
       </product>
       <product code="0108006999080BN" generic="01080069BN" title="NYROCA MAXIM rukavice s blistrom - 8" totalDispo="3430" unit="PÁR">
          <detail dispo="3430" site="Jeneč"/>
@@ -2769,11 +2769,11 @@
       <product code="0108007299070" generic="01080072" title="FIELDFARE ruk.nylon/nitril 3/4 - 7" totalDispo="687" unit="PÁR">
          <detail dispo="687" site="Jeneč"/>
       </product>
-      <product code="0108007999110" generic="01080079" title="PALAWAN ORANGE rukavice nylon/latex - 11" totalDispo="6339" unit="PÁR">
-         <detail dispo="6339" site="Jeneč"/>
+      <product code="0108007999110" generic="01080079" title="PALAWAN ORANGE rukavice nylon/latex - 11" totalDispo="6219" unit="PÁR">
+         <detail dispo="6219" site="Jeneč"/>
       </product>
-      <product code="0108007999100" generic="01080079" title="PALAWAN ORANGE rukavice nylon/latex - 10" totalDispo="11424" unit="PÁR">
-         <detail dispo="11424" site="Jeneč"/>
+      <product code="0108007999100" generic="01080079" title="PALAWAN ORANGE rukavice nylon/latex - 10" totalDispo="11304" unit="PÁR">
+         <detail dispo="11304" site="Jeneč"/>
       </product>
       <product code="0108007999090" generic="01080079" title="PALAWAN ORANGE rukavice nylon/latex - 9" totalDispo="1743" unit="PÁR">
          <detail dispo="1743" site="Jeneč"/>
@@ -2892,8 +2892,8 @@
       <product code="0108008539090BN" generic="01080085BN" title="PINTAIL rukavic blist navy/sv.fialová 9" totalDispo="8196" unit="PÁR">
          <detail dispo="8196" site="Jeneč"/>
       </product>
-      <product code="0108008539080BN" generic="01080085BN" title="PINTAIL rukavic blist navy/sv.fialová 8" totalDispo="21012" unit="PÁR">
-         <detail dispo="21012" site="Jeneč"/>
+      <product code="0108008539080BN" generic="01080085BN" title="PINTAIL rukavic blist navy/sv.fialová 8" totalDispo="20772" unit="PÁR">
+         <detail dispo="20772" site="Jeneč"/>
       </product>
       <product code="0108008539070BN" generic="01080085BN" title="PINTAIL rukavic blist navy/sv.fialová 7" totalDispo="22395" unit="PÁR">
          <detail dispo="22395" site="Jeneč"/>
@@ -3207,8 +3207,8 @@
       <product code="0108013299110BN" generic="01080132BN" title="TETRAX rukavice blister - 11" totalDispo="0" unit="PÁR">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0108013299100BN" generic="01080132BN" title="TETRAX rukavice blister - 10" totalDispo="1482" unit="PÁR">
-         <detail dispo="1482" site="Jeneč"/>
+      <product code="0108013299100BN" generic="01080132BN" title="TETRAX rukavice blister - 10" totalDispo="1242" unit="PÁR">
+         <detail dispo="1242" site="Jeneč"/>
       </product>
       <product code="0108013299090BN" generic="01080132BN" title="TETRAX rukavice blister - 9" totalDispo="4662" unit="PÁR">
          <detail dispo="4662" site="Jeneč"/>
@@ -3306,8 +3306,8 @@
       <product code="0108017443110BN" generic="01080174BN" title="TETRAX WINTER rukav. blister mod/čier 11" totalDispo="805" unit="PÁR">
          <detail dispo="805" site="Jeneč"/>
       </product>
-      <product code="0108017443100BN" generic="01080174BN" title="TETRAX WINTER rukav. blister mod/čier 10" totalDispo="312" unit="PÁR">
-         <detail dispo="312" site="Jeneč"/>
+      <product code="0108017443100BN" generic="01080174BN" title="TETRAX WINTER rukav. blister mod/čier 10" totalDispo="72" unit="PÁR">
+         <detail dispo="72" site="Jeneč"/>
       </product>
       <product code="0108017443090BN" generic="01080174BN" title="TETRAX WINTER rukav. blister mod/čier 9" totalDispo="0" unit="PÁR">
          <detail dispo="0" site="Jeneč"/>
@@ -4203,11 +4203,11 @@
       <product code="0108030999110" generic="01080309" title="TINAMOU protiřez. F rukavice - 11" totalDispo="2520" unit="PÁR">
          <detail dispo="2520" site="Jeneč"/>
       </product>
-      <product code="0108030999100" generic="01080309" title="TINAMOU protiřez. F rukavice - 10" totalDispo="3300" unit="PÁR">
-         <detail dispo="3300" site="Jeneč"/>
+      <product code="0108030999100" generic="01080309" title="TINAMOU protiřez. F rukavice - 10" totalDispo="3299" unit="PÁR">
+         <detail dispo="3299" site="Jeneč"/>
       </product>
-      <product code="0108030999090" generic="01080309" title="TINAMOU protiřez. F rukavice - 9" totalDispo="2398" unit="PÁR">
-         <detail dispo="2398" site="Jeneč"/>
+      <product code="0108030999090" generic="01080309" title="TINAMOU protiřez. F rukavice - 9" totalDispo="2397" unit="PÁR">
+         <detail dispo="2397" site="Jeneč"/>
       </product>
       <product code="0108030999080" generic="01080309" title="TINAMOU protiřez. F rukavice - 8" totalDispo="235" unit="PÁR">
          <detail dispo="235" site="Jeneč"/>
@@ -4275,17 +4275,17 @@
       <product code="0108031399070" generic="01080313" title="FF CHACHALACA 3/4 Light cut E ruka - 7" totalDispo="335" unit="PÁR">
          <detail dispo="335" site="Jeneč"/>
       </product>
-      <product code="0108031499110" generic="01080314" title="ORTALIS Palm  protiřez. F rukavice - 11" totalDispo="861" unit="PÁR">
-         <detail dispo="861" site="Jeneč"/>
+      <product code="0108031499110" generic="01080314" title="ORTALIS Palm  protiřez. F rukavice - 11" totalDispo="813" unit="PÁR">
+         <detail dispo="813" site="Jeneč"/>
       </product>
-      <product code="0108031499100" generic="01080314" title="ORTALIS Palm  protiřez. F rukavice - 10" totalDispo="1122" unit="PÁR">
-         <detail dispo="1122" site="Jeneč"/>
+      <product code="0108031499100" generic="01080314" title="ORTALIS Palm  protiřez. F rukavice - 10" totalDispo="1121" unit="PÁR">
+         <detail dispo="1121" site="Jeneč"/>
       </product>
-      <product code="0108031499090" generic="01080314" title="ORTALIS Palm  protiřez. F rukavice - 9" totalDispo="1559" unit="PÁR">
-         <detail dispo="1559" site="Jeneč"/>
+      <product code="0108031499090" generic="01080314" title="ORTALIS Palm  protiřez. F rukavice - 9" totalDispo="1558" unit="PÁR">
+         <detail dispo="1558" site="Jeneč"/>
       </product>
-      <product code="0108031499080" generic="01080314" title="ORTALIS Palm  protiřez. F rukavice - 8" totalDispo="1106" unit="PÁR">
-         <detail dispo="1106" site="Jeneč"/>
+      <product code="0108031499080" generic="01080314" title="ORTALIS Palm  protiřez. F rukavice - 8" totalDispo="1070" unit="PÁR">
+         <detail dispo="1070" site="Jeneč"/>
       </product>
       <product code="0108031499070" generic="01080314" title="ORTALIS Palm  protiřez. F rukavice - 7" totalDispo="703" unit="PÁR">
          <detail dispo="703" site="Jeneč"/>
@@ -4533,17 +4533,17 @@
       <product code="0109000399100" generic="01090003" title="SPOONBIL XLruk.jednor.nitril.nepud.24cm" totalDispo="1041" unit="BOX">
          <detail dispo="1041" site="Jeneč"/>
       </product>
-      <product code="0109000399090" generic="01090003" title="SPOONBIL L ruk.jednor.nitril.nepud.24cm" totalDispo="4442" unit="BOX">
-         <detail dispo="4442" site="Jeneč"/>
+      <product code="0109000399090" generic="01090003" title="SPOONBIL L ruk.jednor.nitril.nepud.24cm" totalDispo="4292" unit="BOX">
+         <detail dispo="4292" site="Jeneč"/>
       </product>
-      <product code="0109000399080" generic="01090003" title="SPOONBIL M ruk.jednor.nitril.nepud.24cm" totalDispo="4611" unit="BOX">
-         <detail dispo="4611" site="Jeneč"/>
+      <product code="0109000399080" generic="01090003" title="SPOONBIL M ruk.jednor.nitril.nepud.24cm" totalDispo="4541" unit="BOX">
+         <detail dispo="4541" site="Jeneč"/>
       </product>
       <product code="0109000399070" generic="01090003" title="SPOONBIL S ruk.jednor.nitril.nepud.24cm" totalDispo="717" unit="BOX">
          <detail dispo="717" site="Jeneč"/>
       </product>
-      <product code="0109000499100" generic="01090004" title="RAIL pudrova XL ruk.jednoráz. vinylové" totalDispo="2735" unit="BOX">
-         <detail dispo="2735" site="Jeneč"/>
+      <product code="0109000499100" generic="01090004" title="RAIL pudrova XL ruk.jednoráz. vinylové" totalDispo="2705" unit="BOX">
+         <detail dispo="2705" site="Jeneč"/>
       </product>
       <product code="0109000499090" generic="01090004" title="RAIL pudrovan L ruk.jednoráz. vinylové" totalDispo="5377" unit="BOX">
          <detail dispo="5377" site="Jeneč"/>
@@ -4860,11 +4860,11 @@
       <product code="0109009899090" generic="01090098" title="NA35 nitril.nepudr.rukavice 100ks - 9/L" totalDispo="54" unit="BOX">
          <detail dispo="54" site="Jeneč"/>
       </product>
-      <product code="0109009899080" generic="01090098" title="NA35 nitril.nepudr.rukavice 100ks - 8/M" totalDispo="103" unit="BOX">
-         <detail dispo="103" site="Jeneč"/>
+      <product code="0109009899080" generic="01090098" title="NA35 nitril.nepudr.rukavice 100ks - 8/M" totalDispo="93" unit="BOX">
+         <detail dispo="93" site="Jeneč"/>
       </product>
-      <product code="0109009899070" generic="01090098" title="NA35 nitril.nepudr.rukavice 100ks - 7/S" totalDispo="38" unit="BOX">
-         <detail dispo="38" site="Jeneč"/>
+      <product code="0109009899070" generic="01090098" title="NA35 nitril.nepudr.rukavice 100ks - 7/S" totalDispo="37" unit="BOX">
+         <detail dispo="37" site="Jeneč"/>
       </product>
       <product code="0109009940004" generic="01090099" title="HOLIK rukavice nitril 20ks modrá XL" totalDispo="0" unit="BAL">
          <detail dispo="0" site="Jeneč"/>
@@ -4917,8 +4917,8 @@
       <product code="0110000510110" generic="01100005" title="GREBE rukavice nitril 33 cm zelená 11" totalDispo="30996" unit="PÁR">
          <detail dispo="30996" site="Jeneč"/>
       </product>
-      <product code="0110000510100" generic="01100005" title="GREBE rukavice nitril 33 cm zelená 10" totalDispo="145669" unit="PÁR">
-         <detail dispo="145669" site="Jeneč"/>
+      <product code="0110000510100" generic="01100005" title="GREBE rukavice nitril 33 cm zelená 10" totalDispo="145237" unit="PÁR">
+         <detail dispo="145237" site="Jeneč"/>
       </product>
       <product code="0110000510090" generic="01100005" title="GREBE rukavice nitril 33 cm zelená 9" totalDispo="51460" unit="PÁR">
          <detail dispo="51460" site="Jeneč"/>
@@ -5181,14 +5181,14 @@
       <product code="0110011699100" generic="01100116" title="NIVALIS rukavice PVC - modré - 10" totalDispo="982" unit="PÁR">
          <detail dispo="982" site="Jeneč"/>
       </product>
-      <product code="0110011799100" generic="01100117" title="CASPIA rukavice latex/neopren - 10" totalDispo="89340" unit="PÁR">
-         <detail dispo="89340" site="Jeneč"/>
+      <product code="0110011799100" generic="01100117" title="CASPIA rukavice latex/neopren - 10" totalDispo="88980" unit="PÁR">
+         <detail dispo="88980" site="Jeneč"/>
       </product>
       <product code="0110011799090" generic="01100117" title="CASPIA rukavice latex/neopren - 9" totalDispo="61248" unit="PÁR">
          <detail dispo="61248" site="Jeneč"/>
       </product>
-      <product code="0110011799080" generic="01100117" title="CASPIA rukavice latex/neopren - 8" totalDispo="34585" unit="PÁR">
-         <detail dispo="34585" site="Jeneč"/>
+      <product code="0110011799080" generic="01100117" title="CASPIA rukavice latex/neopren - 8" totalDispo="34513" unit="PÁR">
+         <detail dispo="34513" site="Jeneč"/>
       </product>
       <product code="0110011799070" generic="01100117" title="CASPIA rukavice latex/neopren - 7" totalDispo="6276" unit="PÁR">
          <detail dispo="6276" site="Jeneč"/>
@@ -5595,8 +5595,8 @@
       <product code="0110024299080" generic="01100242" title="Ansell 14-663 Edge rukavice - 8" totalDispo="0" unit="PÁR">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0111000199100" generic="01110001" title="STARLING rukavice pre domácnosť - 10/XL" totalDispo="129985" unit="PÁR">
-         <detail dispo="129985" site="Jeneč"/>
+      <product code="0111000199100" generic="01110001" title="STARLING rukavice pre domácnosť - 10/XL" totalDispo="128665" unit="PÁR">
+         <detail dispo="128665" site="Jeneč"/>
       </product>
       <product code="0111000199090" generic="01110001" title="STARLING rukavice pre domácnosť - 9/L" totalDispo="208860" unit="PÁR">
          <detail dispo="208860" site="Jeneč"/>
@@ -5895,11 +5895,11 @@
       <product code="0113009199110" generic="01130091" title="BONASIA rukavice CUT B PU 15g - 11" totalDispo="23928" unit="PÁR">
          <detail dispo="23928" site="Jeneč"/>
       </product>
-      <product code="0113009199100" generic="01130091" title="BONASIA rukavice CUT B PU 15g - 10" totalDispo="48938" unit="PÁR">
-         <detail dispo="48938" site="Jeneč"/>
+      <product code="0113009199100" generic="01130091" title="BONASIA rukavice CUT B PU 15g - 10" totalDispo="48818" unit="PÁR">
+         <detail dispo="48818" site="Jeneč"/>
       </product>
-      <product code="0113009199090" generic="01130091" title="BONASIA rukavice CUT B PU 15g - 9" totalDispo="46168" unit="PÁR">
-         <detail dispo="46168" site="Jeneč"/>
+      <product code="0113009199090" generic="01130091" title="BONASIA rukavice CUT B PU 15g - 9" totalDispo="45928" unit="PÁR">
+         <detail dispo="45928" site="Jeneč"/>
       </product>
       <product code="0113009199080" generic="01130091" title="BONASIA rukavice CUT B PU 15g - 8" totalDispo="20211" unit="PÁR">
          <detail dispo="20211" site="Jeneč"/>
@@ -6618,8 +6618,8 @@
       <product code="0115008599100" generic="01150085" title="VIKTOR 5-AL 35 cm rukavice - 10" totalDispo="0" unit="PÁR">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0116000199100" generic="01160001" title="OVENBIRD ruk.2vrstvé,prstové,27cm" totalDispo="2412" unit="PÁR">
-         <detail dispo="2412" site="Jeneč"/>
+      <product code="0116000199100" generic="01160001" title="OVENBIRD ruk.2vrstvé,prstové,27cm" totalDispo="2312" unit="PÁR">
+         <detail dispo="2312" site="Jeneč"/>
       </product>
       <product code="0116000199090" generic="01160001" title="OVENBIRD ruk.2vrstvé,prstové,27cm - 9" totalDispo="345" unit="PÁR">
          <detail dispo="345" site="Jeneč"/>
@@ -6663,14 +6663,14 @@
       <product code="0117000199090" generic="01170001" title="ELSEC 2,5 class00 dielektr. ruk. 500 - 9" totalDispo="0" unit="PÁR">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0117000199080" generic="01170001" title="ELSEC 2,5 class00 dielektr. ruk. 500 - 8" totalDispo="55" unit="PÁR">
-         <detail dispo="55" site="Jeneč"/>
+      <product code="0117000199080" generic="01170001" title="ELSEC 2,5 class00 dielektr. ruk. 500 - 8" totalDispo="51" unit="PÁR">
+         <detail dispo="51" site="Jeneč"/>
       </product>
       <product code="0117000299120" generic="01170002" title="ELSEC/12 5 class0 dielektr. rukavice 1kV" totalDispo="0" unit="PÁR">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0117000299110" generic="01170002" title="ELSEC/11 5 class0 dielektr. rukavice 1kV" totalDispo="122" unit="PÁR">
-         <detail dispo="122" site="Jeneč"/>
+      <product code="0117000299110" generic="01170002" title="ELSEC/11 5 class0 dielektr. rukavice 1kV" totalDispo="112" unit="PÁR">
+         <detail dispo="112" site="Jeneč"/>
       </product>
       <product code="0117000299100" generic="01170002" title="ELSEC 5 c/10 class0 dielektr. ruk. 1kV" totalDispo="659" unit="PÁR">
          <detail dispo="659" site="Jeneč"/>
@@ -6711,8 +6711,8 @@
       <product code="0118000299836" generic="01180002" title="POCHARD rukávnik 36 cm" totalDispo="8689" unit="KS">
          <detail dispo="8689" site="Jeneč"/>
       </product>
-      <product code="0118000299825" generic="01180002" title="POCHARD rukávnik 25 cm" totalDispo="838" unit="KS">
-         <detail dispo="838" site="Jeneč"/>
+      <product code="0118000299825" generic="01180002" title="POCHARD rukávnik 25 cm" totalDispo="818" unit="KS">
+         <detail dispo="818" site="Jeneč"/>
       </product>
       <product code="0118000575866" generic="01180005" title="ANSELL  59-416 Safeknit guard 66 cm" totalDispo="134" unit="KS">
          <detail dispo="134" site="Jeneč"/>
@@ -6849,8 +6849,8 @@
       <product code="0119001170110" generic="01190011" title="TURTUR rukavice zimné máč. PVC žltá 11" totalDispo="2225" unit="PÁR">
          <detail dispo="2225" site="Jeneč"/>
       </product>
-      <product code="0119001170100" generic="01190011" title="TURTUR rukavice zimné máč. PVC žltá 10" totalDispo="4504" unit="PÁR">
-         <detail dispo="4504" site="Jeneč"/>
+      <product code="0119001170100" generic="01190011" title="TURTUR rukavice zimné máč. PVC žltá 10" totalDispo="4468" unit="PÁR">
+         <detail dispo="4468" site="Jeneč"/>
       </product>
       <product code="0119001170080" generic="01190011" title="TURTUR rukavice zimné máč. PVC žltá 8" totalDispo="3839" unit="PÁR">
          <detail dispo="3839" site="Jeneč"/>
@@ -8292,11 +8292,11 @@
       <product code="0201052000045" generic="02010520" title="YUWILL MF ESD S1P SRC poltopánka sivá 45" totalDispo="353" unit="PÁR">
          <detail date="2027-02-08" dispo="353" site="Jeneč"/>
       </product>
-      <product code="0201052000044" generic="02010520" title="YUWILL MF ESD S1P SRC poltopánka sivá 44" totalDispo="503" unit="PÁR">
-         <detail date="2027-02-08" dispo="503" site="Jeneč"/>
+      <product code="0201052000044" generic="02010520" title="YUWILL MF ESD S1P SRC poltopánka sivá 44" totalDispo="502" unit="PÁR">
+         <detail date="2027-02-08" dispo="502" site="Jeneč"/>
       </product>
-      <product code="0201052000043" generic="02010520" title="YUWILL MF ESD S1P SRC poltopánka sivá 43" totalDispo="674" unit="PÁR">
-         <detail date="2027-02-08" dispo="674" site="Jeneč"/>
+      <product code="0201052000043" generic="02010520" title="YUWILL MF ESD S1P SRC poltopánka sivá 43" totalDispo="673" unit="PÁR">
+         <detail date="2027-02-08" dispo="673" site="Jeneč"/>
       </product>
       <product code="0201052000042" generic="02010520" title="YUWILL MF ESD S1P SRC poltopánka sivá 42" totalDispo="625" unit="PÁR">
          <detail date="2027-02-08" dispo="625" site="Jeneč"/>
@@ -8601,8 +8601,8 @@
       <product code="0201057400046" generic="02010574" title="GEARGRINT S1 MF SRC poltopánka sivá 46" totalDispo="102" unit="PÁR">
          <detail date="2027-01-28" dispo="102" site="Jeneč"/>
       </product>
-      <product code="0201057400045" generic="02010574" title="GEARGRINT S1 MF SRC poltopánka sivá 45" totalDispo="238" unit="PÁR">
-         <detail date="2027-01-28" dispo="238" site="Jeneč"/>
+      <product code="0201057400045" generic="02010574" title="GEARGRINT S1 MF SRC poltopánka sivá 45" totalDispo="237" unit="PÁR">
+         <detail date="2027-01-28" dispo="237" site="Jeneč"/>
       </product>
       <product code="0201057400044" generic="02010574" title="GEARGRINT S1 MF SRC poltopánka sivá 44" totalDispo="302" unit="PÁR">
          <detail date="2027-01-28" dispo="302" site="Jeneč"/>
@@ -8610,8 +8610,8 @@
       <product code="0201057400043" generic="02010574" title="GEARGRINT S1 MF SRC poltopánka sivá 43" totalDispo="363" unit="PÁR">
          <detail date="2027-01-28" dispo="363" site="Jeneč"/>
       </product>
-      <product code="0201057400042" generic="02010574" title="GEARGRINT S1 MF SRC poltopánka sivá 42" totalDispo="277" unit="PÁR">
-         <detail date="2027-01-28" dispo="277" site="Jeneč"/>
+      <product code="0201057400042" generic="02010574" title="GEARGRINT S1 MF SRC poltopánka sivá 42" totalDispo="276" unit="PÁR">
+         <detail date="2027-01-28" dispo="276" site="Jeneč"/>
       </product>
       <product code="0201057400041" generic="02010574" title="GEARGRINT S1 MF SRC poltopánka sivá 41" totalDispo="235" unit="PÁR">
          <detail date="2027-01-28" dispo="235" site="Jeneč"/>
@@ -8682,14 +8682,14 @@
       <product code="0201057760048" generic="02010577" title="VINDWOOK MF S3S SR poltop. HRO čierna 48" totalDispo="5" unit="PÁR">
          <detail date="2027-02-08" dispo="5" site="Jeneč"/>
       </product>
-      <product code="0201057760047" generic="02010577" title="VINDWOOK MF S3S SR poltop. HRO čierna 47" totalDispo="33" unit="PÁR">
-         <detail date="2027-02-08" dispo="33" site="Jeneč"/>
+      <product code="0201057760047" generic="02010577" title="VINDWOOK MF S3S SR poltop. HRO čierna 47" totalDispo="32" unit="PÁR">
+         <detail date="2027-02-08" dispo="32" site="Jeneč"/>
       </product>
       <product code="0201057760046" generic="02010577" title="VINDWOOK MF S3S SR poltop. HRO čierna 46" totalDispo="81" unit="PÁR">
          <detail date="2027-02-08" dispo="81" site="Jeneč"/>
       </product>
-      <product code="0201057760045" generic="02010577" title="VINDWOOK MF S3S SR poltop. HRO čierna 45" totalDispo="159" unit="PÁR">
-         <detail dispo="159" site="Jeneč"/>
+      <product code="0201057760045" generic="02010577" title="VINDWOOK MF S3S SR poltop. HRO čierna 45" totalDispo="158" unit="PÁR">
+         <detail dispo="158" site="Jeneč"/>
       </product>
       <product code="0201057760044" generic="02010577" title="VINDWOOK MF S3S SR poltop. HRO čierna 44" totalDispo="157" unit="PÁR">
          <detail date="2027-02-08" dispo="157" site="Jeneč"/>
@@ -9888,8 +9888,8 @@
       <product code="0201061560039" generic="02010615" title="HALWILL PRO MF ESD S1PS SR polt.čier.39" totalDispo="151" unit="PÁR">
          <detail date="2027-02-08" dispo="151" site="Jeneč"/>
       </product>
-      <product code="0201061560038" generic="02010615" title="HALWILL PRO MF ESD S1PS SR polt.čier.38" totalDispo="91" unit="PÁR">
-         <detail date="2027-02-08" dispo="91" site="Jeneč"/>
+      <product code="0201061560038" generic="02010615" title="HALWILL PRO MF ESD S1PS SR polt.čier.38" totalDispo="90" unit="PÁR">
+         <detail date="2027-02-08" dispo="90" site="Jeneč"/>
       </product>
       <product code="0201061560037" generic="02010615" title="HALWILL PRO MF ESD S1PS SR polt.čier.37" totalDispo="104" unit="PÁR">
          <detail date="2027-02-08" dispo="104" site="Jeneč"/>
@@ -10854,11 +10854,11 @@
       <product code="0201062960045" generic="02010629" title="ZIP S3S MF SR poltopánka čierna 45" totalDispo="148" unit="PÁR">
          <detail dispo="148" site="Jeneč"/>
       </product>
-      <product code="0201062960044" generic="02010629" title="ZIP S3S MF SR poltopánka čierna 44" totalDispo="244" unit="PÁR">
-         <detail dispo="244" site="Jeneč"/>
+      <product code="0201062960044" generic="02010629" title="ZIP S3S MF SR poltopánka čierna 44" totalDispo="243" unit="PÁR">
+         <detail dispo="243" site="Jeneč"/>
       </product>
-      <product code="0201062960043" generic="02010629" title="ZIP S3S MF SR poltopánka čierna 43" totalDispo="162" unit="PÁR">
-         <detail dispo="162" site="Jeneč"/>
+      <product code="0201062960043" generic="02010629" title="ZIP S3S MF SR poltopánka čierna 43" totalDispo="161" unit="PÁR">
+         <detail dispo="161" site="Jeneč"/>
       </product>
       <product code="0201062960042" generic="02010629" title="ZIP S3S MF SR poltopánka čierna 42" totalDispo="155" unit="PÁR">
          <detail dispo="155" site="Jeneč"/>
@@ -10887,17 +10887,17 @@
       <product code="0201063400046" generic="02010634" title="ZURRUM ECO MF ESD S1PS SR poltop.sivá 46" totalDispo="145" unit="PÁR">
          <detail dispo="145" site="Jeneč"/>
       </product>
-      <product code="0201063400045" generic="02010634" title="ZURRUM ECO MF ESD S1PS SR poltop.sivá 45" totalDispo="124" unit="PÁR">
-         <detail dispo="124" site="Jeneč"/>
+      <product code="0201063400045" generic="02010634" title="ZURRUM ECO MF ESD S1PS SR poltop.sivá 45" totalDispo="119" unit="PÁR">
+         <detail dispo="119" site="Jeneč"/>
       </product>
       <product code="0201063400044" generic="02010634" title="ZURRUM ECO MF ESD S1PS SR poltop.sivá 44" totalDispo="194" unit="PÁR">
          <detail dispo="194" site="Jeneč"/>
       </product>
-      <product code="0201063400043" generic="02010634" title="ZURRUM ECO MF ESD S1PS SR poltop.sivá 43" totalDispo="216" unit="PÁR">
-         <detail dispo="216" site="Jeneč"/>
+      <product code="0201063400043" generic="02010634" title="ZURRUM ECO MF ESD S1PS SR poltop.sivá 43" totalDispo="206" unit="PÁR">
+         <detail dispo="206" site="Jeneč"/>
       </product>
-      <product code="0201063400042" generic="02010634" title="ZURRUM ECO MF ESD S1PS SR poltop.sivá 42" totalDispo="295" unit="PÁR">
-         <detail dispo="295" site="Jeneč"/>
+      <product code="0201063400042" generic="02010634" title="ZURRUM ECO MF ESD S1PS SR poltop.sivá 42" totalDispo="285" unit="PÁR">
+         <detail dispo="285" site="Jeneč"/>
       </product>
       <product code="0201063400041" generic="02010634" title="ZURRUM ECO MF ESD S1PS SR poltop.sivá 41" totalDispo="198" unit="PÁR">
          <detail dispo="198" site="Jeneč"/>
@@ -11292,8 +11292,8 @@
       <product code="0201065100043" generic="02010651" title="SIGN-XR S3S ESD poltopánka sivá 43" totalDispo="530" unit="PÁR">
          <detail dispo="530" site="Jeneč"/>
       </product>
-      <product code="0201065100042" generic="02010651" title="SIGN-XR S3S ESD poltopánka sivá 42" totalDispo="524" unit="PÁR">
-         <detail dispo="524" site="Jeneč"/>
+      <product code="0201065100042" generic="02010651" title="SIGN-XR S3S ESD poltopánka sivá 42" totalDispo="523" unit="PÁR">
+         <detail dispo="523" site="Jeneč"/>
       </product>
       <product code="0201065100041" generic="02010651" title="SIGN-XR S3S ESD poltopánka sivá 41" totalDispo="351" unit="PÁR">
          <detail dispo="351" site="Jeneč"/>
@@ -12945,8 +12945,8 @@
       <product code="0202056460044" generic="02020564" title="STEELER WELDER S3 HRO M SRA členok 44" totalDispo="290" unit="PÁR">
          <detail date="2027-02-11" dispo="290" site="Jeneč"/>
       </product>
-      <product code="0202056460043" generic="02020564" title="STEELER WELDER S3 HRO M SRA členok 43" totalDispo="538" unit="PÁR">
-         <detail date="2027-02-11" dispo="538" site="Jeneč"/>
+      <product code="0202056460043" generic="02020564" title="STEELER WELDER S3 HRO M SRA členok 43" totalDispo="537" unit="PÁR">
+         <detail date="2027-02-11" dispo="537" site="Jeneč"/>
       </product>
       <product code="0202056460042" generic="02020564" title="STEELER WELDER S3 HRO M SRA členok 42" totalDispo="490" unit="PÁR">
          <detail date="2027-02-11" dispo="490" site="Jeneč"/>
@@ -13995,8 +13995,8 @@
       <product code="0202086300045" generic="02020863" title="VADORROS MF ESD S1P SRC členok sivá 45" totalDispo="164" unit="PÁR">
          <detail dispo="164" site="Jeneč"/>
       </product>
-      <product code="0202086300044" generic="02020863" title="VADORROS MF ESD S1P SRC členok sivá 44" totalDispo="313" unit="PÁR">
-         <detail dispo="313" site="Jeneč"/>
+      <product code="0202086300044" generic="02020863" title="VADORROS MF ESD S1P SRC členok sivá 44" totalDispo="303" unit="PÁR">
+         <detail dispo="303" site="Jeneč"/>
       </product>
       <product code="0202086300043" generic="02020863" title="VADORROS MF ESD S1P SRC členok sivá 43" totalDispo="451" unit="PÁR">
          <detail dispo="451" site="Jeneč"/>
@@ -14790,8 +14790,8 @@
       <product code="0202091300044" generic="02020913" title="SIGN-XR S3S ESD SR členok sivá 44" totalDispo="260" unit="PÁR">
          <detail date="2027-01-28" dispo="260" site="Jeneč"/>
       </product>
-      <product code="0202091300043" generic="02020913" title="SIGN-XR S3S ESD SR členok sivá 43" totalDispo="417" unit="PÁR">
-         <detail date="2027-01-28" dispo="417" site="Jeneč"/>
+      <product code="0202091300043" generic="02020913" title="SIGN-XR S3S ESD SR členok sivá 43" totalDispo="416" unit="PÁR">
+         <detail date="2027-01-28" dispo="416" site="Jeneč"/>
       </product>
       <product code="0202091300042" generic="02020913" title="SIGN-XR S3S ESD SR členok sivá 42" totalDispo="484" unit="PÁR">
          <detail date="2027-01-28" dispo="484" site="Jeneč"/>
@@ -16146,8 +16146,8 @@
       <product code="0203016260046" generic="02030162" title="NUOVO TOPOLINO MF S1 SRC sandal čiern 46" totalDispo="174" unit="PÁR">
          <detail dispo="174" site="Jeneč"/>
       </product>
-      <product code="0203016260045" generic="02030162" title="NUOVO TOPOLINO MF S1 SRC sandal čiern 45" totalDispo="430" unit="PÁR">
-         <detail dispo="430" site="Jeneč"/>
+      <product code="0203016260045" generic="02030162" title="NUOVO TOPOLINO MF S1 SRC sandal čiern 45" totalDispo="429" unit="PÁR">
+         <detail dispo="429" site="Jeneč"/>
       </product>
       <product code="0203016260044" generic="02030162" title="NUOVO TOPOLINO MF S1 SRC sandal čiern 44" totalDispo="538" unit="PÁR">
          <detail dispo="538" site="Jeneč"/>
@@ -16155,8 +16155,8 @@
       <product code="0203016260043" generic="02030162" title="NUOVO TOPOLINO MF S1 SRC sandal čiern 43" totalDispo="925" unit="PÁR">
          <detail dispo="925" site="Jeneč"/>
       </product>
-      <product code="0203016260042" generic="02030162" title="NUOVO TOPOLINO MF S1 SRC sandal čiern 42" totalDispo="942" unit="PÁR">
-         <detail dispo="942" site="Jeneč"/>
+      <product code="0203016260042" generic="02030162" title="NUOVO TOPOLINO MF S1 SRC sandal čiern 42" totalDispo="940" unit="PÁR">
+         <detail dispo="940" site="Jeneč"/>
       </product>
       <product code="0203016260041" generic="02030162" title="NUOVO TOPOLINO MF S1 SRC sandal čiern 41" totalDispo="720" unit="PÁR">
          <detail dispo="720" site="Jeneč"/>
@@ -16779,8 +16779,8 @@
       <product code="0204000760050" generic="02040007" title="EUROFORT S5 SRC čižmy 50 čierna" totalDispo="36" unit="PÁR">
          <detail dispo="36" site="Jeneč"/>
       </product>
-      <product code="0204000760049" generic="02040007" title="EUROFORT S5 SRC čižmy 49 čierna" totalDispo="32" unit="PÁR">
-         <detail dispo="32" site="Jeneč"/>
+      <product code="0204000760049" generic="02040007" title="EUROFORT S5 SRC čižmy 49 čierna" totalDispo="31" unit="PÁR">
+         <detail dispo="31" site="Jeneč"/>
       </product>
       <product code="0204000760048" generic="02040007" title="EUROFORT S5 SRC čižmy 48 čierna" totalDispo="39" unit="PÁR">
          <detail dispo="39" site="Jeneč"/>
@@ -16947,8 +16947,8 @@
       <product code="0204001699042" generic="02040016" title="STRALIS S3 SRC poloholeň.obuv 42 -" totalDispo="362" unit="PÁR">
          <detail dispo="362" site="Jeneč"/>
       </product>
-      <product code="0204001699041" generic="02040016" title="STRALIS S3 SRC poloholeň.obuv 41 -" totalDispo="104" unit="PÁR">
-         <detail dispo="104" site="Jeneč"/>
+      <product code="0204001699041" generic="02040016" title="STRALIS S3 SRC poloholeň.obuv 41 -" totalDispo="103" unit="PÁR">
+         <detail dispo="103" site="Jeneč"/>
       </product>
       <product code="0204001699040" generic="02040016" title="STRALIS S3 SRC poloholeň.obuv 40 -" totalDispo="106" unit="PÁR">
          <detail dispo="106" site="Jeneč"/>
@@ -17220,8 +17220,8 @@
       <product code="0204008660044" generic="02040086" title="STEPLITE EasyGrip PU S5 CI SRC 44 čiern" totalDispo="19" unit="PÁR">
          <detail dispo="19" site="Jeneč"/>
       </product>
-      <product code="0204008660043" generic="02040086" title="STEPLITE EasyGrip PU S5 CI SRC 43 čiern" totalDispo="10" unit="PÁR">
-         <detail dispo="10" site="Jeneč"/>
+      <product code="0204008660043" generic="02040086" title="STEPLITE EasyGrip PU S5 CI SRC 43 čiern" totalDispo="8" unit="PÁR">
+         <detail dispo="8" site="Jeneč"/>
       </product>
       <product code="0204008660042" generic="02040086" title="STEPLITE EasyGrip PU S5 CI SRC 42 čiern" totalDispo="10" unit="PÁR">
          <detail dispo="10" site="Jeneč"/>
@@ -17361,8 +17361,8 @@
       <product code="0204010560044" generic="02040105" title="COLDMAX zateplené čižmy 44 čierna" totalDispo="35" unit="PÁR">
          <detail dispo="35" site="Jeneč"/>
       </product>
-      <product code="0204010560042" generic="02040105" title="COLDMAX zateplené čižmy 42 čierna" totalDispo="104" unit="PÁR">
-         <detail dispo="104" site="Jeneč"/>
+      <product code="0204010560042" generic="02040105" title="COLDMAX zateplené čižmy 42 čierna" totalDispo="102" unit="PÁR">
+         <detail dispo="102" site="Jeneč"/>
       </product>
       <product code="0204010560040" generic="02040105" title="COLDMAX zateplené čižmy 40 čierna" totalDispo="38" unit="PÁR">
          <detail dispo="38" site="Jeneč"/>
@@ -17415,8 +17415,8 @@
       <product code="0204010660044" generic="02040106" title="BC SAFETY S5 SRA čižmy 44 čierna" totalDispo="454" unit="PÁR">
          <detail dispo="454" site="Jeneč"/>
       </product>
-      <product code="0204010660043" generic="02040106" title="BC SAFETY S5 SRA čižmy 43 čierna" totalDispo="672" unit="PÁR">
-         <detail dispo="672" site="Jeneč"/>
+      <product code="0204010660043" generic="02040106" title="BC SAFETY S5 SRA čižmy 43 čierna" totalDispo="654" unit="PÁR">
+         <detail dispo="654" site="Jeneč"/>
       </product>
       <product code="0204010660042" generic="02040106" title="BC SAFETY S5 SRA čižmy 42 čierna" totalDispo="537" unit="PÁR">
          <detail dispo="537" site="Jeneč"/>
@@ -17544,8 +17544,8 @@
       <product code="0204013860047" generic="02040138" title="RAVEN XT S3 CI SR SC poloholeň 47 čierna" totalDispo="26" unit="PÁR">
          <detail dispo="26" site="Jeneč"/>
       </product>
-      <product code="0204013860046" generic="02040138" title="RAVEN XT S3 CI SR SC poloholeň 46 čierna" totalDispo="12" unit="PÁR">
-         <detail dispo="12" site="Jeneč"/>
+      <product code="0204013860046" generic="02040138" title="RAVEN XT S3 CI SR SC poloholeň 46 čierna" totalDispo="10" unit="PÁR">
+         <detail dispo="10" site="Jeneč"/>
       </product>
       <product code="0204013860045" generic="02040138" title="RAVEN XT S3 CI SR SC poloholeň 45 čierna" totalDispo="70" unit="PÁR">
          <detail dispo="70" site="Jeneč"/>
@@ -18405,11 +18405,11 @@
       <product code="0206009160045" generic="02060091" title="HYGOSAFE SB ESD SR šľapky čierna 45" totalDispo="68" unit="PÁR">
          <detail dispo="68" site="Jeneč"/>
       </product>
-      <product code="0206009160044" generic="02060091" title="HYGOSAFE SB ESD SR šľapky čierna 44" totalDispo="87" unit="PÁR">
-         <detail dispo="87" site="Jeneč"/>
+      <product code="0206009160044" generic="02060091" title="HYGOSAFE SB ESD SR šľapky čierna 44" totalDispo="84" unit="PÁR">
+         <detail dispo="84" site="Jeneč"/>
       </product>
-      <product code="0206009160043" generic="02060091" title="HYGOSAFE SB ESD SR šľapky čierna 43" totalDispo="130" unit="PÁR">
-         <detail dispo="130" site="Jeneč"/>
+      <product code="0206009160043" generic="02060091" title="HYGOSAFE SB ESD SR šľapky čierna 43" totalDispo="123" unit="PÁR">
+         <detail dispo="123" site="Jeneč"/>
       </product>
       <product code="0206009160042" generic="02060091" title="HYGOSAFE SB ESD SR šľapky čierna 42" totalDispo="125" unit="PÁR">
          <detail dispo="125" site="Jeneč"/>
@@ -18417,8 +18417,8 @@
       <product code="0206009160041" generic="02060091" title="HYGOSAFE SB ESD SR šľapky čierna 41" totalDispo="125" unit="PÁR">
          <detail dispo="125" site="Jeneč"/>
       </product>
-      <product code="0206009160040" generic="02060091" title="HYGOSAFE SB ESD SR šľapky čierna 40" totalDispo="150" unit="PÁR">
-         <detail dispo="150" site="Jeneč"/>
+      <product code="0206009160040" generic="02060091" title="HYGOSAFE SB ESD SR šľapky čierna 40" totalDispo="148" unit="PÁR">
+         <detail dispo="148" site="Jeneč"/>
       </product>
       <product code="0206009160039" generic="02060091" title="HYGOSAFE SB ESD SR šľapky čierna 39" totalDispo="154" unit="PÁR">
          <detail dispo="154" site="Jeneč"/>
@@ -19290,8 +19290,8 @@
       <product code="0301000290004" generic="03010002" title="GORDON bunda HV oranžová XL" totalDispo="1248" unit="KS">
          <detail dispo="1248" site="Jeneč"/>
       </product>
-      <product code="0301000290003" generic="03010002" title="GORDON bunda HV oranžová L" totalDispo="1193" unit="KS">
-         <detail dispo="1193" site="Jeneč"/>
+      <product code="0301000290003" generic="03010002" title="GORDON bunda HV oranžová L" totalDispo="1183" unit="KS">
+         <detail dispo="1183" site="Jeneč"/>
       </product>
       <product code="0301000290002" generic="03010002" title="GORDON bunda HV oranžová M" totalDispo="518" unit="KS">
          <detail dispo="518" site="Jeneč"/>
@@ -19431,8 +19431,8 @@
       <product code="0301002260004" generic="03010022" title="PILOT bunda čierna XL" totalDispo="179" unit="KS">
          <detail dispo="179" site="Jeneč"/>
       </product>
-      <product code="0301002260003" generic="03010022" title="PILOT bunda čierna L" totalDispo="374" unit="KS">
-         <detail dispo="374" site="Jeneč"/>
+      <product code="0301002260003" generic="03010022" title="PILOT bunda čierna L" totalDispo="364" unit="KS">
+         <detail dispo="364" site="Jeneč"/>
       </product>
       <product code="0301002260002" generic="03010022" title="PILOT bunda čierna M" totalDispo="88" unit="KS">
          <detail dispo="88" site="Jeneč"/>
@@ -19446,8 +19446,8 @@
       <product code="0301002240005" generic="03010022" title="PILOT bunda modrá 2XL" totalDispo="12" unit="KS">
          <detail dispo="12" site="Jeneč"/>
       </product>
-      <product code="0301002240004" generic="03010022" title="PILOT bunda modrá XL" totalDispo="114" unit="KS">
-         <detail dispo="114" site="Jeneč"/>
+      <product code="0301002240004" generic="03010022" title="PILOT bunda modrá XL" totalDispo="113" unit="KS">
+         <detail dispo="113" site="Jeneč"/>
       </product>
       <product code="0301002240003" generic="03010022" title="PILOT bunda modrá L" totalDispo="78" unit="KS">
          <detail dispo="78" site="Jeneč"/>
@@ -19992,17 +19992,17 @@
       <product code="0301007172005" generic="03010071" title="CLOVELLY pilot bunda HV žltá/navy 2XL" totalDispo="189" unit="KS">
          <detail dispo="189" site="Jeneč"/>
       </product>
-      <product code="0301007172004" generic="03010071" title="CLOVELLY pilot bunda HV žltá/navy XL" totalDispo="453" unit="KS">
-         <detail dispo="453" site="Jeneč"/>
+      <product code="0301007172004" generic="03010071" title="CLOVELLY pilot bunda HV žltá/navy XL" totalDispo="452" unit="KS">
+         <detail dispo="452" site="Jeneč"/>
       </product>
-      <product code="0301007172003" generic="03010071" title="CLOVELLY pilot bunda HV žltá/navy L" totalDispo="298" unit="KS">
-         <detail dispo="298" site="Jeneč"/>
+      <product code="0301007172003" generic="03010071" title="CLOVELLY pilot bunda HV žltá/navy L" totalDispo="295" unit="KS">
+         <detail dispo="295" site="Jeneč"/>
       </product>
       <product code="0301007172002" generic="03010071" title="CLOVELLY pilot bunda HV žltá/navy M" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0301007172001" generic="03010071" title="CLOVELLY pilot bunda HV žltá/navy S" totalDispo="99" unit="KS">
-         <detail dispo="99" site="Jeneč"/>
+      <product code="0301007172001" generic="03010071" title="CLOVELLY pilot bunda HV žltá/navy S" totalDispo="98" unit="KS">
+         <detail dispo="98" site="Jeneč"/>
       </product>
       <product code="0301007172000" generic="03010071" title="CLOVELLY pilot bunda HV žltá/navy XS" totalDispo="3" unit="KS">
          <detail dispo="3" site="Jeneč"/>
@@ -20013,26 +20013,26 @@
       <product code="0301007170007" generic="03010071" title="CLOVELLY pilot bunda HV žltá 4XL" totalDispo="163" unit="KS">
          <detail dispo="163" site="Jeneč"/>
       </product>
-      <product code="0301007170006" generic="03010071" title="CLOVELLY pilot bunda HV žltá 3XL" totalDispo="294" unit="KS">
-         <detail dispo="294" site="Jeneč"/>
+      <product code="0301007170006" generic="03010071" title="CLOVELLY pilot bunda HV žltá 3XL" totalDispo="291" unit="KS">
+         <detail dispo="291" site="Jeneč"/>
       </product>
-      <product code="0301007170005" generic="03010071" title="CLOVELLY pilot bunda HV žltá 2XL" totalDispo="793" unit="KS">
-         <detail dispo="793" site="Jeneč"/>
+      <product code="0301007170005" generic="03010071" title="CLOVELLY pilot bunda HV žltá 2XL" totalDispo="787" unit="KS">
+         <detail dispo="787" site="Jeneč"/>
       </product>
-      <product code="0301007170004" generic="03010071" title="CLOVELLY pilot bunda HV žltá XL" totalDispo="1316" unit="KS">
-         <detail dispo="1316" site="Jeneč"/>
+      <product code="0301007170004" generic="03010071" title="CLOVELLY pilot bunda HV žltá XL" totalDispo="1290" unit="KS">
+         <detail dispo="1290" site="Jeneč"/>
       </product>
-      <product code="0301007170003" generic="03010071" title="CLOVELLY pilot bunda HV žltá L" totalDispo="1895" unit="KS">
-         <detail dispo="1895" site="Jeneč"/>
+      <product code="0301007170003" generic="03010071" title="CLOVELLY pilot bunda HV žltá L" totalDispo="1881" unit="KS">
+         <detail dispo="1881" site="Jeneč"/>
       </product>
-      <product code="0301007170002" generic="03010071" title="CLOVELLY pilot bunda HV žltá M" totalDispo="1079" unit="KS">
-         <detail dispo="1079" site="Jeneč"/>
+      <product code="0301007170002" generic="03010071" title="CLOVELLY pilot bunda HV žltá M" totalDispo="1067" unit="KS">
+         <detail dispo="1067" site="Jeneč"/>
       </product>
-      <product code="0301007170001" generic="03010071" title="CLOVELLY pilot bunda HV žltá S" totalDispo="429" unit="KS">
-         <detail dispo="429" site="Jeneč"/>
+      <product code="0301007170001" generic="03010071" title="CLOVELLY pilot bunda HV žltá S" totalDispo="428" unit="KS">
+         <detail dispo="428" site="Jeneč"/>
       </product>
-      <product code="0301007170000" generic="03010071" title="CLOVELLY pilot bunda HV žltá XS" totalDispo="168" unit="KS">
-         <detail dispo="168" site="Jeneč"/>
+      <product code="0301007170000" generic="03010071" title="CLOVELLY pilot bunda HV žltá XS" totalDispo="165" unit="KS">
+         <detail dispo="165" site="Jeneč"/>
       </product>
       <product code="0301007398007" generic="03010073" title="SEFTON bunda žltá/oranžová 4XL" totalDispo="4" unit="KS">
          <detail dispo="4" site="Jeneč"/>
@@ -20070,11 +20070,11 @@
       <product code="0301007396003" generic="03010073" title="SEFTON bunda HV oranžová L" totalDispo="204" unit="KS">
          <detail dispo="204" site="Jeneč"/>
       </product>
-      <product code="0301007396002" generic="03010073" title="SEFTON bunda HV oranžová M" totalDispo="138" unit="KS">
-         <detail dispo="138" site="Jeneč"/>
+      <product code="0301007396002" generic="03010073" title="SEFTON bunda HV oranžová M" totalDispo="136" unit="KS">
+         <detail dispo="136" site="Jeneč"/>
       </product>
-      <product code="0301007396001" generic="03010073" title="SEFTON bunda HV oranžová S" totalDispo="97" unit="KS">
-         <detail dispo="97" site="Jeneč"/>
+      <product code="0301007396001" generic="03010073" title="SEFTON bunda HV oranžová S" totalDispo="95" unit="KS">
+         <detail dispo="95" site="Jeneč"/>
       </product>
       <product code="0301007396000" generic="03010073" title="SEFTON bunda HV oranžová XS" totalDispo="41" unit="KS">
          <detail dispo="41" site="Jeneč"/>
@@ -20112,17 +20112,17 @@
       <product code="0301007390005" generic="03010073" title="SEFTON bunda HV oranžová/navy XXL" totalDispo="116" unit="KS">
          <detail dispo="116" site="Jeneč"/>
       </product>
-      <product code="0301007390004" generic="03010073" title="SEFTON bunda HV oranžová/navy XL" totalDispo="390" unit="KS">
-         <detail dispo="390" site="Jeneč"/>
+      <product code="0301007390004" generic="03010073" title="SEFTON bunda HV oranžová/navy XL" totalDispo="385" unit="KS">
+         <detail dispo="385" site="Jeneč"/>
       </product>
-      <product code="0301007390003" generic="03010073" title="SEFTON bunda HV oranžová/navy L" totalDispo="502" unit="KS">
-         <detail dispo="502" site="Jeneč"/>
+      <product code="0301007390003" generic="03010073" title="SEFTON bunda HV oranžová/navy L" totalDispo="491" unit="KS">
+         <detail dispo="491" site="Jeneč"/>
       </product>
-      <product code="0301007390002" generic="03010073" title="SEFTON bunda HV oranžová/navy M" totalDispo="163" unit="KS">
-         <detail dispo="163" site="Jeneč"/>
+      <product code="0301007390002" generic="03010073" title="SEFTON bunda HV oranžová/navy M" totalDispo="150" unit="KS">
+         <detail dispo="150" site="Jeneč"/>
       </product>
-      <product code="0301007390001" generic="03010073" title="SEFTON bunda HV oranžová/navy S" totalDispo="25" unit="KS">
-         <detail dispo="25" site="Jeneč"/>
+      <product code="0301007390001" generic="03010073" title="SEFTON bunda HV oranžová/navy S" totalDispo="19" unit="KS">
+         <detail dispo="19" site="Jeneč"/>
       </product>
       <product code="0301007390000" generic="03010073" title="SEFTON bunda HV oranžová/navy XS" totalDispo="35" unit="KS">
          <detail dispo="35" site="Jeneč"/>
@@ -20163,8 +20163,8 @@
       <product code="0301007379002" generic="03010073" title="SEFTON bunda HV žltá M" totalDispo="298" unit="KS">
          <detail dispo="298" site="Jeneč"/>
       </product>
-      <product code="0301007379001" generic="03010073" title="SEFTON bunda HV žltá S" totalDispo="107" unit="KS">
-         <detail dispo="107" site="Jeneč"/>
+      <product code="0301007379001" generic="03010073" title="SEFTON bunda HV žltá S" totalDispo="106" unit="KS">
+         <detail dispo="106" site="Jeneč"/>
       </product>
       <product code="0301007379000" generic="03010073" title="SEFTON bunda HV žltá XS" totalDispo="52" unit="KS">
          <detail dispo="52" site="Jeneč"/>
@@ -20181,14 +20181,14 @@
       <product code="0301007370005" generic="03010073" title="SEFTON bunda HV žltá/navy XXL" totalDispo="10" unit="KS">
          <detail dispo="10" site="Jeneč"/>
       </product>
-      <product code="0301007370004" generic="03010073" title="SEFTON bunda HV žltá/navy XL" totalDispo="148" unit="KS">
-         <detail dispo="148" site="Jeneč"/>
+      <product code="0301007370004" generic="03010073" title="SEFTON bunda HV žltá/navy XL" totalDispo="146" unit="KS">
+         <detail dispo="146" site="Jeneč"/>
       </product>
-      <product code="0301007370003" generic="03010073" title="SEFTON bunda HV žltá/navy L" totalDispo="881" unit="KS">
-         <detail dispo="881" site="Jeneč"/>
+      <product code="0301007370003" generic="03010073" title="SEFTON bunda HV žltá/navy L" totalDispo="878" unit="KS">
+         <detail dispo="878" site="Jeneč"/>
       </product>
-      <product code="0301007370002" generic="03010073" title="SEFTON bunda HV žltá/navy M" totalDispo="1214" unit="KS">
-         <detail dispo="1214" site="Jeneč"/>
+      <product code="0301007370002" generic="03010073" title="SEFTON bunda HV žltá/navy M" totalDispo="1212" unit="KS">
+         <detail dispo="1212" site="Jeneč"/>
       </product>
       <product code="0301007370001" generic="03010073" title="SEFTON bunda HV žltá/navy S" totalDispo="385" unit="KS">
          <detail dispo="385" site="Jeneč"/>
@@ -20226,17 +20226,17 @@
       <product code="0301007341005" generic="03010073" title="SEFTON bunda navy 2XL" totalDispo="217" unit="KS">
          <detail dispo="217" site="Jeneč"/>
       </product>
-      <product code="0301007341004" generic="03010073" title="SEFTON bunda navy XL" totalDispo="562" unit="KS">
-         <detail dispo="562" site="Jeneč"/>
+      <product code="0301007341004" generic="03010073" title="SEFTON bunda navy XL" totalDispo="532" unit="KS">
+         <detail dispo="532" site="Jeneč"/>
       </product>
-      <product code="0301007341003" generic="03010073" title="SEFTON bunda navy L" totalDispo="563" unit="KS">
-         <detail dispo="563" site="Jeneč"/>
+      <product code="0301007341003" generic="03010073" title="SEFTON bunda navy L" totalDispo="533" unit="KS">
+         <detail dispo="533" site="Jeneč"/>
       </product>
       <product code="0301007341002" generic="03010073" title="SEFTON bunda navy M" totalDispo="656" unit="KS">
          <detail dispo="656" site="Jeneč"/>
       </product>
-      <product code="0301007341001" generic="03010073" title="SEFTON bunda navy S" totalDispo="384" unit="KS">
-         <detail dispo="384" site="Jeneč"/>
+      <product code="0301007341001" generic="03010073" title="SEFTON bunda navy S" totalDispo="374" unit="KS">
+         <detail dispo="374" site="Jeneč"/>
       </product>
       <product code="0301007341000" generic="03010073" title="SEFTON bunda navy XS" totalDispo="146" unit="KS">
          <detail dispo="146" site="Jeneč"/>
@@ -24426,8 +24426,8 @@
       <product code="0301057680005" generic="03010576" title="DAYBORO softshell bunda biela XXL" totalDispo="159" unit="KS">
          <detail dispo="159" site="Jeneč"/>
       </product>
-      <product code="0301057680004" generic="03010576" title="DAYBORO softshell bunda biela XL" totalDispo="202" unit="KS">
-         <detail dispo="202" site="Jeneč"/>
+      <product code="0301057680004" generic="03010576" title="DAYBORO softshell bunda biela XL" totalDispo="192" unit="KS">
+         <detail dispo="192" site="Jeneč"/>
       </product>
       <product code="0301057680003" generic="03010576" title="DAYBORO softshell bunda biela L" totalDispo="178" unit="KS">
          <detail dispo="178" site="Jeneč"/>
@@ -24468,8 +24468,8 @@
       <product code="0301057660005" generic="03010576" title="DAYBORO softshell bunda čierna XXL" totalDispo="828" unit="KS">
          <detail dispo="828" site="Jeneč"/>
       </product>
-      <product code="0301057660004" generic="03010576" title="DAYBORO softshell bunda čierna XL" totalDispo="1381" unit="KS">
-         <detail dispo="1381" site="Jeneč"/>
+      <product code="0301057660004" generic="03010576" title="DAYBORO softshell bunda čierna XL" totalDispo="1371" unit="KS">
+         <detail dispo="1371" site="Jeneč"/>
       </product>
       <product code="0301057660003" generic="03010576" title="DAYBORO softshell bunda čierna L" totalDispo="1537" unit="KS">
          <detail dispo="1537" site="Jeneč"/>
@@ -24513,8 +24513,8 @@
       <product code="0301057641004" generic="03010576" title="DAYBORO softshell bunda navy XL" totalDispo="391" unit="KS">
          <detail dispo="391" site="Jeneč"/>
       </product>
-      <product code="0301057641003" generic="03010576" title="DAYBORO softshell bunda navy L" totalDispo="540" unit="KS">
-         <detail dispo="540" site="Jeneč"/>
+      <product code="0301057641003" generic="03010576" title="DAYBORO softshell bunda navy L" totalDispo="538" unit="KS">
+         <detail dispo="538" site="Jeneč"/>
       </product>
       <product code="0301057641002" generic="03010576" title="DAYBORO softshell bunda navy M" totalDispo="499" unit="KS">
          <detail dispo="499" site="Jeneč"/>
@@ -24669,8 +24669,8 @@
       <product code="0301058260003" generic="03010582" title="HUYER SOFTSHELL bunda čierna L" totalDispo="447" unit="KS">
          <detail dispo="447" site="Jeneč"/>
       </product>
-      <product code="0301058260002" generic="03010582" title="HUYER SOFTSHELL bunda čierna M" totalDispo="608" unit="KS">
-         <detail dispo="608" site="Jeneč"/>
+      <product code="0301058260002" generic="03010582" title="HUYER SOFTSHELL bunda čierna M" totalDispo="607" unit="KS">
+         <detail dispo="607" site="Jeneč"/>
       </product>
       <product code="0301058260001" generic="03010582" title="HUYER SOFTSHELL bunda čierna S" totalDispo="247" unit="KS">
          <detail dispo="247" site="Jeneč"/>
@@ -24774,8 +24774,8 @@
       <product code="0301058200003" generic="03010582" title="HUYER SOFTSHELL bunda sivá L" totalDispo="720" unit="KS">
          <detail dispo="720" site="Jeneč"/>
       </product>
-      <product code="0301058200002" generic="03010582" title="HUYER SOFTSHELL bunda sivá M" totalDispo="482" unit="KS">
-         <detail dispo="482" site="Jeneč"/>
+      <product code="0301058200002" generic="03010582" title="HUYER SOFTSHELL bunda sivá M" totalDispo="481" unit="KS">
+         <detail dispo="481" site="Jeneč"/>
       </product>
       <product code="0301058200001" generic="03010582" title="HUYER SOFTSHELL bunda sivá S" totalDispo="127" unit="KS">
          <detail dispo="127" site="Jeneč"/>
@@ -24879,11 +24879,11 @@
       <product code="0301059272005" generic="03010592" title="GRANADA HV SOFTSH.bunda žltá/navy XXL" totalDispo="159" unit="KS">
          <detail dispo="159" site="Jeneč"/>
       </product>
-      <product code="0301059272004" generic="03010592" title="GRANADA HV SOFTSH.bunda žltá/navy XL" totalDispo="228" unit="KS">
-         <detail dispo="228" site="Jeneč"/>
+      <product code="0301059272004" generic="03010592" title="GRANADA HV SOFTSH.bunda žltá/navy XL" totalDispo="226" unit="KS">
+         <detail dispo="226" site="Jeneč"/>
       </product>
-      <product code="0301059272003" generic="03010592" title="GRANADA HV SOFTSH.bunda žltá/navy L" totalDispo="197" unit="KS">
-         <detail dispo="197" site="Jeneč"/>
+      <product code="0301059272003" generic="03010592" title="GRANADA HV SOFTSH.bunda žltá/navy L" totalDispo="196" unit="KS">
+         <detail dispo="196" site="Jeneč"/>
       </product>
       <product code="0301059272002" generic="03010592" title="GRANADA HV SOFTSH.bunda žltá/navy M" totalDispo="25" unit="KS">
          <detail dispo="25" site="Jeneč"/>
@@ -24897,8 +24897,8 @@
       <product code="03010593A2005" generic="03010593" title="EMERTON PLUS softshell bunda antra XXL" totalDispo="106" unit="KS">
          <detail dispo="106" site="Jeneč"/>
       </product>
-      <product code="03010593A2004" generic="03010593" title="EMERTON PLUS softshell bunda antra XL" totalDispo="95" unit="KS">
-         <detail dispo="95" site="Jeneč"/>
+      <product code="03010593A2004" generic="03010593" title="EMERTON PLUS softshell bunda antra XL" totalDispo="93" unit="KS">
+         <detail dispo="93" site="Jeneč"/>
       </product>
       <product code="03010593A2001" generic="03010593" title="EMERTON PLUS softshell bunda antra S" totalDispo="48" unit="KS">
          <detail dispo="48" site="Jeneč"/>
@@ -24933,11 +24933,11 @@
       <product code="0301059580005" generic="03010595" title="CHITRA softshell bunda biela XXL" totalDispo="314" unit="KS">
          <detail dispo="314" site="Jeneč"/>
       </product>
-      <product code="0301059580004" generic="03010595" title="CHITRA softshell bunda biela XL" totalDispo="114" unit="KS">
-         <detail dispo="114" site="Jeneč"/>
+      <product code="0301059580004" generic="03010595" title="CHITRA softshell bunda biela XL" totalDispo="104" unit="KS">
+         <detail dispo="104" site="Jeneč"/>
       </product>
-      <product code="0301059580003" generic="03010595" title="CHITRA softshell bunda biela L" totalDispo="189" unit="KS">
-         <detail dispo="189" site="Jeneč"/>
+      <product code="0301059580003" generic="03010595" title="CHITRA softshell bunda biela L" totalDispo="179" unit="KS">
+         <detail dispo="179" site="Jeneč"/>
       </product>
       <product code="0301059580002" generic="03010595" title="CHITRA softshell bunda biela M" totalDispo="276" unit="KS">
          <detail dispo="276" site="Jeneč"/>
@@ -25131,14 +25131,14 @@
       <product code="0301059861006" generic="03010598" title="NEURUM SOFTSHELL bunda antracit 3XL" totalDispo="81" unit="KS">
          <detail date="2027-01-08" dispo="81" site="Jeneč"/>
       </product>
-      <product code="0301059861005" generic="03010598" title="NEURUM SOFTSHELL bunda antracit XXL" totalDispo="222" unit="KS">
-         <detail date="2027-01-08" dispo="222" site="Jeneč"/>
+      <product code="0301059861005" generic="03010598" title="NEURUM SOFTSHELL bunda antracit XXL" totalDispo="217" unit="KS">
+         <detail date="2027-01-08" dispo="217" site="Jeneč"/>
       </product>
       <product code="0301059861004" generic="03010598" title="NEURUM SOFTSHELL bunda antracit XL" totalDispo="109" unit="KS">
          <detail date="2027-01-08" dispo="109" site="Jeneč"/>
       </product>
-      <product code="0301059861003" generic="03010598" title="NEURUM SOFTSHELL bunda antracit L" totalDispo="153" unit="KS">
-         <detail date="2027-01-08" dispo="153" site="Jeneč"/>
+      <product code="0301059861003" generic="03010598" title="NEURUM SOFTSHELL bunda antracit L" totalDispo="143" unit="KS">
+         <detail date="2027-01-08" dispo="143" site="Jeneč"/>
       </product>
       <product code="0301059861002" generic="03010598" title="NEURUM SOFTSHELL bunda antracit M" totalDispo="34" unit="KS">
          <detail date="2027-01-08" dispo="34" site="Jeneč"/>
@@ -25209,8 +25209,8 @@
       <product code="0301066180007" generic="03010661" title="MAX NEO LIGHT bunda biela 4XL" totalDispo="8" unit="KS">
          <detail dispo="8" site="Jeneč"/>
       </product>
-      <product code="0301066180005" generic="03010661" title="MAX NEO LIGHT bunda biela XXL" totalDispo="128" unit="KS">
-         <detail dispo="128" site="Jeneč"/>
+      <product code="0301066180005" generic="03010661" title="MAX NEO LIGHT bunda biela XXL" totalDispo="124" unit="KS">
+         <detail dispo="124" site="Jeneč"/>
       </product>
       <product code="0301066180004" generic="03010661" title="MAX NEO LIGHT bunda biela XL" totalDispo="72" unit="KS">
          <detail dispo="72" site="Jeneč"/>
@@ -25644,8 +25644,8 @@
       <product code="03010717G3003" generic="03010717" title="EMERTON STR fleece bunda sivá/oranžová L" totalDispo="675" unit="KS">
          <detail dispo="675" site="Jeneč"/>
       </product>
-      <product code="03010717G3002" generic="03010717" title="EMERTON STR fleece bunda sivá/oranžová M" totalDispo="547" unit="KS">
-         <detail dispo="547" site="Jeneč"/>
+      <product code="03010717G3002" generic="03010717" title="EMERTON STR fleece bunda sivá/oranžová M" totalDispo="546" unit="KS">
+         <detail dispo="546" site="Jeneč"/>
       </product>
       <product code="03010717G3001" generic="03010717" title="EMERTON STR fleece bunda sivá/oranžová S" totalDispo="275" unit="KS">
          <detail dispo="275" site="Jeneč"/>
@@ -27351,11 +27351,11 @@
       <product code="0302016765054" generic="03020167" title="FF CARL BE-01-003 nohavice černá/červ 54" totalDispo="1608" unit="KS">
          <detail dispo="1608" site="Jeneč"/>
       </product>
-      <product code="0302016765052" generic="03020167" title="FF CARL BE-01-003 nohavice černá/červ 52" totalDispo="1779" unit="KS">
-         <detail dispo="1779" site="Jeneč"/>
+      <product code="0302016765052" generic="03020167" title="FF CARL BE-01-003 nohavice černá/červ 52" totalDispo="1777" unit="KS">
+         <detail dispo="1777" site="Jeneč"/>
       </product>
-      <product code="0302016765050" generic="03020167" title="FF CARL BE-01-003 nohavice černá/červ 50" totalDispo="978" unit="KS">
-         <detail dispo="978" site="Jeneč"/>
+      <product code="0302016765050" generic="03020167" title="FF CARL BE-01-003 nohavice černá/červ 50" totalDispo="976" unit="KS">
+         <detail dispo="976" site="Jeneč"/>
       </product>
       <product code="0302016765048" generic="03020167" title="FF CARL BE-01-003 nohavice černá/červ 48" totalDispo="444" unit="KS">
          <detail dispo="444" site="Jeneč"/>
@@ -27444,11 +27444,11 @@
       <product code="0302016700052" generic="03020167" title="FF CARL BE-01-003 nohavice sivá 52" totalDispo="2185" unit="KS">
          <detail date="2027-02-04" dispo="2185" site="Jeneč"/>
       </product>
-      <product code="0302016700050" generic="03020167" title="FF CARL BE-01-003 nohavice sivá 50" totalDispo="1967" unit="KS">
-         <detail date="2027-02-04" dispo="1967" site="Jeneč"/>
+      <product code="0302016700050" generic="03020167" title="FF CARL BE-01-003 nohavice sivá 50" totalDispo="1962" unit="KS">
+         <detail date="2027-02-04" dispo="1962" site="Jeneč"/>
       </product>
-      <product code="0302016700048" generic="03020167" title="FF CARL BE-01-003 nohavice sivá 48" totalDispo="925" unit="KS">
-         <detail date="2027-02-04" dispo="925" site="Jeneč"/>
+      <product code="0302016700048" generic="03020167" title="FF CARL BE-01-003 nohavice sivá 48" totalDispo="922" unit="KS">
+         <detail date="2027-02-04" dispo="922" site="Jeneč"/>
       </product>
       <product code="0302016700046" generic="03020167" title="FF CARL BE-01-003 nohavice sivá 46" totalDispo="352" unit="KS">
          <detail date="2027-02-04" dispo="352" site="Jeneč"/>
@@ -27501,14 +27501,14 @@
       <product code="0302016886054" generic="03020168" title="FF CARL BE-01-004 náp.noh. biela/sivá 54" totalDispo="237" unit="KS">
          <detail dispo="237" site="Jeneč"/>
       </product>
-      <product code="0302016886052" generic="03020168" title="FF CARL BE-01-004 náp.noh. biela/sivá 52" totalDispo="169" unit="KS">
-         <detail dispo="169" site="Jeneč"/>
+      <product code="0302016886052" generic="03020168" title="FF CARL BE-01-004 náp.noh. biela/sivá 52" totalDispo="168" unit="KS">
+         <detail dispo="168" site="Jeneč"/>
       </product>
-      <product code="0302016886050" generic="03020168" title="FF CARL BE-01-004 náp.noh. biela/sivá 50" totalDispo="84" unit="KS">
-         <detail dispo="84" site="Jeneč"/>
+      <product code="0302016886050" generic="03020168" title="FF CARL BE-01-004 náp.noh. biela/sivá 50" totalDispo="82" unit="KS">
+         <detail dispo="82" site="Jeneč"/>
       </product>
-      <product code="0302016886048" generic="03020168" title="FF CARL BE-01-004 náp.noh. biela/sivá 48" totalDispo="116" unit="KS">
-         <detail dispo="116" site="Jeneč"/>
+      <product code="0302016886048" generic="03020168" title="FF CARL BE-01-004 náp.noh. biela/sivá 48" totalDispo="114" unit="KS">
+         <detail dispo="114" site="Jeneč"/>
       </product>
       <product code="0302016886046" generic="03020168" title="FF CARL BE-01-004 náp.noh. biela/sivá 46" totalDispo="18" unit="KS">
          <detail dispo="18" site="Jeneč"/>
@@ -29481,17 +29481,17 @@
       <product code="0302038382058" generic="03020383" title="KEILOR FP STRETCH nohavice bežová 58" totalDispo="75" unit="KS">
          <detail dispo="75" site="Jeneč"/>
       </product>
-      <product code="0302038382056" generic="03020383" title="KEILOR FP STRETCH nohavice bežová 56" totalDispo="81" unit="KS">
-         <detail dispo="81" site="Jeneč"/>
+      <product code="0302038382056" generic="03020383" title="KEILOR FP STRETCH nohavice bežová 56" totalDispo="80" unit="KS">
+         <detail dispo="80" site="Jeneč"/>
       </product>
       <product code="0302038382054" generic="03020383" title="KEILOR FP STRETCH nohavice bežová 54" totalDispo="133" unit="KS">
          <detail dispo="133" site="Jeneč"/>
       </product>
-      <product code="0302038382052" generic="03020383" title="KEILOR FP STRETCH nohavice bežová 52" totalDispo="274" unit="KS">
-         <detail dispo="274" site="Jeneč"/>
+      <product code="0302038382052" generic="03020383" title="KEILOR FP STRETCH nohavice bežová 52" totalDispo="272" unit="KS">
+         <detail dispo="272" site="Jeneč"/>
       </product>
-      <product code="0302038382050" generic="03020383" title="KEILOR FP STRETCH nohavice bežová 50" totalDispo="205" unit="KS">
-         <detail dispo="205" site="Jeneč"/>
+      <product code="0302038382050" generic="03020383" title="KEILOR FP STRETCH nohavice bežová 50" totalDispo="200" unit="KS">
+         <detail dispo="200" site="Jeneč"/>
       </product>
       <product code="0302038382048" generic="03020383" title="KEILOR FP STRETCH nohavice bežová 48" totalDispo="156" unit="KS">
          <detail dispo="156" site="Jeneč"/>
@@ -29505,20 +29505,20 @@
       <product code="0302038360060" generic="03020383" title="KEILOR FP STRETCH nohavice čierna 60" totalDispo="32" unit="KS">
          <detail dispo="32" site="Jeneč"/>
       </product>
-      <product code="0302038360058" generic="03020383" title="KEILOR FP STRETCH nohavice čierna 58" totalDispo="98" unit="KS">
-         <detail dispo="98" site="Jeneč"/>
+      <product code="0302038360058" generic="03020383" title="KEILOR FP STRETCH nohavice čierna 58" totalDispo="97" unit="KS">
+         <detail dispo="97" site="Jeneč"/>
       </product>
       <product code="0302038360056" generic="03020383" title="KEILOR FP STRETCH nohavice čierna 56" totalDispo="144" unit="KS">
          <detail dispo="144" site="Jeneč"/>
       </product>
-      <product code="0302038360054" generic="03020383" title="KEILOR FP STRETCH nohavice čierna 54" totalDispo="448" unit="KS">
-         <detail dispo="448" site="Jeneč"/>
+      <product code="0302038360054" generic="03020383" title="KEILOR FP STRETCH nohavice čierna 54" totalDispo="446" unit="KS">
+         <detail dispo="446" site="Jeneč"/>
       </product>
       <product code="0302038360052" generic="03020383" title="KEILOR FP STRETCH nohavice čierna 52" totalDispo="405" unit="KS">
          <detail dispo="405" site="Jeneč"/>
       </product>
-      <product code="0302038360050" generic="03020383" title="KEILOR FP STRETCH nohavice čierna 50" totalDispo="251" unit="KS">
-         <detail dispo="251" site="Jeneč"/>
+      <product code="0302038360050" generic="03020383" title="KEILOR FP STRETCH nohavice čierna 50" totalDispo="246" unit="KS">
+         <detail dispo="246" site="Jeneč"/>
       </product>
       <product code="0302038360048" generic="03020383" title="KEILOR FP STRETCH nohavice čierna 48" totalDispo="401" unit="KS">
          <detail dispo="401" site="Jeneč"/>
@@ -29556,8 +29556,8 @@
       <product code="0302038341056" generic="03020383" title="KEILOR FP STRETCH nohavice navy 56" totalDispo="103" unit="KS">
          <detail dispo="103" site="Jeneč"/>
       </product>
-      <product code="0302038341054" generic="03020383" title="KEILOR FP STRETCH nohavice navy 54" totalDispo="175" unit="KS">
-         <detail dispo="175" site="Jeneč"/>
+      <product code="0302038341054" generic="03020383" title="KEILOR FP STRETCH nohavice navy 54" totalDispo="173" unit="KS">
+         <detail dispo="173" site="Jeneč"/>
       </product>
       <product code="0302038341052" generic="03020383" title="KEILOR FP STRETCH nohavice navy 52" totalDispo="139" unit="KS">
          <detail dispo="139" site="Jeneč"/>
@@ -29565,8 +29565,8 @@
       <product code="0302038341050" generic="03020383" title="KEILOR FP STRETCH nohavice navy 50" totalDispo="169" unit="KS">
          <detail dispo="169" site="Jeneč"/>
       </product>
-      <product code="0302038341048" generic="03020383" title="KEILOR FP STRETCH nohavice navy 48" totalDispo="213" unit="KS">
-         <detail dispo="213" site="Jeneč"/>
+      <product code="0302038341048" generic="03020383" title="KEILOR FP STRETCH nohavice navy 48" totalDispo="211" unit="KS">
+         <detail dispo="211" site="Jeneč"/>
       </product>
       <product code="0302038341046" generic="03020383" title="KEILOR FP STRETCH nohavice navy 46" totalDispo="84" unit="KS">
          <detail dispo="84" site="Jeneč"/>
@@ -29607,20 +29607,20 @@
       <product code="0302038314058" generic="03020383" title="KEILOR FP STRETCH nohavice olivová 58" totalDispo="151" unit="KS">
          <detail dispo="151" site="Jeneč"/>
       </product>
-      <product code="0302038314056" generic="03020383" title="KEILOR FP STRETCH nohavice olivová 56" totalDispo="150" unit="KS">
-         <detail dispo="150" site="Jeneč"/>
+      <product code="0302038314056" generic="03020383" title="KEILOR FP STRETCH nohavice olivová 56" totalDispo="148" unit="KS">
+         <detail dispo="148" site="Jeneč"/>
       </product>
       <product code="0302038314054" generic="03020383" title="KEILOR FP STRETCH nohavice olivová 54" totalDispo="355" unit="KS">
          <detail dispo="355" site="Jeneč"/>
       </product>
-      <product code="0302038314052" generic="03020383" title="KEILOR FP STRETCH nohavice olivová 52" totalDispo="253" unit="KS">
-         <detail dispo="253" site="Jeneč"/>
+      <product code="0302038314052" generic="03020383" title="KEILOR FP STRETCH nohavice olivová 52" totalDispo="248" unit="KS">
+         <detail dispo="248" site="Jeneč"/>
       </product>
       <product code="0302038314050" generic="03020383" title="KEILOR FP STRETCH nohavice olivová 50" totalDispo="288" unit="KS">
          <detail dispo="288" site="Jeneč"/>
       </product>
-      <product code="0302038314048" generic="03020383" title="KEILOR FP STRETCH nohavice olivová 48" totalDispo="290" unit="KS">
-         <detail dispo="290" site="Jeneč"/>
+      <product code="0302038314048" generic="03020383" title="KEILOR FP STRETCH nohavice olivová 48" totalDispo="280" unit="KS">
+         <detail dispo="280" site="Jeneč"/>
       </product>
       <product code="0302038314046" generic="03020383" title="KEILOR FP STRETCH nohavice olivová 46" totalDispo="177" unit="KS">
          <detail dispo="177" site="Jeneč"/>
@@ -29637,14 +29637,14 @@
       <product code="0302038300056" generic="03020383" title="KEILOR FP STRETCH nohavice sivá 56" totalDispo="208" unit="KS">
          <detail dispo="208" site="Jeneč"/>
       </product>
-      <product code="0302038300054" generic="03020383" title="KEILOR FP STRETCH nohavice sivá 54" totalDispo="216" unit="KS">
-         <detail date="2027-01-27" dispo="216" site="Jeneč"/>
+      <product code="0302038300054" generic="03020383" title="KEILOR FP STRETCH nohavice sivá 54" totalDispo="206" unit="KS">
+         <detail date="2027-01-27" dispo="206" site="Jeneč"/>
       </product>
-      <product code="0302038300052" generic="03020383" title="KEILOR FP STRETCH nohavice sivá 52" totalDispo="123" unit="KS">
-         <detail date="2027-01-27" dispo="123" site="Jeneč"/>
+      <product code="0302038300052" generic="03020383" title="KEILOR FP STRETCH nohavice sivá 52" totalDispo="113" unit="KS">
+         <detail date="2027-01-27" dispo="113" site="Jeneč"/>
       </product>
-      <product code="0302038300050" generic="03020383" title="KEILOR FP STRETCH nohavice sivá 50" totalDispo="85" unit="KS">
-         <detail date="2027-01-27" dispo="85" site="Jeneč"/>
+      <product code="0302038300050" generic="03020383" title="KEILOR FP STRETCH nohavice sivá 50" totalDispo="75" unit="KS">
+         <detail date="2027-01-27" dispo="75" site="Jeneč"/>
       </product>
       <product code="0302038300048" generic="03020383" title="KEILOR FP STRETCH nohavice sivá 48" totalDispo="159" unit="KS">
          <detail date="2027-01-27" dispo="159" site="Jeneč"/>
@@ -29988,8 +29988,8 @@
       <product code="0302039541056" generic="03020395" title="DAYBORO 3/4 nohavice navy 56" totalDispo="150" unit="KS">
          <detail dispo="150" site="Jeneč"/>
       </product>
-      <product code="0302039541054" generic="03020395" title="DAYBORO 3/4 nohavice navy 54" totalDispo="128" unit="KS">
-         <detail dispo="128" site="Jeneč"/>
+      <product code="0302039541054" generic="03020395" title="DAYBORO 3/4 nohavice navy 54" totalDispo="127" unit="KS">
+         <detail dispo="127" site="Jeneč"/>
       </product>
       <product code="0302039541052" generic="03020395" title="DAYBORO 3/4 nohavice navy 52" totalDispo="212" unit="KS">
          <detail dispo="212" site="Jeneč"/>
@@ -30069,8 +30069,8 @@
       <product code="0302039680048" generic="03020396" title="DAYBORO nohavice biela 48" totalDispo="870" unit="KS">
          <detail dispo="870" site="Jeneč"/>
       </product>
-      <product code="0302039680046" generic="03020396" title="DAYBORO nohavice biela 46" totalDispo="252" unit="KS">
-         <detail dispo="252" site="Jeneč"/>
+      <product code="0302039680046" generic="03020396" title="DAYBORO nohavice biela 46" totalDispo="251" unit="KS">
+         <detail dispo="251" site="Jeneč"/>
       </product>
       <product code="0302039680044" generic="03020396" title="DAYBORO nohavice biela 44" totalDispo="45" unit="KS">
          <detail dispo="45" site="Jeneč"/>
@@ -30138,8 +30138,8 @@
       <product code="0302039661050" generic="03020396" title="DAYBORO nohavice antracit 50" totalDispo="2549" unit="KS">
          <detail date="2027-01-27" dispo="2549" site="Jeneč"/>
       </product>
-      <product code="0302039661048" generic="03020396" title="DAYBORO nohavice antracit 48" totalDispo="2340" unit="KS">
-         <detail date="2027-01-27" dispo="2340" site="Jeneč"/>
+      <product code="0302039661048" generic="03020396" title="DAYBORO nohavice antracit 48" totalDispo="2330" unit="KS">
+         <detail date="2027-01-27" dispo="2330" site="Jeneč"/>
       </product>
       <product code="0302039661046" generic="03020396" title="DAYBORO nohavice antracit 46" totalDispo="649" unit="KS">
          <detail date="2027-01-27" dispo="649" site="Jeneč"/>
@@ -30180,14 +30180,14 @@
       <product code="0302039660048" generic="03020396" title="DAYBORO nohavice čierna 48" totalDispo="2967" unit="KS">
          <detail date="2027-02-21" dispo="2967" site="Jeneč"/>
       </product>
-      <product code="0302039660046" generic="03020396" title="DAYBORO nohavice čierna 46" totalDispo="1237" unit="KS">
-         <detail date="2027-02-21" dispo="1237" site="Jeneč"/>
+      <product code="0302039660046" generic="03020396" title="DAYBORO nohavice čierna 46" totalDispo="1232" unit="KS">
+         <detail date="2027-02-21" dispo="1232" site="Jeneč"/>
       </product>
-      <product code="0302039660044" generic="03020396" title="DAYBORO nohavice čierna 44" totalDispo="573" unit="KS">
-         <detail date="2027-02-21" dispo="573" site="Jeneč"/>
+      <product code="0302039660044" generic="03020396" title="DAYBORO nohavice čierna 44" totalDispo="572" unit="KS">
+         <detail date="2027-02-21" dispo="572" site="Jeneč"/>
       </product>
-      <product code="0302039660042" generic="03020396" title="DAYBORO nohavice čierna 42" totalDispo="306" unit="KS">
-         <detail date="2027-02-21" dispo="306" site="Jeneč"/>
+      <product code="0302039660042" generic="03020396" title="DAYBORO nohavice čierna 42" totalDispo="305" unit="KS">
+         <detail date="2027-02-21" dispo="305" site="Jeneč"/>
       </product>
       <product code="0302039660040" generic="03020396" title="DAYBORO nohavice čierna 40" totalDispo="287" unit="KS">
          <detail dispo="287" site="Jeneč"/>
@@ -30252,11 +30252,11 @@
       <product code="0302039641052" generic="03020396" title="DAYBORO nohavice navy 52" totalDispo="2937" unit="KS">
          <detail date="2027-02-04" dispo="2937" site="Jeneč"/>
       </product>
-      <product code="0302039641050" generic="03020396" title="DAYBORO nohavice navy 50" totalDispo="2382" unit="KS">
-         <detail date="2027-02-04" dispo="2382" site="Jeneč"/>
+      <product code="0302039641050" generic="03020396" title="DAYBORO nohavice navy 50" totalDispo="2372" unit="KS">
+         <detail date="2027-02-04" dispo="2372" site="Jeneč"/>
       </product>
-      <product code="0302039641048" generic="03020396" title="DAYBORO nohavice navy 48" totalDispo="1723" unit="KS">
-         <detail date="2027-02-04" dispo="1723" site="Jeneč"/>
+      <product code="0302039641048" generic="03020396" title="DAYBORO nohavice navy 48" totalDispo="1718" unit="KS">
+         <detail date="2027-02-04" dispo="1718" site="Jeneč"/>
       </product>
       <product code="0302039641046" generic="03020396" title="DAYBORO nohavice navy 46" totalDispo="501" unit="KS">
          <detail date="2027-02-04" dispo="501" site="Jeneč"/>
@@ -30414,11 +30414,11 @@
       <product code="0302039760054" generic="03020397" title="DAYBORO náprs.nohavice čierna 54" totalDispo="526" unit="KS">
          <detail date="2027-02-21" dispo="526" site="Jeneč"/>
       </product>
-      <product code="0302039760052" generic="03020397" title="DAYBORO náprs.nohavice čierna 52" totalDispo="655" unit="KS">
-         <detail date="2027-02-21" dispo="655" site="Jeneč"/>
+      <product code="0302039760052" generic="03020397" title="DAYBORO náprs.nohavice čierna 52" totalDispo="651" unit="KS">
+         <detail date="2027-02-21" dispo="651" site="Jeneč"/>
       </product>
-      <product code="0302039760050" generic="03020397" title="DAYBORO náprs.nohavice čierna 50" totalDispo="395" unit="KS">
-         <detail date="2027-02-21" dispo="395" site="Jeneč"/>
+      <product code="0302039760050" generic="03020397" title="DAYBORO náprs.nohavice čierna 50" totalDispo="393" unit="KS">
+         <detail date="2027-02-21" dispo="393" site="Jeneč"/>
       </product>
       <product code="0302039760048" generic="03020397" title="DAYBORO náprs.nohavice čierna 48" totalDispo="289" unit="KS">
          <detail date="2027-02-21" dispo="289" site="Jeneč"/>
@@ -30564,8 +30564,8 @@
       <product code="0302040280058" generic="03020402" title="CREMORNE nohavice biela 58" totalDispo="43" unit="KS">
          <detail dispo="43" site="Jeneč"/>
       </product>
-      <product code="0302040280056" generic="03020402" title="CREMORNE nohavice biela 56" totalDispo="57" unit="KS">
-         <detail dispo="57" site="Jeneč"/>
+      <product code="0302040280056" generic="03020402" title="CREMORNE nohavice biela 56" totalDispo="52" unit="KS">
+         <detail dispo="52" site="Jeneč"/>
       </product>
       <product code="0302040280054" generic="03020402" title="CREMORNE nohavice biela 54" totalDispo="167" unit="KS">
          <detail dispo="167" site="Jeneč"/>
@@ -30576,8 +30576,8 @@
       <product code="0302040280050" generic="03020402" title="CREMORNE nohavice biela 50" totalDispo="259" unit="KS">
          <detail dispo="259" site="Jeneč"/>
       </product>
-      <product code="0302040280048" generic="03020402" title="CREMORNE nohavice biela 48" totalDispo="194" unit="KS">
-         <detail dispo="194" site="Jeneč"/>
+      <product code="0302040280048" generic="03020402" title="CREMORNE nohavice biela 48" totalDispo="184" unit="KS">
+         <detail dispo="184" site="Jeneč"/>
       </product>
       <product code="0302040280046" generic="03020402" title="CREMORNE nohavice biela 46" totalDispo="201" unit="KS">
          <detail dispo="201" site="Jeneč"/>
@@ -30741,17 +30741,17 @@
       <product code="0302040380058" generic="03020403" title="CREMORNE náprs.nohavice biela 58" totalDispo="91" unit="KS">
          <detail dispo="91" site="Jeneč"/>
       </product>
-      <product code="0302040380056" generic="03020403" title="CREMORNE náprs.nohavice biela 56" totalDispo="98" unit="KS">
-         <detail dispo="98" site="Jeneč"/>
+      <product code="0302040380056" generic="03020403" title="CREMORNE náprs.nohavice biela 56" totalDispo="95" unit="KS">
+         <detail dispo="95" site="Jeneč"/>
       </product>
-      <product code="0302040380054" generic="03020403" title="CREMORNE náprs.nohavice biela 54" totalDispo="247" unit="KS">
-         <detail dispo="247" site="Jeneč"/>
+      <product code="0302040380054" generic="03020403" title="CREMORNE náprs.nohavice biela 54" totalDispo="244" unit="KS">
+         <detail dispo="244" site="Jeneč"/>
       </product>
-      <product code="0302040380052" generic="03020403" title="CREMORNE náprs.nohavice biela 52" totalDispo="295" unit="KS">
-         <detail dispo="295" site="Jeneč"/>
+      <product code="0302040380052" generic="03020403" title="CREMORNE náprs.nohavice biela 52" totalDispo="292" unit="KS">
+         <detail dispo="292" site="Jeneč"/>
       </product>
-      <product code="0302040380050" generic="03020403" title="CREMORNE náprs.nohavice biela 50" totalDispo="158" unit="KS">
-         <detail dispo="158" site="Jeneč"/>
+      <product code="0302040380050" generic="03020403" title="CREMORNE náprs.nohavice biela 50" totalDispo="153" unit="KS">
+         <detail dispo="153" site="Jeneč"/>
       </product>
       <product code="0302040380048" generic="03020403" title="CREMORNE náprs.nohavice biela 48" totalDispo="232" unit="KS">
          <detail dispo="232" site="Jeneč"/>
@@ -32025,20 +32025,20 @@
       <product code="0303008079001" generic="03030080" title="RAUFAR vesta HV žltá S" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0303008296007" generic="03030082" title="LYNX PLUS vesta HV oranžová 4XL" totalDispo="170" unit="KS">
-         <detail dispo="170" site="Jeneč"/>
+      <product code="0303008296007" generic="03030082" title="LYNX PLUS vesta HV oranžová 4XL" totalDispo="70" unit="KS">
+         <detail dispo="70" site="Jeneč"/>
       </product>
-      <product code="0303008296006" generic="03030082" title="LYNX PLUS vesta HV oranžová 3XL" totalDispo="98" unit="KS">
-         <detail dispo="98" site="Jeneč"/>
+      <product code="0303008296006" generic="03030082" title="LYNX PLUS vesta HV oranžová 3XL" totalDispo="0" unit="KS">
+         <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0303008296005" generic="03030082" title="LYNX PLUS vesta HV oranžová XXL" totalDispo="1660" unit="KS">
-         <detail dispo="1660" site="Jeneč"/>
+      <product code="0303008296005" generic="03030082" title="LYNX PLUS vesta HV oranžová XXL" totalDispo="1260" unit="KS">
+         <detail dispo="1260" site="Jeneč"/>
       </product>
-      <product code="0303008296004" generic="03030082" title="LYNX PLUS vesta HV oranžová XL" totalDispo="3779" unit="KS">
-         <detail dispo="3779" site="Jeneč"/>
+      <product code="0303008296004" generic="03030082" title="LYNX PLUS vesta HV oranžová XL" totalDispo="3574" unit="KS">
+         <detail dispo="3574" site="Jeneč"/>
       </product>
-      <product code="0303008296003" generic="03030082" title="LYNX PLUS vesta HV oranžová L" totalDispo="3389" unit="KS">
-         <detail dispo="3389" site="Jeneč"/>
+      <product code="0303008296003" generic="03030082" title="LYNX PLUS vesta HV oranžová L" totalDispo="3384" unit="KS">
+         <detail dispo="3384" site="Jeneč"/>
       </product>
       <product code="0303008296002" generic="03030082" title="LYNX PLUS vesta HV oranžová M" totalDispo="2037" unit="KS">
          <detail dispo="2037" site="Jeneč"/>
@@ -32772,14 +32772,14 @@
       <product code="0303016561006" generic="03030165" title="MAX NEO vesta antracit 3XL" totalDispo="48" unit="KS">
          <detail dispo="48" site="Jeneč"/>
       </product>
-      <product code="0303016561005" generic="03030165" title="MAX NEO vesta antracit XXL" totalDispo="95" unit="KS">
-         <detail dispo="95" site="Jeneč"/>
+      <product code="0303016561005" generic="03030165" title="MAX NEO vesta antracit XXL" totalDispo="93" unit="KS">
+         <detail dispo="93" site="Jeneč"/>
       </product>
-      <product code="0303016561004" generic="03030165" title="MAX NEO vesta antracit XL" totalDispo="185" unit="KS">
-         <detail dispo="185" site="Jeneč"/>
+      <product code="0303016561004" generic="03030165" title="MAX NEO vesta antracit XL" totalDispo="183" unit="KS">
+         <detail dispo="183" site="Jeneč"/>
       </product>
-      <product code="0303016561003" generic="03030165" title="MAX NEO vesta antracit L" totalDispo="199" unit="KS">
-         <detail dispo="199" site="Jeneč"/>
+      <product code="0303016561003" generic="03030165" title="MAX NEO vesta antracit L" totalDispo="194" unit="KS">
+         <detail dispo="194" site="Jeneč"/>
       </product>
       <product code="0303016561002" generic="03030165" title="MAX NEO vesta antracit M" totalDispo="112" unit="KS">
          <detail dispo="112" site="Jeneč"/>
@@ -32868,8 +32868,8 @@
       <product code="03030166C1005" generic="03030166" title="MAX VIVO vesta čierna/oranžová XXL" totalDispo="133" unit="KS">
          <detail dispo="133" site="Jeneč"/>
       </product>
-      <product code="03030166C1004" generic="03030166" title="MAX VIVO vesta čierna/oranžová XL" totalDispo="83" unit="KS">
-         <detail dispo="83" site="Jeneč"/>
+      <product code="03030166C1004" generic="03030166" title="MAX VIVO vesta čierna/oranžová XL" totalDispo="82" unit="KS">
+         <detail dispo="82" site="Jeneč"/>
       </product>
       <product code="03030166C1003" generic="03030166" title="MAX VIVO vesta čierna/oranžová L" totalDispo="26" unit="KS">
          <detail dispo="26" site="Jeneč"/>
@@ -34119,8 +34119,8 @@
       <product code="0304004620007" generic="03040046" title="TEESTA tričko červená 4XL" totalDispo="778" unit="KS">
          <detail dispo="778" site="Jeneč"/>
       </product>
-      <product code="0304004620006" generic="03040046" title="TEESTA tričko červená 3XL" totalDispo="1791" unit="KS">
-         <detail dispo="1791" site="Jeneč"/>
+      <product code="0304004620006" generic="03040046" title="TEESTA tričko červená 3XL" totalDispo="1771" unit="KS">
+         <detail dispo="1771" site="Jeneč"/>
       </product>
       <product code="0304004620005" generic="03040046" title="TEESTA tričko červená XXL" totalDispo="5021" unit="KS">
          <detail dispo="5021" site="Jeneč"/>
@@ -34248,8 +34248,8 @@
       <product code="0304004600006" generic="03040046" title="TEESTA tričko sivá 3XL" totalDispo="1936" unit="KS">
          <detail date="2027-02-03" dispo="1936" site="Jeneč"/>
       </product>
-      <product code="0304004600005" generic="03040046" title="TEESTA tričko sivá XXL" totalDispo="4716" unit="KS">
-         <detail date="2027-02-03" dispo="4716" site="Jeneč"/>
+      <product code="0304004600005" generic="03040046" title="TEESTA tričko sivá XXL" totalDispo="4706" unit="KS">
+         <detail date="2027-02-03" dispo="4706" site="Jeneč"/>
       </product>
       <product code="0304004600004" generic="03040046" title="TEESTA tričko sivá XL" totalDispo="9144" unit="KS">
          <detail dispo="9144" site="Jeneč"/>
@@ -35625,8 +35625,8 @@
       <product code="0304014261003" generic="03040142" title="NEURUM tričko antracit L" totalDispo="414" unit="KS">
          <detail dispo="414" site="Jeneč"/>
       </product>
-      <product code="0304014261002" generic="03040142" title="NEURUM tričko antracit M" totalDispo="214" unit="KS">
-         <detail dispo="214" site="Jeneč"/>
+      <product code="0304014261002" generic="03040142" title="NEURUM tričko antracit M" totalDispo="213" unit="KS">
+         <detail dispo="213" site="Jeneč"/>
       </product>
       <product code="0304014261001" generic="03040142" title="NEURUM tričko antracit S" totalDispo="89" unit="KS">
          <detail dispo="89" site="Jeneč"/>
@@ -36732,20 +36732,20 @@
       <product code="0305005480000" generic="03050054" title="BANAR polokošeľa biela XS" totalDispo="100" unit="KS">
          <detail dispo="100" site="Jeneč"/>
       </product>
-      <product code="0305005460006" generic="03050054" title="BANAR polokošeľa čierna 3XL" totalDispo="67" unit="KS">
-         <detail date="2027-01-25" dispo="67" site="Jeneč"/>
+      <product code="0305005460006" generic="03050054" title="BANAR polokošeľa čierna 3XL" totalDispo="65" unit="KS">
+         <detail date="2027-01-25" dispo="65" site="Jeneč"/>
       </product>
       <product code="0305005460005" generic="03050054" title="BANAR polokošeľa čierna XXL" totalDispo="102" unit="KS">
          <detail date="2027-01-25" dispo="102" site="Jeneč"/>
       </product>
-      <product code="0305005460004" generic="03050054" title="BANAR polokošeľa čierna XL" totalDispo="156" unit="KS">
-         <detail date="2027-01-25" dispo="156" site="Jeneč"/>
+      <product code="0305005460004" generic="03050054" title="BANAR polokošeľa čierna XL" totalDispo="151" unit="KS">
+         <detail date="2027-01-25" dispo="151" site="Jeneč"/>
       </product>
-      <product code="0305005460003" generic="03050054" title="BANAR polokošeľa čierna L" totalDispo="86" unit="KS">
-         <detail date="2027-01-25" dispo="86" site="Jeneč"/>
+      <product code="0305005460003" generic="03050054" title="BANAR polokošeľa čierna L" totalDispo="82" unit="KS">
+         <detail date="2027-01-25" dispo="82" site="Jeneč"/>
       </product>
-      <product code="0305005460002" generic="03050054" title="BANAR polokošeľa čierna M" totalDispo="78" unit="KS">
-         <detail date="2027-01-25" dispo="78" site="Jeneč"/>
+      <product code="0305005460002" generic="03050054" title="BANAR polokošeľa čierna M" totalDispo="73" unit="KS">
+         <detail date="2027-01-25" dispo="73" site="Jeneč"/>
       </product>
       <product code="0305005460001" generic="03050054" title="BANAR polokošeľa čierna S" totalDispo="133" unit="KS">
          <detail dispo="133" site="Jeneč"/>
@@ -36882,8 +36882,8 @@
       <product code="0306000180005" generic="03060001" title="TOURS mikina biela 2XL" totalDispo="141" unit="KS">
          <detail dispo="141" site="Jeneč"/>
       </product>
-      <product code="0306000180004" generic="03060001" title="TOURS mikina biela XL" totalDispo="71" unit="KS">
-         <detail dispo="71" site="Jeneč"/>
+      <product code="0306000180004" generic="03060001" title="TOURS mikina biela XL" totalDispo="66" unit="KS">
+         <detail dispo="66" site="Jeneč"/>
       </product>
       <product code="0306000180003" generic="03060001" title="TOURS mikina biela L" totalDispo="140" unit="KS">
          <detail dispo="140" site="Jeneč"/>
@@ -37035,23 +37035,23 @@
       <product code="0306001660001" generic="03060016" title="NAGAR mikina s kapucňou čierna S" totalDispo="171" unit="KS">
          <detail dispo="171" site="Jeneč"/>
       </product>
-      <product code="0306001650006" generic="03060016" title="NAGAR mikina s kapucňou royal modrá 3XL" totalDispo="60" unit="KS">
-         <detail dispo="60" site="Jeneč"/>
+      <product code="0306001650006" generic="03060016" title="NAGAR mikina s kapucňou royal modrá 3XL" totalDispo="59" unit="KS">
+         <detail dispo="59" site="Jeneč"/>
       </product>
       <product code="0306001650005" generic="03060016" title="NAGAR mikina s kapucňou royal modrá XXL" totalDispo="157" unit="KS">
          <detail dispo="157" site="Jeneč"/>
       </product>
-      <product code="0306001650004" generic="03060016" title="NAGAR mikina s kapucňou royal modrá XL" totalDispo="256" unit="KS">
-         <detail dispo="256" site="Jeneč"/>
+      <product code="0306001650004" generic="03060016" title="NAGAR mikina s kapucňou royal modrá XL" totalDispo="253" unit="KS">
+         <detail dispo="253" site="Jeneč"/>
       </product>
-      <product code="0306001650003" generic="03060016" title="NAGAR mikina s kapucňou royal modrá L" totalDispo="319" unit="KS">
-         <detail dispo="319" site="Jeneč"/>
+      <product code="0306001650003" generic="03060016" title="NAGAR mikina s kapucňou royal modrá L" totalDispo="311" unit="KS">
+         <detail dispo="311" site="Jeneč"/>
       </product>
-      <product code="0306001650002" generic="03060016" title="NAGAR mikina s kapucňou royal modrá M" totalDispo="233" unit="KS">
-         <detail dispo="233" site="Jeneč"/>
+      <product code="0306001650002" generic="03060016" title="NAGAR mikina s kapucňou royal modrá M" totalDispo="229" unit="KS">
+         <detail dispo="229" site="Jeneč"/>
       </product>
-      <product code="0306001650001" generic="03060016" title="NAGAR mikina s kapucňou royal modrá S" totalDispo="61" unit="KS">
-         <detail dispo="61" site="Jeneč"/>
+      <product code="0306001650001" generic="03060016" title="NAGAR mikina s kapucňou royal modrá S" totalDispo="58" unit="KS">
+         <detail dispo="58" site="Jeneč"/>
       </product>
       <product code="0306001641006" generic="03060016" title="NAGAR mikina s kapucňou navy 3XL" totalDispo="34" unit="KS">
          <detail dispo="34" site="Jeneč"/>
@@ -37464,14 +37464,14 @@
       <product code="0306007460006" generic="03060074" title="DAYBORO mikina s kapucňou čierna 3XL" totalDispo="136" unit="KS">
          <detail date="2027-01-28" dispo="136" site="Jeneč"/>
       </product>
-      <product code="0306007460005" generic="03060074" title="DAYBORO mikina s kapucňou čierna XXL" totalDispo="331" unit="KS">
-         <detail date="2027-01-28" dispo="331" site="Jeneč"/>
+      <product code="0306007460005" generic="03060074" title="DAYBORO mikina s kapucňou čierna XXL" totalDispo="329" unit="KS">
+         <detail date="2027-01-28" dispo="329" site="Jeneč"/>
       </product>
-      <product code="0306007460004" generic="03060074" title="DAYBORO mikina s kapucňou čierna XL" totalDispo="728" unit="KS">
-         <detail date="2027-01-28" dispo="728" site="Jeneč"/>
+      <product code="0306007460004" generic="03060074" title="DAYBORO mikina s kapucňou čierna XL" totalDispo="723" unit="KS">
+         <detail date="2027-01-28" dispo="723" site="Jeneč"/>
       </product>
-      <product code="0306007460003" generic="03060074" title="DAYBORO mikina s kapucňou čierna L" totalDispo="563" unit="KS">
-         <detail date="2027-01-28" dispo="563" site="Jeneč"/>
+      <product code="0306007460003" generic="03060074" title="DAYBORO mikina s kapucňou čierna L" totalDispo="558" unit="KS">
+         <detail date="2027-01-28" dispo="558" site="Jeneč"/>
       </product>
       <product code="0306007460002" generic="03060074" title="DAYBORO mikina s kapucňou čierna M" totalDispo="221" unit="KS">
          <detail date="2027-01-28" dispo="221" site="Jeneč"/>
@@ -37506,11 +37506,11 @@
       <product code="0306007441006" generic="03060074" title="DAYBORO mikina s kapucňou navy 3XL" totalDispo="47" unit="KS">
          <detail date="2027-01-28" dispo="47" site="Jeneč"/>
       </product>
-      <product code="0306007441005" generic="03060074" title="DAYBORO mikina s kapucňou navy XXL" totalDispo="150" unit="KS">
-         <detail date="2027-01-28" dispo="150" site="Jeneč"/>
+      <product code="0306007441005" generic="03060074" title="DAYBORO mikina s kapucňou navy XXL" totalDispo="149" unit="KS">
+         <detail date="2027-01-28" dispo="149" site="Jeneč"/>
       </product>
-      <product code="0306007441004" generic="03060074" title="DAYBORO mikina s kapucňou navy XL" totalDispo="324" unit="KS">
-         <detail date="2027-01-28" dispo="324" site="Jeneč"/>
+      <product code="0306007441004" generic="03060074" title="DAYBORO mikina s kapucňou navy XL" totalDispo="323" unit="KS">
+         <detail date="2027-01-28" dispo="323" site="Jeneč"/>
       </product>
       <product code="0306007441003" generic="03060074" title="DAYBORO mikina s kapucňou navy L" totalDispo="344" unit="KS">
          <detail date="2027-01-28" dispo="344" site="Jeneč"/>
@@ -37845,17 +37845,17 @@
       <product code="0306016480006" generic="03060164" title="MAX ECO STR mikina biela 3XL" totalDispo="118" unit="KS">
          <detail dispo="118" site="Jeneč"/>
       </product>
-      <product code="0306016480005" generic="03060164" title="MAX ECO STR mikina biela XXL" totalDispo="266" unit="KS">
-         <detail dispo="266" site="Jeneč"/>
+      <product code="0306016480005" generic="03060164" title="MAX ECO STR mikina biela XXL" totalDispo="256" unit="KS">
+         <detail dispo="256" site="Jeneč"/>
       </product>
-      <product code="0306016480004" generic="03060164" title="MAX ECO STR mikina biela XL" totalDispo="378" unit="KS">
-         <detail dispo="378" site="Jeneč"/>
+      <product code="0306016480004" generic="03060164" title="MAX ECO STR mikina biela XL" totalDispo="368" unit="KS">
+         <detail dispo="368" site="Jeneč"/>
       </product>
-      <product code="0306016480003" generic="03060164" title="MAX ECO STR mikina biela L" totalDispo="395" unit="KS">
-         <detail dispo="395" site="Jeneč"/>
+      <product code="0306016480003" generic="03060164" title="MAX ECO STR mikina biela L" totalDispo="385" unit="KS">
+         <detail dispo="385" site="Jeneč"/>
       </product>
-      <product code="0306016480002" generic="03060164" title="MAX ECO STR mikina biela M" totalDispo="248" unit="KS">
-         <detail dispo="248" site="Jeneč"/>
+      <product code="0306016480002" generic="03060164" title="MAX ECO STR mikina biela M" totalDispo="238" unit="KS">
+         <detail dispo="238" site="Jeneč"/>
       </product>
       <product code="0306016480001" generic="03060164" title="MAX ECO STR mikina biela S" totalDispo="73" unit="KS">
          <detail dispo="73" site="Jeneč"/>
@@ -38415,11 +38415,11 @@
       <product code="0309002060005" generic="03090020" title="LOVELL tričko dlhý rukáv čierna 2XL/3XL" totalDispo="0" unit="KS">
          <detail date="2027-01-28" dispo="0" site="Jeneč"/>
       </product>
-      <product code="0309002060003" generic="03090020" title="LOVELL tričko dlhý rukáv čierna L/XL" totalDispo="584" unit="KS">
-         <detail date="2027-01-28" dispo="584" site="Jeneč"/>
+      <product code="0309002060003" generic="03090020" title="LOVELL tričko dlhý rukáv čierna L/XL" totalDispo="564" unit="KS">
+         <detail date="2027-01-28" dispo="564" site="Jeneč"/>
       </product>
-      <product code="0309002060001" generic="03090020" title="LOVELL tričko dlhý rukáv čierna S/M" totalDispo="180" unit="KS">
-         <detail date="2027-01-28" dispo="180" site="Jeneč"/>
+      <product code="0309002060001" generic="03090020" title="LOVELL tričko dlhý rukáv čierna S/M" totalDispo="170" unit="KS">
+         <detail date="2027-01-28" dispo="170" site="Jeneč"/>
       </product>
       <product code="0309002160014" generic="03090021" title="OS ABILD spodky dlhé čierna XL/XXL" totalDispo="117" unit="KS">
          <detail dispo="117" site="Jeneč"/>
@@ -39738,8 +39738,8 @@
       <product code="0311004341005" generic="03110043" title="SIRET plášť navy XXL" totalDispo="261" unit="KS">
          <detail dispo="261" site="Jeneč"/>
       </product>
-      <product code="0311004341004" generic="03110043" title="SIRET plášť navy XL" totalDispo="522" unit="KS">
-         <detail dispo="522" site="Jeneč"/>
+      <product code="0311004341004" generic="03110043" title="SIRET plášť navy XL" totalDispo="521" unit="KS">
+         <detail dispo="521" site="Jeneč"/>
       </product>
       <product code="0311004341003" generic="03110043" title="SIRET plášť navy L" totalDispo="397" unit="KS">
          <detail dispo="397" site="Jeneč"/>
@@ -40263,8 +40263,8 @@
       <product code="0312000770005" generic="03120007" title="HYDRA oblek do dažďa PVC žltý 2XL" totalDispo="143" unit="SET">
          <detail dispo="143" site="Jeneč"/>
       </product>
-      <product code="0312000770004" generic="03120007" title="HYDRA oblek do dažďa PVC žltý XL" totalDispo="300" unit="SET">
-         <detail dispo="300" site="Jeneč"/>
+      <product code="0312000770004" generic="03120007" title="HYDRA oblek do dažďa PVC žltý XL" totalDispo="240" unit="SET">
+         <detail dispo="240" site="Jeneč"/>
       </product>
       <product code="0312000770003" generic="03120007" title="HYDRA oblek do dažďa PVC žltý L" totalDispo="464" unit="SET">
          <detail dispo="464" site="Jeneč"/>
@@ -40314,8 +40314,8 @@
       <product code="0312003060003" generic="03120030" title="SIRET PU SET čierna L" totalDispo="29" unit="SET">
          <detail dispo="29" site="Jeneč"/>
       </product>
-      <product code="0312003060002" generic="03120030" title="SIRET PU SET čierna M" totalDispo="36" unit="SET">
-         <detail dispo="36" site="Jeneč"/>
+      <product code="0312003060002" generic="03120030" title="SIRET PU SET čierna M" totalDispo="26" unit="SET">
+         <detail dispo="26" site="Jeneč"/>
       </product>
       <product code="0312003060001" generic="03120030" title="SIRET PU SET čierna S" totalDispo="124" unit="SET">
          <detail dispo="124" site="Jeneč"/>
@@ -40362,8 +40362,8 @@
       <product code="0312003010005" generic="03120030" title="SIRET PU SET zelená XXL" totalDispo="25" unit="SET">
          <detail dispo="25" site="Jeneč"/>
       </product>
-      <product code="0312003010004" generic="03120030" title="SIRET PU SET zelená XL" totalDispo="156" unit="SET">
-         <detail dispo="156" site="Jeneč"/>
+      <product code="0312003010004" generic="03120030" title="SIRET PU SET zelená XL" totalDispo="155" unit="SET">
+         <detail dispo="155" site="Jeneč"/>
       </product>
       <product code="0312003010003" generic="03120030" title="SIRET PU SET zelená L" totalDispo="92" unit="SET">
          <detail dispo="92" site="Jeneč"/>
@@ -40560,14 +40560,14 @@
       <product code="0312005596005" generic="03120055" title="SIRET SET HV oranžová XXL" totalDispo="68" unit="SET">
          <detail dispo="68" site="Jeneč"/>
       </product>
-      <product code="0312005596004" generic="03120055" title="SIRET SET HV oranžová XL" totalDispo="149" unit="SET">
-         <detail dispo="149" site="Jeneč"/>
+      <product code="0312005596004" generic="03120055" title="SIRET SET HV oranžová XL" totalDispo="144" unit="SET">
+         <detail dispo="144" site="Jeneč"/>
       </product>
       <product code="0312005596003" generic="03120055" title="SIRET SET HV oranžová L" totalDispo="203" unit="SET">
          <detail dispo="203" site="Jeneč"/>
       </product>
-      <product code="0312005596002" generic="03120055" title="SIRET SET HV oranžová M" totalDispo="106" unit="SET">
-         <detail dispo="106" site="Jeneč"/>
+      <product code="0312005596002" generic="03120055" title="SIRET SET HV oranžová M" totalDispo="101" unit="SET">
+         <detail dispo="101" site="Jeneč"/>
       </product>
       <product code="0312005596001" generic="03120055" title="SIRET SET HV oranžová S" totalDispo="1" unit="SET">
          <detail dispo="1" site="Jeneč"/>
@@ -40593,14 +40593,14 @@
       <product code="0312005541006" generic="03120055" title="SIRET SET RFLX navy 3XL" totalDispo="91" unit="SET">
          <detail dispo="91" site="Jeneč"/>
       </product>
-      <product code="0312005541005" generic="03120055" title="SIRET SET RFLX navy XXL" totalDispo="137" unit="SET">
-         <detail dispo="137" site="Jeneč"/>
+      <product code="0312005541005" generic="03120055" title="SIRET SET RFLX navy XXL" totalDispo="133" unit="SET">
+         <detail dispo="133" site="Jeneč"/>
       </product>
       <product code="0312005541004" generic="03120055" title="SIRET SET RFLX navy XL" totalDispo="311" unit="SET">
          <detail dispo="311" site="Jeneč"/>
       </product>
-      <product code="0312005541003" generic="03120055" title="SIRET SET RFLX navy L" totalDispo="162" unit="SET">
-         <detail dispo="162" site="Jeneč"/>
+      <product code="0312005541003" generic="03120055" title="SIRET SET RFLX navy L" totalDispo="160" unit="SET">
+         <detail dispo="160" site="Jeneč"/>
       </product>
       <product code="0312005541002" generic="03120055" title="SIRET SET RFLX navy M" totalDispo="121" unit="SET">
          <detail dispo="121" site="Jeneč"/>
@@ -40842,8 +40842,8 @@
       <product code="0314000890999" generic="03140008" title="TULLE baseballová čiapka oranžová" totalDispo="132" unit="KS">
          <detail dispo="132" site="Jeneč"/>
       </product>
-      <product code="0314000880999" generic="03140008" title="TULLE baseballová čiapka biela" totalDispo="74" unit="KS">
-         <detail dispo="74" site="Jeneč"/>
+      <product code="0314000880999" generic="03140008" title="TULLE baseballová čiapka biela" totalDispo="24" unit="KS">
+         <detail dispo="24" site="Jeneč"/>
       </product>
       <product code="0314000870999" generic="03140008" title="TULLE baseballová čiapka žltá" totalDispo="481" unit="KS">
          <detail dispo="481" site="Jeneč"/>
@@ -40890,8 +40890,8 @@
       <product code="0314001260002" generic="03140012" title="MESCOD pletená čiapka čierna 60g M" totalDispo="1043" unit="KS">
          <detail dispo="1043" site="Jeneč"/>
       </product>
-      <product code="0314001241002" generic="03140012" title="MESCOD pletená čiapka navy 60g M" totalDispo="1064" unit="KS">
-         <detail dispo="1064" site="Jeneč"/>
+      <product code="0314001241002" generic="03140012" title="MESCOD pletená čiapka navy 60g M" totalDispo="1055" unit="KS">
+         <detail dispo="1055" site="Jeneč"/>
       </product>
       <product code="0314001240003" generic="03140012" title="MESCOD pletená čiapka modrá 74g L" totalDispo="7565" unit="KS">
          <detail dispo="7565" site="Jeneč"/>
@@ -41094,14 +41094,14 @@
       <product code="03140123E5999" generic="03140123" title="MEEST pletená čiapka tm.olivová -" totalDispo="962" unit="KS">
          <detail dispo="962" site="Jeneč"/>
       </product>
-      <product code="0314012390999" generic="03140123" title="MEEST pletená čiapka oranžová -" totalDispo="998" unit="KS">
-         <detail dispo="998" site="Jeneč"/>
+      <product code="0314012390999" generic="03140123" title="MEEST pletená čiapka oranžová -" totalDispo="997" unit="KS">
+         <detail dispo="997" site="Jeneč"/>
       </product>
-      <product code="0314012380999" generic="03140123" title="MEEST pletená čiapka biela -" totalDispo="697" unit="KS">
-         <detail dispo="697" site="Jeneč"/>
+      <product code="0314012380999" generic="03140123" title="MEEST pletená čiapka biela -" totalDispo="696" unit="KS">
+         <detail dispo="696" site="Jeneč"/>
       </product>
-      <product code="0314012370999" generic="03140123" title="MEEST pletená čiapka žltá -" totalDispo="871" unit="KS">
-         <detail dispo="871" site="Jeneč"/>
+      <product code="0314012370999" generic="03140123" title="MEEST pletená čiapka žltá -" totalDispo="830" unit="KS">
+         <detail dispo="830" site="Jeneč"/>
       </product>
       <product code="0314012360999" generic="03140123" title="MEEST pletená čiapka čierna -" totalDispo="2077" unit="KS">
          <detail dispo="2077" site="Jeneč"/>
@@ -41112,8 +41112,8 @@
       <product code="0314012320999" generic="03140123" title="MEEST pletená čiapka červená -" totalDispo="2727" unit="KS">
          <detail dispo="2727" site="Jeneč"/>
       </product>
-      <product code="0314012300999" generic="03140123" title="MEEST pletená čiapka sivá -" totalDispo="945" unit="KS">
-         <detail dispo="945" site="Jeneč"/>
+      <product code="0314012300999" generic="03140123" title="MEEST pletená čiapka sivá -" totalDispo="801" unit="KS">
+         <detail dispo="801" site="Jeneč"/>
       </product>
       <product code="0314012799999" generic="0314012799999" title="HERON 1007A čiapka" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
@@ -41391,11 +41391,11 @@
       <product code="0315002580006" generic="03150025" title="MINTO kombinéza jednoraz. 3XL" totalDispo="978" unit="KS">
          <detail dispo="978" site="Jeneč"/>
       </product>
-      <product code="0315002580005" generic="03150025" title="MINTO kombinéza jednoraz. XXL" totalDispo="7574" unit="KS">
-         <detail date="2027-02-09" dispo="7574" site="Jeneč"/>
+      <product code="0315002580005" generic="03150025" title="MINTO kombinéza jednoraz. XXL" totalDispo="7564" unit="KS">
+         <detail date="2027-02-09" dispo="7564" site="Jeneč"/>
       </product>
-      <product code="0315002580004" generic="03150025" title="MINTO kombinéza jednoraz. XL" totalDispo="13165" unit="KS">
-         <detail dispo="13165" site="Jeneč"/>
+      <product code="0315002580004" generic="03150025" title="MINTO kombinéza jednoraz. XL" totalDispo="13115" unit="KS">
+         <detail dispo="13115" site="Jeneč"/>
       </product>
       <product code="0315002580003" generic="03150025" title="MINTO kombinéza jednoraz. L" totalDispo="9747" unit="KS">
          <detail dispo="9747" site="Jeneč"/>
@@ -41892,11 +41892,11 @@
       <product code="0315010431001" generic="03150104" title="CHEMSAFE COOL overal biela/modrá S" totalDispo="82" unit="KS">
          <detail dispo="82" site="Jeneč"/>
       </product>
-      <product code="0315010570005" generic="03150105" title="CHEMSAFE SHIELD overal žltá XXL" totalDispo="698" unit="KS">
-         <detail dispo="698" site="Jeneč"/>
+      <product code="0315010570005" generic="03150105" title="CHEMSAFE SHIELD overal žltá XXL" totalDispo="695" unit="KS">
+         <detail dispo="695" site="Jeneč"/>
       </product>
-      <product code="0315010570004" generic="03150105" title="CHEMSAFE SHIELD overal žltá XL" totalDispo="1352" unit="KS">
-         <detail dispo="1352" site="Jeneč"/>
+      <product code="0315010570004" generic="03150105" title="CHEMSAFE SHIELD overal žltá XL" totalDispo="1341" unit="KS">
+         <detail dispo="1341" site="Jeneč"/>
       </product>
       <product code="0315010570003" generic="03150105" title="CHEMSAFE SHIELD overal žltá L" totalDispo="555" unit="KS">
          <detail dispo="555" site="Jeneč"/>
@@ -41907,8 +41907,8 @@
       <product code="0315010680005" generic="03150106" title="FF MARX BE-07-001 kombinéza biela XXL" totalDispo="13095" unit="KS">
          <detail dispo="13095" site="Jeneč"/>
       </product>
-      <product code="0315010680004" generic="03150106" title="FF MARX BE-07-001 kombinéza biela XL" totalDispo="1995" unit="KS">
-         <detail date="2027-02-09" dispo="1995" site="Jeneč"/>
+      <product code="0315010680004" generic="03150106" title="FF MARX BE-07-001 kombinéza biela XL" totalDispo="1295" unit="KS">
+         <detail date="2027-02-09" dispo="1295" site="Jeneč"/>
       </product>
       <product code="0315010680003" generic="03150106" title="FF MARX BE-07-001 kombinéza biela L" totalDispo="9221" unit="KS">
          <detail dispo="9221" site="Jeneč"/>
@@ -41949,11 +41949,11 @@
       <product code="0316001000747" generic="03160010" title="ZOSMA ponožky sivá č. 47-48" totalDispo="125" unit="PÁR">
          <detail dispo="125" site="Jeneč"/>
       </product>
-      <product code="0316001000745" generic="03160010" title="ZOSMA ponožky sivá č. 45-46" totalDispo="627" unit="PÁR">
-         <detail dispo="627" site="Jeneč"/>
+      <product code="0316001000745" generic="03160010" title="ZOSMA ponožky sivá č. 45-46" totalDispo="625" unit="PÁR">
+         <detail dispo="625" site="Jeneč"/>
       </product>
-      <product code="0316001000743" generic="03160010" title="ZOSMA ponožky sivá č. 43-44" totalDispo="722" unit="PÁR">
-         <detail dispo="722" site="Jeneč"/>
+      <product code="0316001000743" generic="03160010" title="ZOSMA ponožky sivá č. 43-44" totalDispo="720" unit="PÁR">
+         <detail dispo="720" site="Jeneč"/>
       </product>
       <product code="0316001000741" generic="03160010" title="ZOSMA ponožky sivá č. 41-42" totalDispo="742" unit="PÁR">
          <detail dispo="742" site="Jeneč"/>
@@ -42132,11 +42132,11 @@
       <product code="0316001660735" generic="03160016" title="ALGEDI CRV ponožky čierna č. 35-36" totalDispo="39" unit="PÁR">
          <detail dispo="39" site="Jeneč"/>
       </product>
-      <product code="0316001799745" generic="03160017" title="CHERTAN ponožky mix - č. 45-46" totalDispo="2717" unit="BAL">
-         <detail dispo="2717" site="Jeneč"/>
+      <product code="0316001799745" generic="03160017" title="CHERTAN ponožky mix - č. 45-46" totalDispo="2517" unit="BAL">
+         <detail dispo="2517" site="Jeneč"/>
       </product>
-      <product code="0316001799743" generic="03160017" title="CHERTAN ponožky mix - č. 43-44" totalDispo="2484" unit="BAL">
-         <detail dispo="2484" site="Jeneč"/>
+      <product code="0316001799743" generic="03160017" title="CHERTAN ponožky mix - č. 43-44" totalDispo="2184" unit="BAL">
+         <detail dispo="2184" site="Jeneč"/>
       </product>
       <product code="0316001799741" generic="03160017" title="CHERTAN ponožky mix - č. 41-42" totalDispo="1872" unit="BAL">
          <detail dispo="1872" site="Jeneč"/>
@@ -42549,8 +42549,8 @@
       <product code="0317000140999" generic="03170001" title="ALWAR návlek paže 20x50cm modrý 100ks" totalDispo="2665" unit="BAL">
          <detail dispo="2665" site="Jeneč"/>
       </product>
-      <product code="0317000200850" generic="03170002" title="Tyvek 500 návlek na pažu dl.50cm" totalDispo="9720" unit="KS">
-         <detail dispo="9720" site="Jeneč"/>
+      <product code="0317000200850" generic="03170002" title="Tyvek 500 návlek na pažu dl.50cm" totalDispo="9520" unit="KS">
+         <detail dispo="9520" site="Jeneč"/>
       </product>
       <product code="0317000799999" generic="0317000799999" title="OSORNO zváračský rukáv pravý" totalDispo="1" unit="KS">
          <detail dispo="1" site="Jeneč"/>
@@ -42564,8 +42564,8 @@
       <product code="0317001899999" generic="0317001899999" title="Tychem 2000C rukávnik" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0318000140999" generic="03180001" title="RENUK návlek obuv modrý 15x36cm 100ks" totalDispo="138" unit="BAL">
-         <detail date="2027-02-09" dispo="138" site="Jeneč"/>
+      <product code="0318000140999" generic="03180001" title="RENUK návlek obuv modrý 15x36cm 100ks" totalDispo="48" unit="BAL">
+         <detail date="2027-02-09" dispo="48" site="Jeneč"/>
       </product>
       <product code="0318000399999" generic="03180003" title="Tyvek 500 návlek na obuv POS0 -kusy" totalDispo="8699" unit="KS">
          <detail dispo="8699" site="Jeneč"/>
@@ -43527,8 +43527,8 @@
       <product code="0331004160004" generic="03310041" title="EMERTON STR zímná párka čierna XL" totalDispo="138" unit="KS">
          <detail dispo="138" site="Jeneč"/>
       </product>
-      <product code="0331004160003" generic="03310041" title="EMERTON STR zímná párka čierna L" totalDispo="12" unit="KS">
-         <detail dispo="12" site="Jeneč"/>
+      <product code="0331004160003" generic="03310041" title="EMERTON STR zímná párka čierna L" totalDispo="10" unit="KS">
+         <detail dispo="10" site="Jeneč"/>
       </product>
       <product code="0331004160002" generic="03310041" title="EMERTON STR zímná párka čierna M" totalDispo="272" unit="KS">
          <detail dispo="272" site="Jeneč"/>
@@ -43545,8 +43545,8 @@
       <product code="03320001E3005" generic="03320001" title="DAYBORO pilot bunda mech.zelená XXL" totalDispo="24" unit="KS">
          <detail dispo="24" site="Jeneč"/>
       </product>
-      <product code="03320001E3004" generic="03320001" title="DAYBORO pilot bunda mech.zelená XL" totalDispo="26" unit="KS">
-         <detail dispo="26" site="Jeneč"/>
+      <product code="03320001E3004" generic="03320001" title="DAYBORO pilot bunda mech.zelená XL" totalDispo="23" unit="KS">
+         <detail dispo="23" site="Jeneč"/>
       </product>
       <product code="03320001E3003" generic="03320001" title="DAYBORO pilot bunda mech.zelená L" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
@@ -43791,11 +43791,11 @@
       <product code="0332002360005" generic="03320023" title="EMERTON STR zimná pilot bunda čierna XXL" totalDispo="716" unit="KS">
          <detail dispo="716" site="Jeneč"/>
       </product>
-      <product code="0332002360004" generic="03320023" title="EMERTON STR zimná pilot bunda čierna XL" totalDispo="837" unit="KS">
-         <detail dispo="837" site="Jeneč"/>
+      <product code="0332002360004" generic="03320023" title="EMERTON STR zimná pilot bunda čierna XL" totalDispo="835" unit="KS">
+         <detail dispo="835" site="Jeneč"/>
       </product>
-      <product code="0332002360003" generic="03320023" title="EMERTON STR zimná pilot bunda čierna L" totalDispo="917" unit="KS">
-         <detail dispo="917" site="Jeneč"/>
+      <product code="0332002360003" generic="03320023" title="EMERTON STR zimná pilot bunda čierna L" totalDispo="915" unit="KS">
+         <detail dispo="915" site="Jeneč"/>
       </product>
       <product code="0332002360002" generic="03320023" title="EMERTON STR zimná pilot bunda čierna M" totalDispo="772" unit="KS">
          <detail dispo="772" site="Jeneč"/>
@@ -48417,8 +48417,8 @@
       <product code="0352000341058" generic="03520003" title="NEURUM CLS nohavice navy 58" totalDispo="2" unit="KS">
          <detail dispo="2" site="Jeneč"/>
       </product>
-      <product code="0352000341056" generic="03520003" title="NEURUM CLS nohavice navy 56" totalDispo="21" unit="KS">
-         <detail dispo="21" site="Jeneč"/>
+      <product code="0352000341056" generic="03520003" title="NEURUM CLS nohavice navy 56" totalDispo="20" unit="KS">
+         <detail dispo="20" site="Jeneč"/>
       </product>
       <product code="0352000341054" generic="03520003" title="NEURUM CLS nohavice navy 54" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
@@ -49785,14 +49785,14 @@
       <product code="0352007360052" generic="03520073" title="MAX NEO nohavice čierna 52" totalDispo="1015" unit="KS">
          <detail date="2027-01-28" dispo="1015" site="Jeneč"/>
       </product>
-      <product code="0352007360050" generic="03520073" title="MAX NEO nohavice čierna 50" totalDispo="1058" unit="KS">
-         <detail date="2027-01-28" dispo="1058" site="Jeneč"/>
+      <product code="0352007360050" generic="03520073" title="MAX NEO nohavice čierna 50" totalDispo="1018" unit="KS">
+         <detail date="2027-01-28" dispo="1018" site="Jeneč"/>
       </product>
-      <product code="0352007360048" generic="03520073" title="MAX NEO nohavice čierna 48" totalDispo="830" unit="KS">
-         <detail date="2027-01-28" dispo="830" site="Jeneč"/>
+      <product code="0352007360048" generic="03520073" title="MAX NEO nohavice čierna 48" totalDispo="790" unit="KS">
+         <detail date="2027-01-28" dispo="790" site="Jeneč"/>
       </product>
-      <product code="0352007360046" generic="03520073" title="MAX NEO nohavice čierna 46" totalDispo="700" unit="KS">
-         <detail date="2027-01-28" dispo="700" site="Jeneč"/>
+      <product code="0352007360046" generic="03520073" title="MAX NEO nohavice čierna 46" totalDispo="660" unit="KS">
+         <detail date="2027-01-28" dispo="660" site="Jeneč"/>
       </product>
       <product code="0352007360044" generic="03520073" title="MAX NEO nohavice čierna 44" totalDispo="261" unit="KS">
          <detail date="2027-01-28" dispo="261" site="Jeneč"/>
@@ -51414,11 +51414,11 @@
       <product code="0352011960052" generic="03520119" title="NEURUM NORDICS nohavice čierna 52" totalDispo="86" unit="KS">
          <detail dispo="86" site="Jeneč"/>
       </product>
-      <product code="0352011960050" generic="03520119" title="NEURUM NORDICS nohavice čierna 50" totalDispo="142" unit="KS">
-         <detail dispo="142" site="Jeneč"/>
+      <product code="0352011960050" generic="03520119" title="NEURUM NORDICS nohavice čierna 50" totalDispo="132" unit="KS">
+         <detail dispo="132" site="Jeneč"/>
       </product>
-      <product code="0352011960048" generic="03520119" title="NEURUM NORDICS nohavice čierna 48" totalDispo="300" unit="KS">
-         <detail dispo="300" site="Jeneč"/>
+      <product code="0352011960048" generic="03520119" title="NEURUM NORDICS nohavice čierna 48" totalDispo="280" unit="KS">
+         <detail dispo="280" site="Jeneč"/>
       </product>
       <product code="0352011960046" generic="03520119" title="NEURUM NORDICS nohavice čierna 46" totalDispo="129" unit="KS">
          <detail dispo="129" site="Jeneč"/>
@@ -51447,8 +51447,8 @@
       <product code="0352012064050" generic="03520120" title="NEURUM NORDICS HV DW nohav.černá/žltá 50" totalDispo="195" unit="KS">
          <detail dispo="195" site="Jeneč"/>
       </product>
-      <product code="0352012064048" generic="03520120" title="NEURUM NORDICS HV DW nohav.černá/žltá 48" totalDispo="154" unit="KS">
-         <detail dispo="154" site="Jeneč"/>
+      <product code="0352012064048" generic="03520120" title="NEURUM NORDICS HV DW nohav.černá/žltá 48" totalDispo="153" unit="KS">
+         <detail dispo="153" site="Jeneč"/>
       </product>
       <product code="0352012064046" generic="03520120" title="NEURUM NORDICS HV DW nohav.černá/žltá 46" totalDispo="28" unit="KS">
          <detail dispo="28" site="Jeneč"/>
@@ -52167,8 +52167,8 @@
       <product code="0352013468064" generic="03520134" title="EMERTON S-STRETCH nohavic čierna/sivá 64" totalDispo="117" unit="KS">
          <detail dispo="117" site="Jeneč"/>
       </product>
-      <product code="0352013468062" generic="03520134" title="EMERTON S-STRETCH nohavic čierna/sivá 62" totalDispo="156" unit="KS">
-         <detail dispo="156" site="Jeneč"/>
+      <product code="0352013468062" generic="03520134" title="EMERTON S-STRETCH nohavic čierna/sivá 62" totalDispo="154" unit="KS">
+         <detail dispo="154" site="Jeneč"/>
       </product>
       <product code="0352013468060" generic="03520134" title="EMERTON S-STRETCH nohavic čierna/sivá 60" totalDispo="231" unit="KS">
          <detail dispo="231" site="Jeneč"/>
@@ -52188,8 +52188,8 @@
       <product code="0352013468050" generic="03520134" title="EMERTON S-STRETCH nohavic čierna/sivá 50" totalDispo="673" unit="KS">
          <detail dispo="673" site="Jeneč"/>
       </product>
-      <product code="0352013468048" generic="03520134" title="EMERTON S-STRETCH nohavic čierna/sivá 48" totalDispo="618" unit="KS">
-         <detail dispo="618" site="Jeneč"/>
+      <product code="0352013468048" generic="03520134" title="EMERTON S-STRETCH nohavic čierna/sivá 48" totalDispo="617" unit="KS">
+         <detail dispo="617" site="Jeneč"/>
       </product>
       <product code="0352013468046" generic="03520134" title="EMERTON S-STRETCH nohavic čierna/sivá 46" totalDispo="376" unit="KS">
          <detail dispo="376" site="Jeneč"/>
@@ -52320,8 +52320,8 @@
       <product code="0352014061056" generic="03520140" title="DAYBORO PFM nohavice antracit 56" totalDispo="717" unit="KS">
          <detail dispo="717" site="Jeneč"/>
       </product>
-      <product code="0352014061054" generic="03520140" title="DAYBORO PFM nohavice antracit 54" totalDispo="703" unit="KS">
-         <detail dispo="703" site="Jeneč"/>
+      <product code="0352014061054" generic="03520140" title="DAYBORO PFM nohavice antracit 54" totalDispo="693" unit="KS">
+         <detail dispo="693" site="Jeneč"/>
       </product>
       <product code="0352014061052" generic="03520140" title="DAYBORO PFM nohavice antracit 52" totalDispo="842" unit="KS">
          <detail dispo="842" site="Jeneč"/>
@@ -52332,8 +52332,8 @@
       <product code="0352014061048" generic="03520140" title="DAYBORO PFM nohavice antracit 48" totalDispo="608" unit="KS">
          <detail dispo="608" site="Jeneč"/>
       </product>
-      <product code="0352014061046" generic="03520140" title="DAYBORO PFM nohavice antracit 46" totalDispo="493" unit="KS">
-         <detail dispo="493" site="Jeneč"/>
+      <product code="0352014061046" generic="03520140" title="DAYBORO PFM nohavice antracit 46" totalDispo="483" unit="KS">
+         <detail dispo="483" site="Jeneč"/>
       </product>
       <product code="0352014061044" generic="03520140" title="DAYBORO PFM nohavice antracit 44" totalDispo="122" unit="KS">
          <detail dispo="122" site="Jeneč"/>
@@ -52353,8 +52353,8 @@
       <product code="0352014060060" generic="03520140" title="DAYBORO PFM nohavice čierna 60" totalDispo="277" unit="KS">
          <detail dispo="277" site="Jeneč"/>
       </product>
-      <product code="0352014060058" generic="03520140" title="DAYBORO PFM nohavice čierna 58" totalDispo="481" unit="KS">
-         <detail dispo="481" site="Jeneč"/>
+      <product code="0352014060058" generic="03520140" title="DAYBORO PFM nohavice čierna 58" totalDispo="479" unit="KS">
+         <detail dispo="479" site="Jeneč"/>
       </product>
       <product code="0352014060056" generic="03520140" title="DAYBORO PFM nohavice čierna 56" totalDispo="913" unit="KS">
          <detail dispo="913" site="Jeneč"/>
@@ -52401,17 +52401,17 @@
       <product code="0352014041054" generic="03520140" title="DAYBORO PFM nohavice navy 54" totalDispo="728" unit="KS">
          <detail dispo="728" site="Jeneč"/>
       </product>
-      <product code="0352014041052" generic="03520140" title="DAYBORO PFM nohavice navy 52" totalDispo="822" unit="KS">
-         <detail dispo="822" site="Jeneč"/>
+      <product code="0352014041052" generic="03520140" title="DAYBORO PFM nohavice navy 52" totalDispo="820" unit="KS">
+         <detail dispo="820" site="Jeneč"/>
       </product>
-      <product code="0352014041050" generic="03520140" title="DAYBORO PFM nohavice navy 50" totalDispo="709" unit="KS">
-         <detail dispo="709" site="Jeneč"/>
+      <product code="0352014041050" generic="03520140" title="DAYBORO PFM nohavice navy 50" totalDispo="707" unit="KS">
+         <detail dispo="707" site="Jeneč"/>
       </product>
-      <product code="0352014041048" generic="03520140" title="DAYBORO PFM nohavice navy 48" totalDispo="599" unit="KS">
-         <detail dispo="599" site="Jeneč"/>
+      <product code="0352014041048" generic="03520140" title="DAYBORO PFM nohavice navy 48" totalDispo="597" unit="KS">
+         <detail dispo="597" site="Jeneč"/>
       </product>
-      <product code="0352014041046" generic="03520140" title="DAYBORO PFM nohavice navy 46" totalDispo="267" unit="KS">
-         <detail dispo="267" site="Jeneč"/>
+      <product code="0352014041046" generic="03520140" title="DAYBORO PFM nohavice navy 46" totalDispo="266" unit="KS">
+         <detail dispo="266" site="Jeneč"/>
       </product>
       <product code="0352014041044" generic="03520140" title="DAYBORO PFM nohavice navy 44" totalDispo="74" unit="KS">
          <detail dispo="74" site="Jeneč"/>
@@ -52620,8 +52620,8 @@
       <product code="0352015761052" generic="03520157" title="NEURUM CLS PLUS nohavice antracit 52" totalDispo="787" unit="KS">
          <detail dispo="787" site="Jeneč"/>
       </product>
-      <product code="0352015761050" generic="03520157" title="NEURUM CLS PLUS nohavice antracit 50" totalDispo="667" unit="KS">
-         <detail dispo="667" site="Jeneč"/>
+      <product code="0352015761050" generic="03520157" title="NEURUM CLS PLUS nohavice antracit 50" totalDispo="665" unit="KS">
+         <detail dispo="665" site="Jeneč"/>
       </product>
       <product code="0352015761048" generic="03520157" title="NEURUM CLS PLUS nohavice antracit 48" totalDispo="542" unit="KS">
          <detail date="2027-01-28" dispo="542" site="Jeneč"/>
@@ -58590,8 +58590,8 @@
       <product code="0401007199999" generic="0401007199999" title="E.A.R. Caps EC-01-000" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0401007799999" generic="0401007799999" title="ED COMFORT PLUG ušné zátky (250 p.)" totalDispo="339" unit="BOX">
-         <detail dispo="339" site="Jeneč"/>
+      <product code="0401007799999" generic="0401007799999" title="ED COMFORT PLUG ušné zátky (250 p.)" totalDispo="309" unit="BOX">
+         <detail dispo="309" site="Jeneč"/>
       </product>
       <product code="0401007799999BN" generic="0401007799999BN" title="ED COMFORT PLUG ušné zátky 5 pr BLISTR" totalDispo="5421" unit="BAL">
          <detail date="2027-02-04" dispo="5421" site="Jeneč"/>
@@ -58599,8 +58599,8 @@
       <product code="0401007899999" generic="0401007899999" title="ED COMFORT PLUG CORDED s lankom (250 p.)" totalDispo="269" unit="BOX">
          <detail dispo="269" site="Jeneč"/>
       </product>
-      <product code="0401007999999" generic="0401007999999" title="ED COMFORT PLUG CORDED DETECTmodré" totalDispo="32446" unit="PÁR">
-         <detail dispo="32446" site="Jeneč"/>
+      <product code="0401007999999" generic="0401007999999" title="ED COMFORT PLUG CORDED DETECTmodré" totalDispo="31196" unit="PÁR">
+         <detail dispo="31196" site="Jeneč"/>
       </product>
       <product code="0401008099999" generic="0401008099999" title="ED COMFORT PLUG náplň do dávkovača(500p." totalDispo="836" unit="BAL">
          <detail date="2027-02-04" dispo="836" site="Jeneč"/>
@@ -58608,8 +58608,8 @@
       <product code="0401008199999" generic="0401008199999" title="ED FIT ušné zátky + puzdro (6 párov)" totalDispo="0" unit="BAL">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0401008299999" generic="0401008299999" title="ED FLEX DS zátky s plast. oblúkom" totalDispo="3203" unit="KS">
-         <detail dispo="3203" site="Jeneč"/>
+      <product code="0401008299999" generic="0401008299999" title="ED FLEX DS zátky s plast. oblúkom" totalDispo="3103" unit="KS">
+         <detail dispo="3103" site="Jeneč"/>
       </product>
       <product code="0401008399999" generic="0401008399999" title="ED FLEX DS náhradné ušné zátky (10 p)" totalDispo="446" unit="BAL">
          <detail dispo="446" site="Jeneč"/>
@@ -58659,8 +58659,8 @@
       <product code="0402002499999" generic="0402002499999" title="PELTOR - sluch. H520A-407-GQ/ H7A" totalDispo="258" unit="KS">
          <detail dispo="258" site="Jeneč"/>
       </product>
-      <product code="0402002599999" generic="0402002599999" title="PELTOR - sluch. H540A-411-SV/H10A" totalDispo="284" unit="KS">
-         <detail dispo="284" site="Jeneč"/>
+      <product code="0402002599999" generic="0402002599999" title="PELTOR - sluch. H540A-411-SV/H10A" totalDispo="264" unit="KS">
+         <detail dispo="264" site="Jeneč"/>
       </product>
       <product code="0402002699999" generic="0402002699999" title="PELTOR - sluch. H540A-461-GB/H10A" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
@@ -58740,8 +58740,8 @@
       <product code="0402009099999" generic="0402009099999" title="3M Peltor X2P5E-GU Sluch. prilba" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0402009399999" generic="0402009399999" title="3M PELTOR - sluch. X4A-GB" totalDispo="25" unit="KS">
-         <detail dispo="25" site="Jeneč"/>
+      <product code="0402009399999" generic="0402009399999" title="3M PELTOR - sluch. X4A-GB" totalDispo="19" unit="KS">
+         <detail dispo="19" site="Jeneč"/>
       </product>
       <product code="0402009499999" generic="0402009499999" title="3M Peltor X4P5E-GB Sluch. prilba" totalDispo="17" unit="KS">
          <detail dispo="17" site="Jeneč"/>
@@ -58815,14 +58815,14 @@
       <product code="0402013460999" generic="04020134" title="FM-3 slúchadla čierna-červená" totalDispo="2458" unit="KS">
          <detail dispo="2458" site="Jeneč"/>
       </product>
-      <product code="0402013699999" generic="0402013699999" title="SECURE 3H sluchátka" totalDispo="276" unit="KS">
-         <detail dispo="276" site="Jeneč"/>
+      <product code="0402013699999" generic="0402013699999" title="SECURE 3H sluchátka" totalDispo="216" unit="KS">
+         <detail dispo="216" site="Jeneč"/>
       </product>
       <product code="0402013799999" generic="0402013799999" title="SECURE 1H sluchátka" totalDispo="415" unit="KS">
          <detail dispo="415" site="Jeneč"/>
       </product>
-      <product code="0402013899999" generic="0402013899999" title="SECURE 2H sluchátka" totalDispo="149" unit="KS">
-         <detail dispo="149" site="Jeneč"/>
+      <product code="0402013899999" generic="0402013899999" title="SECURE 2H sluchátka" totalDispo="139" unit="KS">
+         <detail dispo="139" site="Jeneč"/>
       </product>
       <product code="0402014099999" generic="0402014099999" title="SECURE 2C sluchátka" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
@@ -58914,8 +58914,8 @@
       <product code="0403000899999" generic="0403000899999" title="PELTOR - hygienická podložka HY100A" totalDispo="0" unit="BOX">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0403000999999" generic="0403000999999" title="PELTOR - hygienický set k H540" totalDispo="19" unit="PÁR">
-         <detail dispo="19" site="Jeneč"/>
+      <product code="0403000999999" generic="0403000999999" title="PELTOR - hygienický set k H540" totalDispo="9" unit="PÁR">
+         <detail dispo="9" site="Jeneč"/>
       </product>
       <product code="0403001399999" generic="0403001399999" title="PELTOR - hygienický set k HY79" totalDispo="0" unit="PÁR">
          <detail dispo="0" site="Jeneč"/>
@@ -59034,8 +59034,8 @@
       <product code="0501036076999" generic="05010360" title="AOS 1322x-000006 okuliare MAXIM dymové" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0501036381999" generic="05010363" title="Okuliare ROZELLE AF, AS, UV číre" totalDispo="24672" unit="KS">
-         <detail dispo="24672" site="Jeneč"/>
+      <product code="0501036381999" generic="05010363" title="Okuliare ROZELLE AF, AS, UV číre" totalDispo="24372" unit="KS">
+         <detail dispo="24372" site="Jeneč"/>
       </product>
       <product code="0501036381037" generic="05010363" title="Okuliare ROZELLE AF, AS, UV číra BLB" totalDispo="729" unit="KS">
          <detail dispo="729" site="Jeneč"/>
@@ -59079,8 +59079,8 @@
       <product code="0501037499999" generic="0501037499999" title="PILLI okuliare priamo vetrané" totalDispo="1918" unit="KS">
          <detail dispo="1918" site="Jeneč"/>
       </product>
-      <product code="0501037799999" generic="0501037799999" title="HOXTON okuliare s ventilčekmi" totalDispo="1785" unit="KS">
-         <detail dispo="1785" site="Jeneč"/>
+      <product code="0501037799999" generic="0501037799999" title="HOXTON okuliare s ventilčekmi" totalDispo="1773" unit="KS">
+         <detail dispo="1773" site="Jeneč"/>
       </product>
       <product code="0501037899999" generic="0501037899999" title="WELDGUARD SE 1140 okul.zváračské hranaté" totalDispo="554" unit="KS">
          <detail dispo="554" site="Jeneč"/>
@@ -59091,8 +59091,8 @@
       <product code="0501038599999" generic="0501038599999" title="Peltor 71360-00015M(5)FAHRENHEIT čir.ace" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0501038899999" generic="0501038899999" title="WAITARA okuliare číre, sivý lem" totalDispo="13013" unit="KS">
-         <detail dispo="13013" site="Jeneč"/>
+      <product code="0501038899999" generic="0501038899999" title="WAITARA okuliare číre, sivý lem" totalDispo="12833" unit="KS">
+         <detail dispo="12833" site="Jeneč"/>
       </product>
       <product code="0501040899999" generic="0501040899999" title="Okuliare BA 22/L" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
@@ -59118,8 +59118,8 @@
       <product code="0501042206999" generic="05010422" title="Okuliare IS FINNEY AF, AS dymové" totalDispo="128" unit="KS">
          <detail date="2027-02-14" dispo="128" site="Jeneč"/>
       </product>
-      <product code="0501042381999" generic="05010423" title="Okuliare FERGUS IS AF, AS číre" totalDispo="2650" unit="KS">
-         <detail date="2027-02-14" dispo="2650" site="Jeneč"/>
+      <product code="0501042381999" generic="05010423" title="Okuliare FERGUS IS AF, AS číre" totalDispo="2350" unit="KS">
+         <detail date="2027-02-14" dispo="2350" site="Jeneč"/>
       </product>
       <product code="0501042370999" generic="05010423" title="Okuliare FERGUS IS AF, AS, UV žlté" totalDispo="4888" unit="KS">
          <detail dispo="4888" site="Jeneč"/>
@@ -59295,11 +59295,11 @@
       <product code="0501054281999" generic="05010542" title="Okuliare HALTON IS AS, AF číra -" totalDispo="9686" unit="KS">
          <detail dispo="9686" site="Jeneč"/>
       </product>
-      <product code="0501054270999" generic="05010542" title="Okuliare HALTON IS AS, AF žltá -" totalDispo="3422" unit="KS">
-         <detail dispo="3422" site="Jeneč"/>
+      <product code="0501054270999" generic="05010542" title="Okuliare HALTON IS AS, AF žltá -" totalDispo="3302" unit="KS">
+         <detail dispo="3302" site="Jeneč"/>
       </product>
-      <product code="0501054245999" generic="05010542" title="Okuliare HALTON IS A zrkadlová modrá -" totalDispo="2871" unit="KS">
-         <detail date="2027-02-14" dispo="2871" site="Jeneč"/>
+      <product code="0501054245999" generic="05010542" title="Okuliare HALTON IS A zrkadlová modrá -" totalDispo="2859" unit="KS">
+         <detail date="2027-02-14" dispo="2859" site="Jeneč"/>
       </product>
       <product code="0501054206999" generic="05010542" title="Okuliare HALTON IS AS, AF dymová" totalDispo="4501" unit="KS">
          <detail dispo="4501" site="Jeneč"/>
@@ -59802,8 +59802,8 @@
       <product code="0502009799999" generic="0502009799999" title="VISIGUARD PC štít pokovený" totalDispo="14" unit="KS">
          <detail dispo="14" site="Jeneč"/>
       </product>
-      <product code="0502009999999" generic="0502009999999" title="VISIGUARD FC48G5 PC štít IR5" totalDispo="276" unit="KS">
-         <detail date="2027-02-04" dispo="276" site="Jeneč"/>
+      <product code="0502009999999" generic="0502009999999" title="VISIGUARD FC48G5 PC štít IR5" totalDispo="272" unit="KS">
+         <detail date="2027-02-04" dispo="272" site="Jeneč"/>
       </product>
       <product code="0502010099999" generic="0502010099999" title="VISIGUARD drátěný štít" totalDispo="124" unit="KS">
          <detail dispo="124" site="Jeneč"/>
@@ -60312,8 +60312,8 @@
       <product code="0601004670999" generic="06010046" title="PELTOR prilba G3000NUV GU žltá" totalDispo="87" unit="KS">
          <detail dispo="87" site="Jeneč"/>
       </product>
-      <product code="0601004640999" generic="06010046" title="PELTOR prilba G3000NUV BB modrá" totalDispo="255" unit="KS">
-         <detail dispo="255" site="Jeneč"/>
+      <product code="0601004640999" generic="06010046" title="PELTOR prilba G3000NUV BB modrá" totalDispo="235" unit="KS">
+         <detail dispo="235" site="Jeneč"/>
       </product>
       <product code="0601004620999" generic="06010046" title="PELTOR prilba G3000NUV RD červená" totalDispo="18" unit="KS">
          <detail date="2027-01-15" dispo="18" site="Jeneč"/>
@@ -60357,8 +60357,8 @@
       <product code="0601007490999" generic="06010074" title="JSP EVO Lite prilba ventilovaná oranžová" totalDispo="103" unit="KS">
          <detail dispo="103" site="Jeneč"/>
       </product>
-      <product code="0601007480999" generic="06010074" title="JSP EVO Lite prilba ventilovaná biela" totalDispo="104" unit="KS">
-         <detail dispo="104" site="Jeneč"/>
+      <product code="0601007480999" generic="06010074" title="JSP EVO Lite prilba ventilovaná biela" totalDispo="102" unit="KS">
+         <detail dispo="102" site="Jeneč"/>
       </product>
       <product code="0601007470999" generic="06010074" title="JSP EVO Lite prilba ventilovaná žltá" totalDispo="50" unit="KS">
          <detail dispo="50" site="Jeneč"/>
@@ -60468,8 +60468,8 @@
       <product code="0601009910999" generic="06010099" title="PALLADIO prilba ventilovaná zelená -" totalDispo="305" unit="KS">
          <detail dispo="305" site="Jeneč"/>
       </product>
-      <product code="0601010099999" generic="0601010099999" title="YARROW lesnícky komplet" totalDispo="19" unit="KS">
-         <detail date="2027-02-04" dispo="19" site="Jeneč"/>
+      <product code="0601010099999" generic="0601010099999" title="YARROW lesnícky komplet" totalDispo="18" unit="KS">
+         <detail date="2027-02-04" dispo="18" site="Jeneč"/>
       </product>
       <product code="0601010280999" generic="06010102" title="JSP EVO Lite prilba ventil. WR CR2 biela" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
@@ -60501,8 +60501,8 @@
       <product code="0601011290999" generic="06010112" title="PALLADIO ADVANCED prilba ve oranžová -" totalDispo="71" unit="KS">
          <detail dispo="71" site="Jeneč"/>
       </product>
-      <product code="0601011280999" generic="06010112" title="PALLADIO ADVANCED prilba venti biela -" totalDispo="1088" unit="KS">
-         <detail dispo="1088" site="Jeneč"/>
+      <product code="0601011280999" generic="06010112" title="PALLADIO ADVANCED prilba venti biela -" totalDispo="968" unit="KS">
+         <detail dispo="968" site="Jeneč"/>
       </product>
       <product code="0601011270999" generic="06010112" title="PALLADIO ADVANCED prilba ventil žltá -" totalDispo="374" unit="KS">
          <detail dispo="374" site="Jeneč"/>
@@ -60567,8 +60567,8 @@
       <product code="0601012296999" generic="06010122" title="ALPINWORKER prilba WR ve HV oranžová -" totalDispo="1760" unit="KS">
          <detail dispo="1760" site="Jeneč"/>
       </product>
-      <product code="0601012280999" generic="06010122" title="ALPINWORKER prilba WR ventilov biela -" totalDispo="8605" unit="KS">
-         <detail dispo="8605" site="Jeneč"/>
+      <product code="0601012280999" generic="06010122" title="ALPINWORKER prilba WR ventilov biela -" totalDispo="8505" unit="KS">
+         <detail dispo="8505" site="Jeneč"/>
       </product>
       <product code="0601012279999" generic="06010122" title="ALPINWORKER prilba WR ventil HV žltá -" totalDispo="3956" unit="KS">
          <detail dispo="3956" site="Jeneč"/>
@@ -60852,8 +60852,8 @@
       <product code="0603000120999" generic="06030001" title="DUIKER SE1710 čiapka bezp. červená" totalDispo="1213" unit="KS">
          <detail dispo="1213" site="Jeneč"/>
       </product>
-      <product code="0603000110999" generic="06030001" title="DUIKER SE1710 čiapka bezp.zelená" totalDispo="979" unit="KS">
-         <detail dispo="979" site="Jeneč"/>
+      <product code="0603000110999" generic="06030001" title="DUIKER SE1710 čiapka bezp.zelená" totalDispo="976" unit="KS">
+         <detail dispo="976" site="Jeneč"/>
       </product>
       <product code="0603000260999" generic="06030002" title="BIRRONG čiapka bezpečnostná čierna" totalDispo="138" unit="KS">
          <detail dispo="138" site="Jeneč"/>
@@ -61224,11 +61224,11 @@
       <product code="0701002699999" generic="07010026" title="REFIL 711 resp.FFP1 skl. s ventil.15/BAL" totalDispo="8" unit="BOX">
          <detail dispo="8" site="Jeneč"/>
       </product>
-      <product code="0701003099999" generic="07010030" title="REFIL 730 resp.FFP2 skl. bez vent.20/BAL" totalDispo="303" unit="BOX">
-         <detail dispo="303" site="Jeneč"/>
+      <product code="0701003099999" generic="07010030" title="REFIL 730 resp.FFP2 skl. bez vent.20/BAL" totalDispo="273" unit="BOX">
+         <detail dispo="273" site="Jeneč"/>
       </product>
-      <product code="0701003299999" generic="07010032" title="REFIL 731 resp.FFP2 skl. s ventil.15/BAL" totalDispo="2787" unit="BOX">
-         <detail dispo="2787" site="Jeneč"/>
+      <product code="0701003299999" generic="07010032" title="REFIL 731 resp.FFP2 skl. s ventil.15/BAL" totalDispo="2643" unit="BOX">
+         <detail dispo="2643" site="Jeneč"/>
       </product>
       <product code="0701003799999" generic="07010037" title="MANLY respirátor jednoráz.-R 1085 50/BAL" totalDispo="6742" unit="BOX">
          <detail dispo="6742" site="Jeneč"/>
@@ -61239,8 +61239,8 @@
       <product code="0701004099999" generic="07010040" title="REFIL 641 res.FFP2 skl. s ventil. 10/BAL" totalDispo="80" unit="BOX">
          <detail dispo="80" site="Jeneč"/>
       </product>
-      <product code="0701004199999" generic="07010041" title="REFIL 631 BLIST. P2 skl.s ventil. 15/BAL" totalDispo="175" unit="BOX">
-         <detail dispo="175" site="Jeneč"/>
+      <product code="0701004199999" generic="07010041" title="REFIL 631 BLIST. P2 skl.s ventil. 15/BAL" totalDispo="115" unit="BOX">
+         <detail dispo="115" site="Jeneč"/>
       </product>
       <product code="0701004299999" generic="07010042" title="REFIL 630 re.P2 skl. bez ventil.20/BAL" totalDispo="0" unit="BOX">
          <detail dispo="0" site="Jeneč"/>
@@ -61272,11 +61272,11 @@
       <product code="0701007699999" generic="0701007699999" title="3M 8322 resp.FFP2 s vent." totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0701009199999" generic="0701009199999" title="REFIL 641 BLIST.FFP2 skl.s ventil.10/BAL" totalDispo="74" unit="BOX">
-         <detail dispo="74" site="Jeneč"/>
+      <product code="0701009199999" generic="0701009199999" title="REFIL 641 BLIST.FFP2 skl.s ventil.10/BAL" totalDispo="64" unit="BOX">
+         <detail dispo="64" site="Jeneč"/>
       </product>
-      <product code="0701009299999" generic="0701009299999" title="REFIL 651 BLIST. P3 skl.s ventil. 10/BAL" totalDispo="144" unit="BOX">
-         <detail dispo="144" site="Jeneč"/>
+      <product code="0701009299999" generic="0701009299999" title="REFIL 651 BLIST. P3 skl.s ventil. 10/BAL" totalDispo="104" unit="BOX">
+         <detail dispo="104" site="Jeneč"/>
       </product>
       <product code="0701009699999" generic="0701009699999" title="SPIROTEK VS2200V respir.FFP2 vent.10/BAL" totalDispo="627" unit="BOX">
          <detail dispo="627" site="Jeneč"/>
@@ -61320,17 +61320,17 @@
       <product code="0701013099999" generic="07010130" title="REFIL 1030 Resp.FFP2 tvar.bez ven.10/BAL" totalDispo="19" unit="BOX">
          <detail dispo="19" site="Jeneč"/>
       </product>
-      <product code="0701013199999" generic="07010131" title="REFIL 1031 Resp.FFP2 tvar. vent. 10/BAL" totalDispo="910" unit="BOX">
-         <detail dispo="910" site="Jeneč"/>
+      <product code="0701013199999" generic="07010131" title="REFIL 1031 Resp.FFP2 tvar. vent. 10/BAL" totalDispo="760" unit="BOX">
+         <detail dispo="760" site="Jeneč"/>
       </product>
-      <product code="0701013299999" generic="07010132" title="REFIL 1032 Respir.FFP2 tvar. vent.5/BAL" totalDispo="358" unit="BOX">
-         <detail dispo="358" site="Jeneč"/>
+      <product code="0701013299999" generic="07010132" title="REFIL 1032 Respir.FFP2 tvar. vent.5/BAL" totalDispo="288" unit="BOX">
+         <detail dispo="288" site="Jeneč"/>
       </product>
       <product code="0701013399999" generic="07010133" title="REFIL 1041 Respir.FFP2 tvar.vent. 10/BAL" totalDispo="62" unit="BOX">
          <detail dispo="62" site="Jeneč"/>
       </product>
-      <product code="0701013499999" generic="07010134" title="REFIL 1052 Resp.FFP3 tvarov.vent. 5/BAL" totalDispo="323" unit="BOX">
-         <detail dispo="323" site="Jeneč"/>
+      <product code="0701013499999" generic="07010134" title="REFIL 1052 Resp.FFP3 tvarov.vent. 5/BAL" totalDispo="273" unit="BOX">
+         <detail dispo="273" site="Jeneč"/>
       </product>
       <product code="0701014699999BLK" generic="0701014699999BLK" title="3M 9330+ GEN3 Aura Resp.FFP3 BLK" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
@@ -61350,8 +61350,8 @@
       <product code="0701015399999" generic="0701015399999" title="JSP Typhoon Respirátor FFP3 (735)" totalDispo="0" unit="BOX">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0701020299999" generic="0701020299999" title="REFIL 750 Sklád. Resp.bez ventilku FFP3" totalDispo="125" unit="BOX">
-         <detail dispo="125" site="Jeneč"/>
+      <product code="0701020299999" generic="0701020299999" title="REFIL 750 Sklád. Resp.bez ventilku FFP3" totalDispo="85" unit="BOX">
+         <detail dispo="85" site="Jeneč"/>
       </product>
       <product code="0701020399999" generic="0701020399999" title="REFIL 751 Sklád. Resp.s ventilkem FFP3" totalDispo="564" unit="BOX">
          <detail dispo="564" site="Jeneč"/>
@@ -61362,8 +61362,8 @@
       <product code="0701022899025" generic="07010228" title="RespiRaptor FFP2 25ks respirátor - M/L" totalDispo="3895" unit="BOX">
          <detail dispo="3895" site="Jeneč"/>
       </product>
-      <product code="0701022899025P3" generic="07010228P3" title="RespiRaptor FFP2 3ks respirátor - M/L" totalDispo="13169" unit="BAL">
-         <detail dispo="13169" site="Jeneč"/>
+      <product code="0701022899025P3" generic="07010228P3" title="RespiRaptor FFP2 3ks respirátor - M/L" totalDispo="13136" unit="BAL">
+         <detail dispo="13136" site="Jeneč"/>
       </product>
       <product code="0701023499030" generic="07010234" title="RespiPro Carbon FFP2 25ks respirátor - L" totalDispo="2242" unit="BOX">
          <detail dispo="2242" site="Jeneč"/>
@@ -61371,8 +61371,8 @@
       <product code="0701023499020" generic="07010234" title="RespiPro Carbon FFP2 25ks respirátor - M" totalDispo="642" unit="BOX">
          <detail dispo="642" site="Jeneč"/>
       </product>
-      <product code="0701023499030P3" generic="07010234P3" title="RespiPro Carbon FFP2 3ks respirátor - L" totalDispo="9329" unit="BAL">
-         <detail dispo="9329" site="Jeneč"/>
+      <product code="0701023499030P3" generic="07010234P3" title="RespiPro Carbon FFP2 3ks respirátor - L" totalDispo="9279" unit="BAL">
+         <detail dispo="9279" site="Jeneč"/>
       </product>
       <product code="0701023499020P3" generic="07010234P3" title="RespiPro Carbon FFP2 3ks respirátor - M" totalDispo="1239" unit="BAL">
          <detail dispo="1239" site="Jeneč"/>
@@ -61509,8 +61509,8 @@
       <product code="0702007399999" generic="0702007399999" title="JSP Force 8 polomaska PressToCheck P3" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="0702007699025" generic="07020076" title="RESPIRA COMPACT polomaska - M/L" totalDispo="220" unit="KS">
-         <detail dispo="220" site="Jeneč"/>
+      <product code="0702007699025" generic="07020076" title="RESPIRA COMPACT polomaska - M/L" totalDispo="196" unit="KS">
+         <detail dispo="196" site="Jeneč"/>
       </product>
       <product code="0702007799030" generic="07020077" title="3M Secure Click HF-803SD polomaska - L" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
@@ -61653,8 +61653,8 @@
       <product code="0704001099999" generic="0704001099999" title="3M 6054 Filter K1  /BAL" totalDispo="24" unit="BAL">
          <detail dispo="24" site="Jeneč"/>
       </product>
-      <product code="0704001199999" generic="0704001199999" title="3M 6055 Filter A2  /BAL" totalDispo="340" unit="BAL">
-         <detail date="2027-01-15" dispo="340" site="Jeneč"/>
+      <product code="0704001199999" generic="0704001199999" title="3M 6055 Filter A2  /BAL" totalDispo="332" unit="BAL">
+         <detail date="2027-01-15" dispo="332" site="Jeneč"/>
       </product>
       <product code="0704001299999" generic="0704001299999" title="3M 6057 Filter ABE1  /BAL" totalDispo="985" unit="BAL">
          <detail dispo="985" site="Jeneč"/>
@@ -61725,8 +61725,8 @@
       <product code="0704011299999" generic="0704011299999" title="SR 315 Protiplynový filter ABE1" totalDispo="38" unit="KS">
          <detail dispo="38" site="Jeneč"/>
       </product>
-      <product code="0704011399999" generic="0704011399999" title="SR 510 Filter častíc P3 R" totalDispo="207" unit="KS">
-         <detail dispo="207" site="Jeneč"/>
+      <product code="0704011399999" generic="0704011399999" title="SR 510 Filter častíc P3 R" totalDispo="204" unit="KS">
+         <detail dispo="204" site="Jeneč"/>
       </product>
       <product code="0704011499999" generic="0704011499999" title="SR 710 Filter častíc P3 R" totalDispo="8" unit="KS">
          <detail dispo="8" site="Jeneč"/>
@@ -63204,11 +63204,11 @@
       <product code="0851002999999" generic="0851002999999" title="CERVA FS SET lešenia a oceľ.konštrukcie" totalDispo="64" unit="SET">
          <detail dispo="64" site="Jeneč"/>
       </product>
-      <product code="9901000599999" generic="9901000599999" title="Nákoleník GEL" totalDispo="523" unit="PÁR">
-         <detail date="2027-01-28" dispo="523" site="Jeneč"/>
+      <product code="9901000599999" generic="9901000599999" title="Nákoleník GEL" totalDispo="475" unit="PÁR">
+         <detail date="2027-01-28" dispo="475" site="Jeneč"/>
       </product>
-      <product code="9901001399999" generic="9901001399999" title="LAIDE nákoleník" totalDispo="13171" unit="PÁR">
-         <detail date="2027-02-17" dispo="13171" site="Jeneč"/>
+      <product code="9901001399999" generic="9901001399999" title="LAIDE nákoleník" totalDispo="12871" unit="PÁR">
+         <detail date="2027-02-17" dispo="12871" site="Jeneč"/>
       </product>
       <product code="9901004099999" generic="9901004099999" title="Vulcan chránič kolien PL" totalDispo="34" unit="PÁR">
          <detail dispo="34" site="Jeneč"/>
@@ -63423,14 +63423,14 @@
       <product code="9910007199999" generic="9910007199999" title="JSP Microlite Lamp photocell" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
       </product>
-      <product code="9911002699999" generic="9911002699999" title="PLUM 4691 Eyewash náplň 200ml 0,9% NaCl" totalDispo="460" unit="KS">
-         <detail dispo="460" site="Jeneč"/>
+      <product code="9911002699999" generic="9911002699999" title="PLUM 4691 Eyewash náplň 200ml 0,9% NaCl" totalDispo="440" unit="KS">
+         <detail dispo="440" site="Jeneč"/>
       </product>
       <product code="9911002799999" generic="9911002799999" title="PLUM 4752 Eyewash náplň 200ml 4,9% pHN" totalDispo="245" unit="KS">
          <detail dispo="245" site="Jeneč"/>
       </product>
-      <product code="9911002899999" generic="9911002899999" title="PLUM 4604 Eyewash náplň 500ml 0,9% NaCl" totalDispo="451" unit="KS">
-         <detail dispo="451" site="Jeneč"/>
+      <product code="9911002899999" generic="9911002899999" title="PLUM 4604 Eyewash náplň 500ml 0,9% NaCl" totalDispo="415" unit="KS">
+         <detail dispo="415" site="Jeneč"/>
       </product>
       <product code="9911002999999" generic="9911002999999" title="PLUM 4770 Eyew stan. 0,2l pHN+0,5l NaCl" totalDispo="43" unit="KS">
          <detail dispo="43" site="Jeneč"/>
@@ -63651,8 +63651,8 @@
       <product code="9930000999999" generic="9930000999999" title="EMERTON traky" totalDispo="1381" unit="KS">
          <detail dispo="1381" site="Jeneč"/>
       </product>
-      <product code="9930001360999" generic="99300013" title="CERVA CLASSIC opasok 135 cm čierna -" totalDispo="1346" unit="KS">
-         <detail dispo="1346" site="Jeneč"/>
+      <product code="9930001360999" generic="99300013" title="CERVA CLASSIC opasok 135 cm čierna -" totalDispo="1326" unit="KS">
+         <detail dispo="1326" site="Jeneč"/>
       </product>
       <product code="9930001499999" generic="9930001499999" title="PLUM 4692 taška za opasok na 200ml fľašu" totalDispo="20" unit="KS">
          <detail dispo="20" site="Jeneč"/>
