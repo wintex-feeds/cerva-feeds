@@ -147,8 +147,8 @@
       <product code="0101003399080BN" generic="01010033BN" title="CORAX rukavice blistr - 8" totalDispo="331" unit="PÁR">
          <detail dispo="331" site="Jeneč"/>
       </product>
-      <product code="0101006899110" generic="01010068" title="PELICAN Blue rukavice kombinované - 11" totalDispo="33158" unit="PÁR">
-         <detail dispo="33158" site="Jeneč"/>
+      <product code="0101006899110" generic="01010068" title="PELICAN Blue rukavice kombinované - 11" totalDispo="32558" unit="PÁR">
+         <detail dispo="32558" site="Jeneč"/>
       </product>
       <product code="0101006899100" generic="01010068" title="PELICAN Blue rukavice kombinované - 10" totalDispo="109302" unit="PÁR">
          <detail date="2027-02-03" dispo="109302" site="Jeneč"/>
@@ -561,14 +561,14 @@
       <product code="0102000699105" generic="01020006" title="FRANCOLIN rukavice celokožené - 10" totalDispo="13944" unit="PÁR">
          <detail dispo="13944" site="Jeneč"/>
       </product>
-      <product code="0102000799105" generic="01020007" title="STILT rukavice celokožené - 10" totalDispo="12516" unit="PÁR">
-         <detail dispo="12516" site="Jeneč"/>
+      <product code="0102000799105" generic="01020007" title="STILT rukavice celokožené - 10" totalDispo="12396" unit="PÁR">
+         <detail dispo="12396" site="Jeneč"/>
       </product>
-      <product code="0102000899100" generic="01020008" title="CRANE rukavice celokožené - 10" totalDispo="27083" unit="PÁR">
-         <detail dispo="27083" site="Jeneč"/>
+      <product code="0102000899100" generic="01020008" title="CRANE rukavice celokožené - 10" totalDispo="27059" unit="PÁR">
+         <detail dispo="27059" site="Jeneč"/>
       </product>
-      <product code="0102000999110" generic="01020009" title="SNIPE rukavice celokožené - 11" totalDispo="20765" unit="PÁR">
-         <detail dispo="20765" site="Jeneč"/>
+      <product code="0102000999110" generic="01020009" title="SNIPE rukavice celokožené - 11" totalDispo="20753" unit="PÁR">
+         <detail dispo="20753" site="Jeneč"/>
       </product>
       <product code="0102001199110" generic="01020011" title="MERLIN rukavice celokožené - 11" totalDispo="25983" unit="PÁR">
          <detail dispo="25983" site="Jeneč"/>
@@ -1662,8 +1662,8 @@
       <product code="0107002499110" generic="01070024" title="ANSELL  27-805/110 Hycron" totalDispo="26" unit="PÁR">
          <detail dispo="26" site="Jeneč"/>
       </product>
-      <product code="0107002499100" generic="01070024" title="ANSELL  27-805/100 Hycron" totalDispo="1073" unit="PÁR">
-         <detail dispo="1073" site="Jeneč"/>
+      <product code="0107002499100" generic="01070024" title="ANSELL  27-805/100 Hycron" totalDispo="497" unit="PÁR">
+         <detail dispo="497" site="Jeneč"/>
       </product>
       <product code="0107002499090" generic="01070024" title="ANSELL  27-805/090 Hycron" totalDispo="126" unit="PÁR">
          <detail dispo="126" site="Jeneč"/>
@@ -4920,8 +4920,8 @@
       <product code="0110000510100" generic="01100005" title="GREBE rukavice nitril 33 cm zelená 10" totalDispo="145237" unit="PÁR">
          <detail dispo="145237" site="Jeneč"/>
       </product>
-      <product code="0110000510090" generic="01100005" title="GREBE rukavice nitril 33 cm zelená 9" totalDispo="51460" unit="PÁR">
-         <detail dispo="51460" site="Jeneč"/>
+      <product code="0110000510090" generic="01100005" title="GREBE rukavice nitril 33 cm zelená 9" totalDispo="51172" unit="PÁR">
+         <detail dispo="51172" site="Jeneč"/>
       </product>
       <product code="0110000510080" generic="01100005" title="GREBE rukavice nitril 33 cm zelená 8" totalDispo="42564" unit="PÁR">
          <detail dispo="42564" site="Jeneč"/>
@@ -5598,8 +5598,8 @@
       <product code="0111000199100" generic="01110001" title="STARLING rukavice pre domácnosť - 10/XL" totalDispo="128665" unit="PÁR">
          <detail dispo="128665" site="Jeneč"/>
       </product>
-      <product code="0111000199090" generic="01110001" title="STARLING rukavice pre domácnosť - 9/L" totalDispo="208860" unit="PÁR">
-         <detail dispo="208860" site="Jeneč"/>
+      <product code="0111000199090" generic="01110001" title="STARLING rukavice pre domácnosť - 9/L" totalDispo="208380" unit="PÁR">
+         <detail dispo="208380" site="Jeneč"/>
       </product>
       <product code="0111000199080" generic="01110001" title="STARLING rukavice pre domácnosť - 8/M" totalDispo="244104" unit="PÁR">
          <detail dispo="244104" site="Jeneč"/>
@@ -5607,8 +5607,8 @@
       <product code="0111000199070" generic="01110001" title="STARLING rukavice pre domácnosť - 7/S" totalDispo="69264" unit="PÁR">
          <detail dispo="69264" site="Jeneč"/>
       </product>
-      <product code="0111000299100" generic="01110002" title="AlphaTec 87-190/100 rukavice" totalDispo="688" unit="PÁR">
-         <detail dispo="688" site="Jeneč"/>
+      <product code="0111000299100" generic="01110002" title="AlphaTec 87-190/100 rukavice" totalDispo="628" unit="PÁR">
+         <detail dispo="628" site="Jeneč"/>
       </product>
       <product code="0111000299090" generic="01110002" title="AlphaTec 87-190/090 rukavice" totalDispo="0" unit="PÁR">
          <detail dispo="0" site="Jeneč"/>
@@ -8469,8 +8469,8 @@
       <product code="0201057300047" generic="02010573" title="BEEFORD O1 ESD SRC poltopánka sivá 47" totalDispo="45" unit="PÁR">
          <detail date="2027-01-28" dispo="45" site="Jeneč"/>
       </product>
-      <product code="0201057300046" generic="02010573" title="BEEFORD O1 ESD SRC poltopánka sivá 46" totalDispo="245" unit="PÁR">
-         <detail dispo="245" site="Jeneč"/>
+      <product code="0201057300046" generic="02010573" title="BEEFORD O1 ESD SRC poltopánka sivá 46" totalDispo="244" unit="PÁR">
+         <detail dispo="244" site="Jeneč"/>
       </product>
       <product code="0201057300045" generic="02010573" title="BEEFORD O1 ESD SRC poltopánka sivá 45" totalDispo="309" unit="PÁR">
          <detail date="2027-01-28" dispo="309" site="Jeneč"/>
@@ -8478,8 +8478,8 @@
       <product code="0201057300044" generic="02010573" title="BEEFORD O1 ESD SRC poltopánka sivá 44" totalDispo="405" unit="PÁR">
          <detail date="2027-01-28" dispo="405" site="Jeneč"/>
       </product>
-      <product code="0201057300043" generic="02010573" title="BEEFORD O1 ESD SRC poltopánka sivá 43" totalDispo="584" unit="PÁR">
-         <detail date="2027-01-28" dispo="584" site="Jeneč"/>
+      <product code="0201057300043" generic="02010573" title="BEEFORD O1 ESD SRC poltopánka sivá 43" totalDispo="583" unit="PÁR">
+         <detail date="2027-01-28" dispo="583" site="Jeneč"/>
       </product>
       <product code="0201057300042" generic="02010573" title="BEEFORD O1 ESD SRC poltopánka sivá 42" totalDispo="648" unit="PÁR">
          <detail dispo="648" site="Jeneč"/>
@@ -13296,20 +13296,20 @@
       <product code="0202064860047" generic="02020648" title="HALWILL MF ESD S1P SRC členok 47 čierna" totalDispo="43" unit="PÁR">
          <detail date="2027-02-08" dispo="43" site="Jeneč"/>
       </product>
-      <product code="0202064860046" generic="02020648" title="HALWILL MF ESD S1P SRC členok 46 čierna" totalDispo="126" unit="PÁR">
-         <detail date="2027-02-08" dispo="126" site="Jeneč"/>
+      <product code="0202064860046" generic="02020648" title="HALWILL MF ESD S1P SRC členok 46 čierna" totalDispo="122" unit="PÁR">
+         <detail date="2027-02-08" dispo="122" site="Jeneč"/>
       </product>
-      <product code="0202064860045" generic="02020648" title="HALWILL MF ESD S1P SRC členok 45 čierna" totalDispo="221" unit="PÁR">
-         <detail date="2027-01-28" dispo="221" site="Jeneč"/>
+      <product code="0202064860045" generic="02020648" title="HALWILL MF ESD S1P SRC členok 45 čierna" totalDispo="220" unit="PÁR">
+         <detail date="2027-01-28" dispo="220" site="Jeneč"/>
       </product>
-      <product code="0202064860044" generic="02020648" title="HALWILL MF ESD S1P SRC členok 44 čierna" totalDispo="472" unit="PÁR">
-         <detail date="2027-02-08" dispo="472" site="Jeneč"/>
+      <product code="0202064860044" generic="02020648" title="HALWILL MF ESD S1P SRC členok 44 čierna" totalDispo="468" unit="PÁR">
+         <detail date="2027-02-08" dispo="468" site="Jeneč"/>
       </product>
-      <product code="0202064860043" generic="02020648" title="HALWILL MF ESD S1P SRC členok 43 čierna" totalDispo="495" unit="PÁR">
-         <detail date="2027-01-28" dispo="495" site="Jeneč"/>
+      <product code="0202064860043" generic="02020648" title="HALWILL MF ESD S1P SRC členok 43 čierna" totalDispo="494" unit="PÁR">
+         <detail date="2027-01-28" dispo="494" site="Jeneč"/>
       </product>
-      <product code="0202064860042" generic="02020648" title="HALWILL MF ESD S1P SRC členok 42 čierna" totalDispo="493" unit="PÁR">
-         <detail date="2027-02-08" dispo="493" site="Jeneč"/>
+      <product code="0202064860042" generic="02020648" title="HALWILL MF ESD S1P SRC členok 42 čierna" totalDispo="492" unit="PÁR">
+         <detail date="2027-02-08" dispo="492" site="Jeneč"/>
       </product>
       <product code="0202064860041" generic="02020648" title="HALWILL MF ESD S1P SRC členok 41 čierna" totalDispo="233" unit="PÁR">
          <detail date="2027-02-08" dispo="233" site="Jeneč"/>
@@ -14331,8 +14331,8 @@
       <product code="0202089060046" generic="02020890" title="HALWILL PRO MF ESD S1PS SR člen.čier. 46" totalDispo="25" unit="PÁR">
          <detail dispo="25" site="Jeneč"/>
       </product>
-      <product code="0202089060045" generic="02020890" title="HALWILL PRO MF ESD S1PS SR člen.čier. 45" totalDispo="106" unit="PÁR">
-         <detail dispo="106" site="Jeneč"/>
+      <product code="0202089060045" generic="02020890" title="HALWILL PRO MF ESD S1PS SR člen.čier. 45" totalDispo="105" unit="PÁR">
+         <detail dispo="105" site="Jeneč"/>
       </product>
       <product code="0202089060044" generic="02020890" title="HALWILL PRO MF ESD S1PS SR člen.čier. 44" totalDispo="190" unit="PÁR">
          <detail dispo="190" site="Jeneč"/>
