@@ -2517,8 +2517,8 @@
       <product code="0108004599110" generic="01080045" title="BUNTING EVOLUTION BLACK rukavice P - 11" totalDispo="12570" unit="PÁR">
          <detail dispo="12570" site="Jeneč"/>
       </product>
-      <product code="0108004599100" generic="01080045" title="BUNTING EVOLUTION BLACK rukavice P - 10" totalDispo="105612" unit="PÁR">
-         <detail dispo="105612" site="Jeneč"/>
+      <product code="0108004599100" generic="01080045" title="BUNTING EVOLUTION BLACK rukavice P - 10" totalDispo="105372" unit="PÁR">
+         <detail dispo="105372" site="Jeneč"/>
       </product>
       <product code="0108004599090" generic="01080045" title="BUNTING EVOLUTION BLACK rukavice PU - 9" totalDispo="156876" unit="PÁR">
          <detail dispo="156876" site="Jeneč"/>
@@ -2853,8 +2853,8 @@
       <product code="0108008499090" generic="01080084" title="FIRECREST nylon/nitril rukavice - 9" totalDispo="6660" unit="PÁR">
          <detail dispo="6660" site="Jeneč"/>
       </product>
-      <product code="0108008499080" generic="01080084" title="FIRECREST nylon/nitril rukavice - 8" totalDispo="0" unit="PÁR">
-         <detail date="2027-02-11" dispo="0" site="Jeneč"/>
+      <product code="0108008499080" generic="01080084" title="FIRECREST nylon/nitril rukavice - 8" totalDispo="5" unit="PÁR">
+         <detail date="2027-02-11" dispo="5" site="Jeneč"/>
       </product>
       <product code="0108008499070" generic="01080084" title="FIRECREST nylon/nitril rukavice - 7" totalDispo="1" unit="PÁR">
          <detail dispo="1" site="Jeneč"/>
@@ -10266,8 +10266,8 @@
       <product code="0201061908046" generic="02010619" title="GRIMMA S1 SR poltop. sivá/červená 46" totalDispo="36" unit="PÁR">
          <detail date="2027-01-20" dispo="36" site="Jeneč"/>
       </product>
-      <product code="0201061908045" generic="02010619" title="GRIMMA S1 SR poltop. sivá/červená 45" totalDispo="39" unit="PÁR">
-         <detail date="2027-01-20" dispo="39" site="Jeneč"/>
+      <product code="0201061908045" generic="02010619" title="GRIMMA S1 SR poltop. sivá/červená 45" totalDispo="49" unit="PÁR">
+         <detail date="2027-01-20" dispo="49" site="Jeneč"/>
       </product>
       <product code="0201061908044" generic="02010619" title="GRIMMA S1 SR poltop. sivá/červená 44" totalDispo="566" unit="PÁR">
          <detail date="2027-01-20" dispo="566" site="Jeneč"/>
@@ -58773,8 +58773,8 @@
       <product code="0402010999999" generic="0402010999999" title="Peltor H505B-596-SV Sluch svářečské krčn" totalDispo="18" unit="KS">
          <detail dispo="18" site="Jeneč"/>
       </product>
-      <product code="0402011779999" generic="04020117" title="CIRON BASIC slúchadla Hi-Viz HV žltá -" totalDispo="2335" unit="KS">
-         <detail dispo="2335" site="Jeneč"/>
+      <product code="0402011779999" generic="04020117" title="CIRON BASIC slúchadla Hi-Viz HV žltá -" totalDispo="2334" unit="KS">
+         <detail dispo="2334" site="Jeneč"/>
       </product>
       <product code="0402011879999" generic="04020118" title="CIRON ADVANCE slúchadla Hi-Vi HV žltá -" totalDispo="0" unit="KS">
          <detail dispo="0" site="Jeneč"/>
