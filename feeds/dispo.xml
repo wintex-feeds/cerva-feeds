@@ -31755,8 +31755,8 @@
       <product code="0303002800003" generic="03030028" title="TRITON vesta sivá L" totalDispo="40" unit="KS">
          <detail dispo="40" site="Jeneč"/>
       </product>
-      <product code="0303002960007" generic="03030029" title="DAVIDA vesta čierna 4XL" totalDispo="249" unit="KS">
-         <detail dispo="249" site="Jeneč"/>
+      <product code="0303002960007" generic="03030029" title="DAVIDA vesta čierna 4XL" totalDispo="248" unit="KS">
+         <detail dispo="248" site="Jeneč"/>
       </product>
       <product code="0303002960006" generic="03030029" title="DAVIDA vesta čierna 3XL" totalDispo="672" unit="KS">
          <detail dispo="672" site="Jeneč"/>
@@ -31764,8 +31764,8 @@
       <product code="0303002960005" generic="03030029" title="DAVIDA vesta čierna XXL" totalDispo="1409" unit="KS">
          <detail dispo="1409" site="Jeneč"/>
       </product>
-      <product code="0303002960004" generic="03030029" title="DAVIDA vesta čierna XL" totalDispo="2392" unit="KS">
-         <detail dispo="2392" site="Jeneč"/>
+      <product code="0303002960004" generic="03030029" title="DAVIDA vesta čierna XL" totalDispo="2390" unit="KS">
+         <detail dispo="2390" site="Jeneč"/>
       </product>
       <product code="0303002960003" generic="03030029" title="DAVIDA vesta čierna L" totalDispo="1805" unit="KS">
          <detail dispo="1805" site="Jeneč"/>
@@ -38482,7 +38482,7 @@
          <detail dispo="1" site="Jeneč"/>
       </product>
       <product code="0309002560006" generic="03090025" title="DON tričko dlhý rukáv čierna 3XL" totalDispo="0" unit="KS">
-         <detail date="2027-01-01" dispo="0" site="Jeneč"/>
+         <detail date="2027-01-02" dispo="0" site="Jeneč"/>
       </product>
       <product code="0309002560005" generic="03090025" title="DON tričko dlhý rukáv čierna XXL" totalDispo="82" unit="KS">
          <detail dispo="82" site="Jeneč"/>
@@ -38494,7 +38494,7 @@
          <detail dispo="128" site="Jeneč"/>
       </product>
       <product code="0309002560002" generic="03090025" title="DON tričko dlhý rukáv čierna M" totalDispo="0" unit="KS">
-         <detail date="2027-01-01" dispo="0" site="Jeneč"/>
+         <detail date="2027-01-02" dispo="0" site="Jeneč"/>
       </product>
       <product code="0309002560001" generic="03090025" title="DON tričko dlhý rukáv čierna S" totalDispo="15" unit="KS">
          <detail dispo="15" site="Jeneč"/>
@@ -38515,7 +38515,7 @@
          <detail dispo="147" site="Jeneč"/>
       </product>
       <product code="0309002660003" generic="03090026" title="URAL spodky dlhé čierna L" totalDispo="0" unit="KS">
-         <detail date="2027-01-01" dispo="0" site="Jeneč"/>
+         <detail date="2027-01-02" dispo="0" site="Jeneč"/>
       </product>
       <product code="0309002660002" generic="03090026" title="URAL spodky dlhé čierna M" totalDispo="53" unit="KS">
          <detail dispo="53" site="Jeneč"/>
@@ -40266,8 +40266,8 @@
       <product code="0312000770004" generic="03120007" title="HYDRA oblek do dažďa PVC žltý XL" totalDispo="235" unit="SET">
          <detail dispo="235" site="Jeneč"/>
       </product>
-      <product code="0312000770003" generic="03120007" title="HYDRA oblek do dažďa PVC žltý L" totalDispo="463" unit="SET">
-         <detail dispo="463" site="Jeneč"/>
+      <product code="0312000770003" generic="03120007" title="HYDRA oblek do dažďa PVC žltý L" totalDispo="462" unit="SET">
+         <detail dispo="462" site="Jeneč"/>
       </product>
       <product code="0312000770002" generic="03120007" title="HYDRA oblek do dažďa PVC žltý M" totalDispo="84" unit="SET">
          <detail dispo="84" site="Jeneč"/>
@@ -40278,8 +40278,8 @@
       <product code="0312000710005" generic="03120007" title="HYDRA oblek do dažďa PVC zelený 2XL" totalDispo="166" unit="SET">
          <detail dispo="166" site="Jeneč"/>
       </product>
-      <product code="0312000710004" generic="03120007" title="HYDRA oblek do dažďa PVC zelený XL" totalDispo="189" unit="SET">
-         <detail dispo="189" site="Jeneč"/>
+      <product code="0312000710004" generic="03120007" title="HYDRA oblek do dažďa PVC zelený XL" totalDispo="188" unit="SET">
+         <detail dispo="188" site="Jeneč"/>
       </product>
       <product code="0312000710003" generic="03120007" title="HYDRA oblek do dažďa PVC zelený L" totalDispo="171" unit="SET">
          <detail dispo="171" site="Jeneč"/>
@@ -41193,14 +41193,14 @@
       <product code="0314017110999" generic="03140171" title="STIRLING STRETCH pletená čiapka zelená" totalDispo="490" unit="KS">
          <detail dispo="490" site="Jeneč"/>
       </product>
-      <product code="0315001080006" generic="03150010" title="CHEMSAFE 500 OVERAL 3XL" totalDispo="7494" unit="KS">
-         <detail date="2027-02-09" dispo="7494" site="Jeneč"/>
+      <product code="0315001080006" generic="03150010" title="CHEMSAFE 500 OVERAL 3XL" totalDispo="7489" unit="KS">
+         <detail date="2027-02-09" dispo="7489" site="Jeneč"/>
       </product>
       <product code="0315001080005" generic="03150010" title="CHEMSAFE 500 OVERAL XXL" totalDispo="37471" unit="KS">
          <detail date="2027-02-09" dispo="37471" site="Jeneč"/>
       </product>
-      <product code="0315001080004" generic="03150010" title="CHEMSAFE 500 OVERAL XL" totalDispo="56704" unit="KS">
-         <detail dispo="56704" site="Jeneč"/>
+      <product code="0315001080004" generic="03150010" title="CHEMSAFE 500 OVERAL XL" totalDispo="56699" unit="KS">
+         <detail dispo="56699" site="Jeneč"/>
       </product>
       <product code="0315001080003" generic="03150010" title="CHEMSAFE 500 OVERAL L" totalDispo="29570" unit="KS">
          <detail date="2027-02-09" dispo="29570" site="Jeneč"/>
